@@ -1,0 +1,45 @@
+id: altify-mp
+name: Altify MP
+category: coop
+summary: Peer-to-peer co-op plugin for the worldsmith-expanded GTA VI trainer; one player hosts their story world and friends join with a pass phrase. For the Xbox-build PC ports.
+description: |
+  Altify MP is a Rust plugin for the wstrainer-expanded (worldsmith-expanded) trainer. One player hosts their own story world and other players join with a pass phrase; remote players appear as puppets. Connections use LAN discovery, DHT/DNS lookup, hole punching and relays, so no dedicated server is needed.
+  The README's status table says every live test so far ran on one PC with test bots; two real players on two PCs is listed as untested.
+source: open
+license: GPL-3.0
+languages: [Rust]
+links:
+  repo: https://github.com/Altify-Developing/altify-mp
+  other:
+    - label: wstrainer-expanded (required trainer)
+      url: https://github.com/Altify-Developing/wstrainer-expanded
+    - label: Altify M.A.P plugin
+      url: https://github.com/Altify-Developing/altify-map
+    - label: Altify Lua plugin
+      url: https://github.com/Altify-Developing/altify-lua
+maturity: prototype
+maturity_note: Host, join, kick, puppets walking/driving/emotes and host time/weather/traffic were seen live only with test bots on a single PC. Two real players on two PCs is untested; shared-car driving is not synced.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  world_sync: partial
+  dedicated_server: "no"
+  text_chat: done
+  launcher: "no"
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+events:
+  - date: 2026-12-13
+    type: release
+    note: v0.2.5 pre-release (raw altify_mp.dll); last push to date.
+    url: https://github.com/Altify-Developing/altify-mp/releases
+red_flags:
+  - Release assets are prebuilt DLLs.
+  - The same GitHub account hosts a remote access tool (RAT) promotion repo, Discord token checker/joiner/account generator tools and a GitHub view bot.
+  - README calls itself an "unofficial community build" of Altify-Developing/altify-mp although it is that repo, so provenance is confusing.
+  - Depends on a trainer fork whose upstream (worldsmithh/WorldSmithTrainerVI) no longer exists on GitHub.
+  - The same account also hosts a PC port fork (not linked).
+last_reviewed: 2026-12-16

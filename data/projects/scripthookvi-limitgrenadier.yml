@@ -1,0 +1,37 @@
+id: scripthookvi-limitgrenadier
+name: Script Hook VI (LimitGrenadierEsteem)
+category: scripthook
+summary: C++ ScriptHookV-style hook and SDK for GTA VI (formerly "Sunward Script Hook") loaded inside a launcher runtime; its own README says the gameplay ABI is still unverified.
+description: |
+  A Windows x64 C++17 hook host with an SDK, plugins, examples and a CTest suite. It is loaded by the "Sunward" launcher runtime inside the game process rather than by a remote injector, and logs the game executable's version metadata.
+  The README is a long series of development notes; up to v0.5.7 the native gameplay ABI is marked unverified and live sessions ended in a GPU device hang.
+source: open
+languages: [C++]
+aliases: [Sunward Script Hook]
+links:
+  repo: https://github.com/LimitGrenadierEsteem/ScriptHookVI
+maturity: prototype
+maturity_note: One pre-release (0.4.12-ALPHA); the README at 0.5.7 reports that the hook initializes in a live session but native gameplay calls are unverified.
+capabilities:
+  native_invocation: partial
+  plugin_api: partial
+  docs: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-10
+    type: commit
+    note: README updated for development version 0.5.7 (live initialization confirmed, gameplay ABI unverified).
+    url: https://github.com/LimitGrenadierEsteem/ScriptHookVI
+  - date: 2026-12-05
+    type: release
+    note: 0.4.12-ALPHA pre-release.
+    url: https://github.com/LimitGrenadierEsteem/ScriptHookVI/releases/tag/0.4.12-ALPHA
+red_flags:
+  - No license file and no repository description.
+  - Name collides with other unrelated "ScriptHookVI" projects.
+  - Built for the author's private port runtime; the same account hosts PC port forks (not linked).
+last_reviewed: 2026-12-16

@@ -1,0 +1,31 @@
+id: sixm-freeworld
+name: SixM Alpha (FreeWorld)
+category: multiplayer
+summary: "Developer handoff of an experimental GTA VI roleplay multiplayer: Windows client, FreeWorld runner overlay and Go relay server, published as a source zip."
+description: |
+  SixM Alpha joins players through a Go relay into a "FreeWorld" mode with a roleplay character and spawn flow, appearance editing and a garage. The client, server and runner overlay sources are in a zip (Alpha 50b) inside the repository; the relay server has its own repository.
+  Unrelated to the other SixM projects.
+source: open
+languages: [C++, Go]
+links:
+  repo: https://github.com/01010011011000010111011001101001/SixM
+  other:
+    - label: Relay server repository
+      url: https://github.com/01010011011000010111011001101001/vi-buddy-group-relay
+maturity: prototype
+maturity_note: "Self-reported: two players joined a lobby and reached the RP flow in game; driving and seats are partial, larger sessions, voice and a resource SDK are unfinished."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: partial
+  voice_chat: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Source is shipped as a zip inside the repository.
+  - No project-wide license.
+  - Includes a modified runner overlay for a PC port of a leaked console build.
+notes: Single upload on 2026-12-11; the relay repository was last updated 2026-12-14.
+last_reviewed: 2026-12-16

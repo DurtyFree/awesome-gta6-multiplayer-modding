@@ -1,0 +1,48 @@
+id: brokestar-mp
+name: Brokestar MP
+category: multiplayer
+summary: Multiplayer launcher and server kit for GTA VI PC ports with an official Drift server, proximity voice and Lua 5.4, JavaScript or WASM game modes.
+description: |
+  Brokestar MP (napalen0, redsuns.ru) combines a Windows launcher with server browser and an official "Brokestar 1" drift server. Community hosts use the Brokestar Server Kit (Windows/Linux binaries, Lua API, example resource) and must register a server key with the developer's Keymaster service.
+  The launcher repository is GPL-3.0; the server kit repository holds docs and examples, with the server itself shipped as binaries.
+source: mixed
+license: GPL-3.0
+languages: [Lua]
+links:
+  repo: https://github.com/napalen0/brokestar-launcher
+  website: https://redsuns.ru/brokestar/
+  docs: https://redsuns.ru/brokestar/wiki/
+  other:
+    - label: Server kit
+      url: https://github.com/napalen0/brokestar-server-kit
+maturity: alpha
+maturity_note: Public launcher v1.7.7 and server kit 0.1.5; README describes player and vehicle sync with seat handover, proximity voice, text chat and map markers, while noting that vehicle contacts, seating and animations can still differ between clients.
+capabilities:
+  player_sync: done
+  vehicle_sync: partial
+  dedicated_server: done
+  server_scripting: done
+  voice_chat: done
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+events:
+  - date: 2026-12-16
+    type: other
+    note: The project's PC port repository napalen0/brokestar-larp was blocked under a Take-Two DMCA notice.
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md
+  - date: 2026-12-14
+    type: release
+    note: Launcher v1.7.7 released.
+    url: https://github.com/napalen0/brokestar-launcher/releases
+red_flags:
+  - Dedicated server is a closed binary and needs a key from the developer's Keymaster service.
+  - Author also maintained a PC port fork (brokestar-larp), now DMCA-blocked.
+  - Requires an unofficial PC port of a leaked console build.
+notes: Fluxer invite in the README (0tfy2wZC) was invalid on 2026-12-16; the Discord link points to a channel, not an invite.
+last_reviewed: 2026-12-16

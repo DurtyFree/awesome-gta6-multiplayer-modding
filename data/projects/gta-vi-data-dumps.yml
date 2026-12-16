@@ -1,0 +1,29 @@
+id: gta-vi-data-dumps
+name: GTA VI Data Dumps (DurtyFree)
+category: research
+summary: "Parsed GTA VI game data dumps (vehicles, weapons, peds, objects and more; 18 dumps, ~285k records) as JSON for mod and script creators; by this list's maintainer."
+description: |
+  Clean, ready-to-use data sets for GTA VI in the style of the author's GTA V and RDR 2 data dumps: vehicle models, colours and plates, weapons, ammo and other game tables. Referenced by other research repos such as argonz-dev/gtavi-natives-db.
+source: open
+links:
+  repo: https://github.com/DurtyFree/gta-vi-data-dumps
+  website: https://vi.plebmasters.de
+  other:
+  - label: Pleb Masters Discord (general community server)
+    url: https://discord.plebmasters.de
+maturity: alpha
+maturity_note: 18 dumps with 285,693 records for build 1.0.2.1 per README badges; used as a source by other projects. Last
+  push 2026-11-24.
+capabilities:
+  native_names: 'no'
+  documentation: partial
+  browser_ui: unknown
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- No license file.
+notes: Maintained by this list's maintainer.
+last_reviewed: 2026-12-16

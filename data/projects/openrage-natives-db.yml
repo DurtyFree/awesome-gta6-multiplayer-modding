@@ -1,0 +1,29 @@
+id: openrage-natives-db
+name: OpenRAGE natives-db
+category: research
+summary: 'GTA VI native database built by scanning the game scripts: each native by executable address with argument/return
+  slots and call sites; web view at natives-db.openrage.dev.'
+description: |
+  Identifies natives by the RVA used in the scripts' call_native instruction instead of a hash, stored per build. Script reading comes from the OpenRAGE explorer (Two-Play/openRAGE). Names, parameters and notes are meant to be added by hand.
+source: open
+languages:
+- Python
+links:
+  repo: https://github.com/openRAGE-org/gta6-natives
+  website: https://natives-db.openrage.dev/
+maturity: prototype
+maturity_note: 'First round per README: addresses, call counts and slot shapes generated from 745 scripts (Xbox 1.0.2.1);
+  no native had a name yet when last pushed (2026-12-07).'
+capabilities:
+  native_names: 'no'
+  native_signatures: partial
+  documentation: partial
+  browser_ui: done
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- 'No license file on purpose (README: name, owner and licence not decided yet).'
+last_reviewed: 2026-12-16

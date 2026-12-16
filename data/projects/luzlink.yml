@@ -1,0 +1,45 @@
+id: luzlink
+name: LuzLink
+category: coop
+summary: Two-player story-mode co-op over LAN or encrypted peer-to-peer, built on the LuzHook SDK, for the VODKA PC port of the Xbox build.
+description: |
+  LuzLink lets two players each run their own game on their own PC, one as Jason and one as Lucia, joined through room codes, invite codes or LAN discovery over an AES-256-GCM encrypted UDP channel. It lists shared vehicles, traffic, police, time and weather, text chat and experimental mission sync.
+  The README marks each feature as seen working in game or only passing offline tests; most are offline-tested only, the screenshots are placeholders, and a complete two-PC campaign is stated as unverified.
+source: open
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/acuteflower/luzlink
+  website: https://acuteflower.github.io/luz/luzlink.html
+  other:
+    - label: Luz mod manager and LuzHook SDK
+      url: https://github.com/acuteflower/luz
+maturity: prototype
+maturity_note: Eleven releases in two days (0.12 to 0.19.2, "release candidate"), but most features are marked as passing offline tests only, often with a simulated partner; no real in-game screenshots and no verified two-PC session.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  world_sync: partial
+  dedicated_server: "no"
+  text_chat: partial
+  voice_chat: "no"
+  launcher: "no"
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-14
+    type: release
+    note: v0.19.2 release candidate.
+    url: https://github.com/acuteflower/luzlink/releases/tag/v0.19.2
+  - date: 2026-12-13
+    type: release
+    note: v0.12.0-rc.1, first release.
+    url: https://github.com/acuteflower/luzlink/releases/tag/v0.12.0-rc.1
+red_flags:
+  - Prebuilt DLLs and an install script in releases.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

@@ -1,0 +1,31 @@
+id: forge9
+name: forge9
+category: tooling
+summary: 'Rust RPF9 archive toolkit for GTA VI: decrypt, inspect, extract, search, repack and re-encrypt archives; PSIN decoder,
+  texture and model export, mod packs.'
+description: |
+  Command-line toolkit with full TOC re-encryption, a PSIN binary-XML decoder, schema harvester, RDNA2 shader disassembler, BCPack texture decoding, glTF/OBJ model export and hash-guarded TOML mod packs. Users supply cipher tables and keys from their own copy; none are in the repository.
+source: open
+license: MIT
+languages:
+- Rust
+links:
+  repo: https://github.com/nineforge0/forge9
+  other:
+  - label: forge9-mods (patch mods)
+    url: https://github.com/nineforge0/forge9-mods
+maturity: alpha
+maturity_note: CLI with 33 commands and two releases (v0.1.0, v0.2.0 on 2026-11-28); claims byte-identical repacks. No push
+  since 2026-11-28.
+capabilities:
+  archive_read: done
+  archive_write: done
+  asset_view: 'no'
+  asset_export: done
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

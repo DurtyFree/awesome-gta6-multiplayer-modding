@@ -1,0 +1,34 @@
+id: hexm
+name: HexM (hexm.net)
+category: research
+summary: 'GTA VI wiki and RAGE-9 research reference: NativeDB (6,829 natives, 849 named), asset catalogs, hash resolver, SDK
+  header exports and technical guides.'
+description: |
+  Website combining a GTA VI secrets wiki and interactive map with developer catalogs (objects, YMAP entries, textures, audio banks, shaders, engine structs, script opcodes), a JOAAT/Hash64 resolver and downloadable SDK headers for C++20, TypeScript and Lua/Luau. States it distributes derived metadata only and is not affiliated with Rockstar Games or Take-Two.
+source: closed
+links:
+  website: https://hexm.net/
+  docs: https://hexm.net/guides/
+maturity: alpha
+maturity_note: Live website for build 1.0.2.1 listing 6,829 natives (849 named), object/YMAP/texture catalogs, an interactive
+  map and eight guides. No source repository; operator not named.
+capabilities:
+  native_names: partial
+  native_signatures: unknown
+  documentation: partial
+  browser_ui: done
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+  created: 2026-11-26
+  created_source: hexm.net domain registration date (RDAP; earlier captures belong to an unrelated previous owner)
+events:
+- date: 2026-12-16
+  type: website
+  note: Site reachable; NativeDB lists 6,829 natives, 849 named.
+  url: https://hexm.net/
+red_flags:
+- Anonymous operator; no public source or contact links.
+last_reviewed: 2026-12-16

@@ -1,0 +1,33 @@
+id: gta6-native-db
+name: gta6-native-db (OnlyMoisties / XeMo)
+category: research
+summary: 'GTA VI script native database from the PS5 build: 64-bit hashes, handlers and, where known, names, parameters and
+  return types.'
+description: |
+  Native database built from the PS5 build 01.002.001, with names taken from the Xbox Series 1.0.2.1 build. Ships JSON, TSV and a C++ header plus game name tables (weapons, vehicles, peds, clothing, animations). Other projects (for example NotHGM's gta6-hash-database) merge its table as one source.
+source: open
+languages:
+- C++
+aliases:
+- GTA VI Native DB
+links:
+  repo: https://github.com/OnlyMoisties/gta6-native-db
+  other:
+  - label: Cyprus Network + XeMo Discord (general community server, not project-specific)
+    url: https://discord.gg/J7uw733jUc
+maturity: early-alpha
+maturity_note: 'Per its README (28 Nov 2026): 6,649 natives with hash and PS5 handler, 229 named, 20 confirmed in game. No
+  commits since 2026-11-28; later databases list more named natives.'
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  machine_readable: done
+  browser_ui: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+red_flags:
+- No license file (README states copyright XeMo; all rights reserved by default).
+notes: The README asks AI agents and automated tools not to process the repository; the maintainer decided to track it like every other entry.
+last_reviewed: 2026-12-16

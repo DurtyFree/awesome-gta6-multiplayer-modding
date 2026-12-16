@@ -1,0 +1,48 @@
+id: vicesuite
+name: ViceSuite / ViceASI
+category: scripthook
+summary: Small open-source x64 proxy ASI loader (winmm, dinput8 or version DLL) with a setup and plugin manager, plus a suite of DX12 plugins (menu, freecam, perf HUD, crash catcher).
+description: |
+  ViceASI is a short, readable proxy ASI loader: Windows loads it under a system DLL name, it chain-loads an existing DLL of that name, and it has no injection or network code. ViceASI-Setup installs it and enables or disables plugins.
+  ViceSuite is the hub repository that bundles ViceASI with the author's plugins: VImenu (trainer), ViceCam (freecam), ViceMon (performance HUD), ViceDrive (dashboard) and ViceCrash (crash catcher with D3D12 DRED analysis). The suite is aimed at GTA VI but describes itself as usable with other DirectX 12 games.
+source: open
+license: GPL-3.0
+languages: [C++, PowerShell]
+aliases: [ViceASI, ViceSuite]
+links:
+  repo: https://github.com/PEVsufferer/ViceASI
+  other:
+    - label: ViceSuite hub repository
+      url: https://github.com/PEVsufferer/ViceSuite
+    - label: VImenu
+      url: https://github.com/PEVsufferer/VImenu
+    - label: ViceCrash
+      url: https://github.com/PEVsufferer/ViceCrash
+    - label: ViceMon
+      url: https://github.com/PEVsufferer/ViceMon
+maturity: alpha
+maturity_note: ViceASI reached v1.2.0 with a GUI setup tool; the loader itself is small and generic. No native invocation of its own; plugins bring their own game logic. No activity since 2026-12-13.
+capabilities:
+  asi_loading: done
+  plugin_api: "no"
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+  created: 2026-12-09
+  created_source: https://github.com/PEVsufferer/VImenu
+events:
+  - date: 2026-12-13
+    type: release
+    note: ViceSuite v1.0.0 all-in-one bundle and ViceASI v1.2.0 released.
+    url: https://github.com/PEVsufferer/ViceSuite/releases/tag/v1.0.0
+  - date: 2026-12-10
+    type: release
+    note: ViceASI v1.0.0, first release.
+    url: https://github.com/PEVsufferer/ViceASI/releases/tag/v1.0.0
+red_flags:
+  - Prebuilt unsigned DLLs and setup executable (SHA-256 sums published).
+  - VImenu's own description mentions a built-in launcher/injector.
+last_reviewed: 2026-12-16

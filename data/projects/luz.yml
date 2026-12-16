@@ -1,0 +1,41 @@
+id: luz
+name: Luz / LuzHook SDK
+category: scripthook
+summary: LuzHook C++ SDK and ASI loader for GTA VI story mode, based on ViceHook, with the Luz mod manager, LuzMenu trainer/HUD and a Windows installer for VODKA.
+description: |
+  LuzHook is the base DLL; Luz (F3) turns plugins and layer mods on and off with profiles and per-mod settings from manifests, and LuzMenu (F2) is a trainer and driving HUD. An installer detects VODKA, resolves dependencies, verifies SHA-256 and can add the LuzLink co-op mod.
+  Other layers (VIctory, darner, larp) are supported through a manual zip. The license credits ViceHook as the base of LuzHook.
+source: open
+license: MIT
+languages: [C++]
+aliases: [LuzHook, LuzMenu]
+links:
+  repo: https://github.com/acuteflower/luz
+  website: https://acuteflower.github.io/luz/index.html
+  other:
+    - label: LuzLink co-op (separate entry)
+      url: https://github.com/acuteflower/luzlink
+maturity: early-alpha
+maturity_note: Three 1.0.0 release candidates (2026-12-13 to 2026-12-14) with installer and updater; little outside adoption (1 star) and no activity since 2026-12-14.
+capabilities:
+  asi_loading: done
+  plugin_api: done
+  docs: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-14
+    type: release
+    note: v1.0.0-rc.3 pre-release.
+    url: https://github.com/acuteflower/luz/releases/tag/v1.0.0-rc.3
+  - date: 2026-12-13
+    type: release
+    note: v1.0.0-rc.1, first pre-release.
+    url: https://github.com/acuteflower/luz/releases/tag/v1.0.0-rc.1
+red_flags:
+  - Prebuilt unsigned installer executable that installs and updates components.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

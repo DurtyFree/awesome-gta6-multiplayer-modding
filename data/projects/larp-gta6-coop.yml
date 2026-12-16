@@ -1,0 +1,32 @@
+id: larp-gta6-coop
+name: larp-gta6-coop
+category: coop
+summary: Two-player online free-roam co-op DLL plus single-EXE auto-launcher for the larp PC port of the Xbox build (NVIDIA and AMD).
+description: |
+  The project ships a co-op DLL, a "Player 2 companion bot" executable and a launcher that detects the GPU, downloads the matching port build and the mod pack, and sets up host or join with invite codes and UPnP. The README lists 60 Hz ped and vehicle sync, outfit sync and a host story-save that joining players share.
+source: open
+languages: [Rust]
+links:
+  repo: https://github.com/marcuslennander-svg/larp-gta6-coop
+maturity: prototype
+maturity_note: Code and frequent releases (v4.3.2) with claimed on-foot and vehicle sync, but no footage or independent test reports found; last activity 2026-12-09.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: "no"
+  launcher: done
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+events:
+  - date: 2026-12-09
+    type: release
+    note: v4.3.2.
+    url: https://github.com/marcuslennander-svg/larp-gta6-coop/releases
+red_flags:
+  - No license file.
+  - Launcher EXE automatically downloads the port build and prebuilt mod binaries.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

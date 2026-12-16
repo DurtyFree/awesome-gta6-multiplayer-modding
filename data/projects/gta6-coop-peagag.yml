@@ -1,0 +1,35 @@
+id: gta6-coop-peagag
+name: GTA VI Co-op Mod Universal (PeagaG)
+category: coop
+summary: Standalone Rust online co-op mod with a rooms menu, passenger riding, shared combat and NPC replication via a relay, for the LarpCity PC port; Portuguese README.
+description: |
+  A standalone co-op mod (dxgi.dll plus a core DLL) for build 1.0.2.1 on LarpCity. Players join rooms through an F5 menu using a relay server; the README lists passenger riding in the partner's car, 3D name tags, synced shots, replicated police cars and nearby NPCs, time/weather sync and revive.
+source: open
+languages: [Rust]
+links:
+  repo: https://github.com/PeagaG/gta6-coop-mod
+maturity: prototype
+maturity_note: Code with a long feature list but all releases (up to v1.4.10) were published within a few hours on 2026-12-11 with no activity since; no footage or test reports found.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  combat_sync: partial
+  npc_sync: partial
+  world_sync: partial
+  dedicated_server: "no"
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-11
+    type: release
+    note: v1.4.10 (last of a same-day burst of releases).
+    url: https://github.com/PeagaG/gta6-coop-mod/releases
+red_flags:
+  - No license.
+  - Default config points to a hard-coded third-party relay IP address.
+  - README asks users to paste an install prompt into an AI coding agent that downloads and installs DLLs.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

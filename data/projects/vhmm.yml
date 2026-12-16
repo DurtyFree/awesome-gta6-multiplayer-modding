@@ -1,0 +1,31 @@
+id: vhmm
+name: VHMM (ViceHook Mod Menu)
+category: framework
+summary: ViceHook plugin for GTA VI that provides one shared in-game menu other ViceHook plugins add their own tabs to, through a single-header C API.
+description: |
+  Instead of each mod bringing its own menu and keys, a plugin includes vhmm.h, adds a tab with rows (toggles, numbers, choices, actions) and receives callbacks; VHMM draws the menu and handles keyboard and controller input. Plugins still run when VHMM is not installed.
+  It requires ViceHook and supports VIctory, foxhound, darner and larp.
+source: open
+license: MIT
+languages: [C++]
+aliases: [ViceHook Mod Menu]
+links:
+  repo: https://github.com/Woovie/vicehook-mod-menu
+maturity: prototype
+maturity_note: Source and API header only, pushed in a single session on 2026-12-06; no releases and no evidence of other plugins using it.
+capabilities:
+  plugin_api: done
+  docs: partial
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-06
+    type: created
+    note: Repository created and pushed the same day.
+    url: https://github.com/Woovie/vicehook-mod-menu
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

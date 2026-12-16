@@ -1,0 +1,31 @@
+id: shadcn-vi
+name: shadcn-vi
+category: framework
+summary: Header-only C++20 immediate-mode UI library bringing the shadcn/ui design system (about 55 components, Lucide-style icons) to ScriptHook VI mod menus and overlays.
+description: |
+  shadcn-vi draws every component with the three primitives a ScriptHook VI mod has (rectangle, text, tinted image), so menus need no Direct3D hook or extra DLL. It includes themes, controller input and focus, Unicode text and a preview renderer.
+  It was written for modpapi's ScriptHook VI, whose repository was removed around 2026-12-15; phone-kit reuses its design system.
+source: open
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/dazacode/shadcn-vi
+  website: https://dazacode.github.io/shadcn-vi/
+maturity: early-alpha
+maturity_note: Tagged v1.0.0 on 2026-12-13, but the README roadmap still lists 1.0 goals as open; no stars and no activity since 2026-12-14. The script hook it targets is gone.
+capabilities:
+  plugin_api: "no"
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-13
+    type: release
+    note: v1.0.0 released.
+    url: https://github.com/dazacode/shadcn-vi/releases/tag/v1.0.0
+red_flags:
+  - Depends on ScriptHook VI (modpapi), which is no longer available.
+last_reviewed: 2026-12-16

@@ -1,0 +1,41 @@
+id: tek-multiplayer-prototype
+name: TeK multiplayer prototype
+category: coop
+summary: Private multiplayer build of an unofficial GTA VI PC port, shown only in a short video on 2026-11-26; never released.
+description: |
+  A roughly 36-second clip highlighted by TeK, a member of an unofficial PC port team, showed two players meeting at the airport and driving toward each other; coverage mentions proximity chat and 25-30 FPS (FPS claim unverified). The build stayed private to the group and the original post was deleted.
+  No public build exists; any download claiming to be this prototype is fake.
+source: closed
+links:
+  other:
+    - label: Dexerto article (2026-11-27)
+      url: https://dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644
+    - label: VideoCardz article
+      url: https://videocardz.com/newz/modders-add-multiplayer-to-unofficial-gta-vi-pc-port
+    - label: Game Rant article
+      url: https://gamerant.com/gta-6-co-op-multiplayer-pc-mod-voice-chat/
+maturity: prototype
+maturity_note: Only evidence is one short private demo video of two players with synced characters and vehicles; no build, code or further footage.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  voice_chat: unknown
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (press)
+  created: 2026-11-26
+  created_source: https://dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644
+events:
+  - date: 2026-11-27
+    type: news
+    note: Dexerto, VideoCardz and Game Rant report the private two-player demo; original post deleted.
+    url: https://dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644
+  - date: 2026-11-26
+    type: video
+    note: Demo video of two players shared publicly (no release).
+red_flags:
+  - No public build; any download claiming to be this prototype is fake.
+  - Built on an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

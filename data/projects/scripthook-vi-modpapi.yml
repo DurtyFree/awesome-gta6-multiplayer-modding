@@ -1,0 +1,42 @@
+id: scripthook-vi-modpapi
+name: ScriptHook VI (modpapi)
+category: scripthook
+summary: Removed script hook with C ABI plugin SDK, typed NativeDB, fiber scripts and D3D12 overlay for story mode on the Xbox-build PC ports and jailbroken PS5.
+description: |
+  ScriptHook VI by modpapi provided a script hook, a C ABI plugin SDK, a typed NativeDB, fiber-based scripts, a D3D12 overlay and a mod-menu toolkit with a fail-closed online guard. Its archived README described it as pre-alpha, running on the Xbox 1.0.2.1 executable under a VIctory-based layer, with a separate PS5 repository and an "shvi" install CLI.
+  It was licensed GPL-3.0-or-later and several co-op mods (TwinPort, 4PlayersCoop) bundle or reference it. The repository and the modpapi account disappeared between 14 and 16 December 2026 with no announcement found.
+source: open
+license: GPL-3.0-or-later
+links:
+  repo: https://github.com/modpapi/scripthook-vi
+  other:
+    - label: Wayback Machine snapshot (2026-12-14)
+      url: https://web.archive.org/web/20261214041100/https://github.com/modpapi/scripthook-vi
+    - label: Wayback Machine snapshot (2026-12-12)
+      url: https://web.archive.org/web/20261212142054/https://github.com/modpapi/scripthook-vi
+maturity: prototype
+maturity_note: Archived README called it pre-alpha (status dated 2026-12-02); hook, overlay and sample trainer worked in story mode on the Xbox executable under a compatibility layer. About 85 stars and 50 commits when last archived.
+capabilities:
+  native_invocation: done
+  script_threads: done
+  plugin_api: done
+  native_db: done
+  public_release: done
+status: removed
+status_note: Repository and the modpapi GitHub account return 404 (last archived alive 2026-12-14; checked 2026-12-16). No reason or announcement found.
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+events:
+  - date: 2026-12-16
+    type: removed
+    note: Repository and account return 404 (last Wayback capture alive 2026-12-14).
+    url: https://github.com/modpapi/scripthook-vi
+  - date: 2026-12-14
+    type: other
+    note: Last Wayback snapshot of the live repository (about 85 stars).
+    url: https://web.archive.org/web/20261214041100/https://github.com/modpapi/scripthook-vi
+red_flags:
+  - Installer was a remote script piped into the shell (curl | bash / irm | iex).
+  - Repository and account deleted without notice; mirrors or re-uploads are unverified.
+last_reviewed: 2026-12-16

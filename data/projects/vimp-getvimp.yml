@@ -1,0 +1,38 @@
+id: vimp-getvimp
+name: VIMP (getvimp.com)
+category: multiplayer
+summary: "Small open-source GTA VI multiplayer for the VODKA layer: ASI client plugin, Node.js server with JavaScript resources, launcher and a central server list."
+description: |
+  VIMP (Vice-City-Multiplayer organisation) installs a VIMP.asi plugin into VODKA's mods folder and joins servers picked in its launcher. Servers run on Node.js or Docker, are listed in a central server list and can push mod folders and server-side JavaScript resources.
+  Not related to VI:MP (vimp.app) or VI:MP by SuccessorFX.
+source: open
+license: Apache-2.0
+languages: [TypeScript]
+links:
+  repo: https://github.com/Vice-City-Multiplayer/VIMP
+  website: https://getvimp.com
+  docs: https://docs.getvimp.com
+  other:
+    - label: Discord (temporary invite, expires 2027-01-13)
+      url: https://discord.gg/Tv7yppXmz
+maturity: early-alpha
+maturity_note: Eleven releases (v0.3.0 to v0.10.1) all on 2026-12-13; README documents joining, /tp into another player's car as passenger, chat commands and a bot client for testing. No independent gameplay footage found.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: done
+  server_scripting: done
+  custom_assets: partial
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+red_flags:
+  - Server installer is piped from the website into 'sudo bash'.
+  - Servers push native .asi mods into players' game folders.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

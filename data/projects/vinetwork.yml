@@ -1,0 +1,28 @@
+id: vinetwork
+name: ViNetwork
+category: multiplayer
+summary: Open-source, game-agnostic Rust multiplayer platform aimed at GTA VI (sharded servers, Luau scripting, launcher, voice); GTA VI adapter on hold, tested with mocks only.
+description: |
+  ViNetwork targets a FiveM/RageMP-style stack: dedicated server cluster sharded by map regions, injected client runtime, Luau scripting, management API, server list, TUF-based launcher and a voice SFU.
+  Everything is built and tested against a mock world and mock client. The README says the GTA VI client adapter is on hold for legal and platform reasons.
+source: open
+license: Apache-2.0
+languages: [Rust, C++]
+links:
+  repo: https://github.com/nicugnm/ViNetwork
+maturity: prototype
+maturity_note: Milestones M0-M5 implemented against mocks; no game integration. Its 50,000-player goal is not tested in any game.
+capabilities:
+  player_sync: "no"
+  dedicated_server: partial
+  server_scripting: partial
+  voice_chat: partial
+  launcher: partial
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Very large player-count claims verified only with mock clients.
+last_reviewed: 2026-12-16

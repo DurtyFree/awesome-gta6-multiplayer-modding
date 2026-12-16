@@ -1,0 +1,41 @@
+id: americasm
+name: AmericasM
+category: multiplayer
+summary: Open-source Rust multiplayer mod for GTA VI PC ports with a native launcher and dedicated server scripting in Lua 5.4, C# (.NET 8), JavaScript and WASM.
+description: |
+  AmericasM (americasm.tech) ships a Windows launcher that detects many runner forks (larp, VODKA and others) and a dedicated server for Windows, Linux or macOS that does not need the game.
+  Servers read FiveM-style fxmanifest.lua and server.cfg; version 3.0 added proximity voice with radio and phone calls, synced car damage and shared parked cars, an ASX roleplay framework and about 2,100 named natives for client scripts.
+  Not related to the "Americas Launcher" port launcher.
+source: open
+license: AGPL-3.0
+languages: [Rust, Lua, C#]
+links:
+  repo: https://github.com/Vonsek/AmericasM
+  website: https://americasm.tech/
+  discord: https://discord.gg/8CRqESWxuS
+  other:
+    - label: Server list
+      url: https://americasm.tech/servers
+maturity: alpha
+maturity_note: Public releases (v3.3.0 on 2026-12-16, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified.
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  npc_sync: partial
+  combat_sync: done
+  dedicated_server: done
+  server_scripting: done
+  client_scripting: done
+  voice_chat: done
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+red_flags:
+  - Prebuilt installer that downloads and installs client files.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

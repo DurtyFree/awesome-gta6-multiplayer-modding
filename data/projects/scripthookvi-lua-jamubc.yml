@@ -1,0 +1,37 @@
+id: scripthookvi-lua-jamubc
+name: ScriptHookVI (jamubc)
+category: framework
+summary: Rust Lua script engine injected into the GTA VI process; ships no game addresses or native names, with a companion Lua trainer (NativeTrainerVI).
+description: |
+  The library runs Lua scripts inside a process: memory read/write, function calls, signature scanning, overlay drawing and a menu library. The repository is engine-only and contains no game-specific data; the build optionally compiles one source file that is not published.
+  It is developed under Wine on Linux; Windows is unverified per the README. NativeTrainerVI is a trainer written for it.
+source: open
+license: MIT
+languages: [Rust, Lua]
+links:
+  repo: https://github.com/jamubc/ScriptHookVI
+  docs: https://docs.page/jamubc/ScriptHookVI
+  other:
+    - label: NativeTrainerVI
+      url: https://github.com/jamubc/NativeTrainerVI
+maturity: prototype
+maturity_note: No releases; activity limited to 2026-11-25 and 2026-11-26. Game-specific parts (addresses, natives) are not published.
+capabilities:
+  native_invocation: "no"
+  script_threads: partial
+  native_db: "no"
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-11-26
+    type: commit
+    note: Last push; companion NativeTrainerVI pushed the same day.
+    url: https://github.com/jamubc/ScriptHookVI
+red_flags:
+  - Generic process injector (ScriptHookVI-inject.exe) with arbitrary memory read/write.
+  - Name collides with other unrelated "ScriptHookVI" projects.
+last_reviewed: 2026-12-16

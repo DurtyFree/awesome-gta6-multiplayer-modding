@@ -1,0 +1,43 @@
+id: sawgrass
+name: Sawgrass
+category: multiplayer
+summary: Multiplayer platform for GTA VI ports with a Rust dedicated server, Luau game modes and a launcher; only the launcher source (AGPL-3.0) is public.
+description: |
+  Sawgrass (sawgrass.online) plans one shared world of up to 4,096 players per server, sandboxed Luau game modes and hosting with one command and short join codes.
+  The public repository holds only the Sawgrass Launcher and its releases; the server, client module and the rest of the platform are developed in private repositories. The README says it is built by people and AI agents.
+source: mixed
+license: AGPL-3.0
+languages: [Python, Rust, Luau]
+links:
+  repo: https://github.com/grass-mp/sawgrass
+  website: https://sawgrass.online
+  discord: https://discord.gg/gvYN6hWGsa
+  other:
+    - label: X / Twitter
+      url: https://x.com/sawgrass_mp
+    - label: Telegram
+      url: https://t.me/sawgrass_mp
+maturity: prototype
+maturity_note: "Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.25 is public; server and client are closed and limited to testers."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  combat_sync: partial
+  dedicated_server: partial
+  server_scripting: partial
+  voice_chat: planned
+  launcher: done
+  server_browser: done
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+  created: 2026-11-26
+  created_source: Discord server 'Sawgrass' created (snowflake date); repository created 2026-12-10
+red_flags:
+  - Server and client module are closed source; only the launcher is published.
+  - 4,096-player claim is backed only by bot load tests.
+  - Requires an unofficial PC port of a leaked console build.
+notes: GitHub does not detect the license file; the README states the launcher is AGPL-3.0.
+last_reviewed: 2026-12-16

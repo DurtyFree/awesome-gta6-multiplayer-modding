@@ -1,0 +1,34 @@
+id: openrage-ragetools
+name: OpenRage (ragetools)
+category: tooling
+summary: 'Rust editor, CLI and library for RAGE game files (GTA VI, GTA V, RDR 2): browse, view, edit and save assets, build
+  mods; includes a GTA VI loose-file mod loader.'
+description: |
+  One editor, one command line and one Rust library for Rockstar RAGE games. Reads keys from the user's own executable. For GTA VI it ships a loader (or_loader.dll) that serves loose files from a mods folder without rewriting archives. Same team publishes the rage.tools native reference.
+source: open
+license: MIT
+languages:
+- Rust
+aliases:
+- openragee/openrage
+links:
+  repo: https://github.com/ragetools/openrage
+  other:
+  - label: rage.tools (same team)
+    url: https://rage.tools/
+maturity: alpha
+maturity_note: Pre-1.0 releases v0.1.0 (2026-11-23) and v0.2.0 (2026-11-30); README shows editing and saving files and a mods-folder
+  loader for GTA VI. No push since 2026-12-08.
+capabilities:
+  archive_read: done
+  archive_write: done
+  asset_view: done
+  asset_export: partial
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+notes: Unrelated to Two-Play/openRAGE (listed separately as openrage-two-play).
+last_reviewed: 2026-12-16

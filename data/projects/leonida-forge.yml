@@ -1,0 +1,32 @@
+id: leonida-forge
+name: Leonida Forge
+category: tooling
+summary: 'Open-source GTA VI research and modding toolkit: Rust desktop explorer and lforge CLI with asset viewer, script
+  decompiler and format converters.'
+description: |
+  Community project building a GPUI desktop app (Windows, Direct3D 12 viewport) and CLI for archive exploration, metadata decoding, animation and audio preview, with script decompilation and Blender integration planned or in progress. Not related to the "Leonida" PC port.
+source: open
+license: GPL-3.0
+languages:
+- Rust
+links:
+  repo: https://github.com/leonidaforge/leonida-forge
+  discord: https://discord.gg/PJgVZCuWGf
+  other:
+  - label: Format research repository
+    url: https://github.com/leonidaforge/research
+maturity: alpha
+maturity_note: Beta pre-releases (beta-15-1 on 2026-12-14) for Windows desktop and Linux CLI; format research kept in a separate
+  repository.
+capabilities:
+  archive_read: done
+  archive_write: unknown
+  asset_view: done
+  asset_export: partial
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

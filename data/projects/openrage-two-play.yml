@@ -1,0 +1,30 @@
+id: openrage-two-play
+name: OpenRAGE (Two-Play)
+category: tooling
+summary: 'Cross-platform open-source OpenIV successor for GTA V and RDR 2 with a read-only GTA VI preview: browse RPF9 archives,
+  3D map, models, sounds and videos.'
+description: |
+  Explorer and modding toolkit for RAGE games on Windows, Linux and macOS. For GTA V it replaces textures and sounds and installs .oiv packages; for GTA VI it browses and searches archives, flies over the map in 3D and previews models, textures, animations, sounds and videos. Its script reader is used by the openRAGE-org natives database.
+source: open
+license: GPL-3.0
+languages:
+- Rust
+links:
+  repo: https://github.com/Two-Play/openRAGE
+  website: https://openrage.dev/
+  docs: https://openrage.dev/gta-vi/
+maturity: alpha
+maturity_note: Mature for GTA V/RDR 2 (v0.9.0 on 2026-12-16); GTA VI support is a read-only preview per README, so rated alpha
+  for GTA VI.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: unknown
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

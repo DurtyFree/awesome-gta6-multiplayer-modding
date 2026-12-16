@@ -1,0 +1,36 @@
+id: vi-scripthook-js
+name: vi-scripthook (vi-city)
+category: scripthook
+summary: Rust script hook for GTA VI that runs JavaScript (QuickJS) scripts calling game natives, with a desktop editor app and an MCP server for AI agents; larp port, story mode.
+description: |
+  vi-scripthook loads through an xinput1_4.dll proxy in larp's bin folder, finds the native commands and runs .js scripts on its own script thread, reloading them on F11. Scripts can import each other's exports and draw RmlUi documents.
+  The desktop app edits and runs scripts with native completion; vi-mcp.exe exposes native lookup, code execution and logs to MCP clients over a local HTTP endpoint. Native names and signatures come from a decompiler and are described as leads, not guarantees.
+source: open
+license: MIT
+languages: [Rust, JavaScript]
+links:
+  repo: https://github.com/vi-city/vi-scripthook
+  docs: https://docs.vicity.dev/scripthook/
+maturity: early-alpha
+maturity_note: Self-described beta with releases v0.1.0-beta.1 to v0.1.0 (2026-12-08 to 2026-12-09); single game build and port, 1 star, no activity since 2026-12-10.
+capabilities:
+  native_invocation: done
+  script_threads: done
+  hot_reload: done
+  native_db: partial
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-09
+    type: release
+    note: v0.1.0 released.
+    url: https://github.com/vi-city/vi-scripthook/releases/tag/v0.1.0
+red_flags:
+  - Unsigned xinput1_4.dll proxy loader.
+  - Runs a local MCP server that can execute code in the game process.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

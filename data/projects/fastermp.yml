@@ -1,0 +1,47 @@
+id: fastermp
+name: FasterMP
+category: multiplayer
+summary: Open-source Rust multiplayer mod for larp, VODKA and other PC runners with Luau resources, chat, voice and a server list; jailbroken PS5s can join via a bridge.
+description: |
+  FasterMP (repository renamed from traidy2222/sixm; the README still calls it SixM) loads into any runner with a mod loader. Each server's game mode is made of Luau resources sent to players, with guides for porting FiveM scripts.
+  Since build 194 a jailbroken PS5 can join the same servers through a bridge ELF. The community uses Fluxer instead of Discord.
+source: open
+license: GPL-3.0
+languages: [Rust, Luau]
+aliases: [SixM (traidy2222)]
+links:
+  repo: https://github.com/traidy2222/FasterMP
+  fluxer: https://fluxer.gg/5G405E0X
+  other:
+    - label: Third-party server dashboard
+      url: https://github.com/PocketYogurt/fastermp-dashboard
+maturity: alpha
+maturity_note: Public releases (protocol p11, build p11.199 on 2026-12-16) with launcher, hosting guide and scripting docs. Players can see each other, drive, fight, chat and talk; PS5 clients cannot yet hit PC players, use voice or crouch.
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  combat_sync: done
+  dedicated_server: done
+  server_scripting: done
+  client_scripting: done
+  voice_chat: done
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+events:
+  - date: 2026-12-16
+    type: release
+    note: Build p11.199 released.
+    url: https://github.com/traidy2222/FasterMP/releases
+red_flags:
+  - Prebuilt launcher zip and self-updating mod DLLs.
+  - Ships a bridge ELF for jailbroken PS5 consoles.
+  - Same original name as several unrelated 'SixM' projects.
+  - Requires an unofficial PC port of a leaked console build.
+notes: The XEL roleplay framework (xel-framework/xel) targets 'SixM' servers with Luau, which matches this project. Partly ported from TideOPL/GotTwoApples, credited in the README.
+last_reviewed: 2026-12-16

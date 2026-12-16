@@ -1,0 +1,41 @@
+name: 🔄 Update a tracked project
+description: Report new activity, a status or maturity change, new links, or that a project is dead or gone.
+title: "[Update] "
+labels: ["update"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Name or id as shown in the list (e.g. `vi-mp`).
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What changed?
+      multiple: true
+      options:
+        - New release / devlog / sign of activity
+        - Development state (maturity) changed
+        - New or changed links (repo moved, new Discord invite, new website)
+        - Project discontinued / announced end
+        - Repository, website or Discord removed
+        - Wrong information in the list
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change in the list?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Dated links (announcement, commit, video, screenshot of an announcement).
+    validations:
+      required: true

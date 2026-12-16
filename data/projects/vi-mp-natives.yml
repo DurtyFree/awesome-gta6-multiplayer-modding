@@ -1,0 +1,29 @@
+id: vi-mp-natives
+name: VI:MP natives
+category: research
+summary: JSON catalog of GTA VI natives and of the VI:MP scripting API, synced hourly from the VI:MP repo; shown at vimp.app/natives.
+description: |
+  Sibling repository of the VI:MP multiplayer project. Publishes natives-named.json and natives-unnamed.json (FiveM-style names, game names, hashes, types), VI:MP's own name findings and its scripting functions and events. The native data derives from the ScriptHook VI NativeDB (CC BY 4.0) via ViceHook; VI:MP's layer is GPL-3.0-or-later.
+source: open
+languages:
+- Python
+links:
+  repo: https://github.com/VI-MP/natives
+  docs: https://vimp.app/natives
+  other:
+  - label: VI:MP main repository
+    url: https://github.com/VI-MP/VI-MP
+maturity: alpha
+maturity_note: Generated catalog (named and unnamed natives with return and argument types) synced automatically from VI-MP/VI-MP;
+  browsable web reference exists.
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  documentation: partial
+  browser_ui: done
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

@@ -1,0 +1,26 @@
+id: sixadmin
+name: SixAdmin
+category: tooling
+summary: 'Self-hosted web dashboard for SixM (traidy2222) multiplayer servers: start/stop, live console, player moderation
+  and resource controls.'
+description: |
+  Rust and TypeScript server supervisor for the SixM multiplayer project by traidy2222 (since renamed FasterMP). Independent community project, not by the SixM developers.
+source: open
+license: GPL-3.0
+languages:
+- Rust
+- TypeScript
+links:
+  repo: https://github.com/sixM-mod/SixAdmin
+maturity: early-alpha
+maturity_note: Preview builds v0.3.0-beta.3 to beta.5 within two days (2026-12-15) for SixM builds 191 and 192; README advises
+  using a disposable server.
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- Preview binaries are unsigned.
+last_reviewed: 2026-12-16

@@ -1,0 +1,25 @@
+id: gtavi-natives-db-argonz
+name: gtavi-natives-db (argonz-dev)
+category: research
+summary: Collaborative GTA VI 1.0.2.1 native database with wrapper/implementation RVAs, confidence tiers, control hashes and
+  VI:MP role-play research notes.
+source: open
+license: MIT
+languages:
+- Python
+links:
+  repo: https://github.com/argonz-dev/gtavi-natives-db
+maturity: alpha
+maturity_note: 'README: 6,832 natives indexed, 2,177 named (2,037 from VI:MP upstream, 134 statically verified), 43 control
+  hashes. Single day of commits (2026-12-12).'
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  documentation: partial
+  browser_ui: 'no'
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

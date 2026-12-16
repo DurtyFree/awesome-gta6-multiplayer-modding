@@ -1,0 +1,92 @@
+name: ➕ Suggest a project
+description: Suggest a GTA VI multiplayer platform, co-op mod, script hook, scripting framework, native database or modding tool.
+title: "[Add] "
+labels: ["new-project"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the overview complete. This list tracks **platforms and frameworks**, not individual mods (cars, skins, standalone trainers without a plugin API), not cheats and not PC ports.
+        Listing is not an endorsement: we never verify or recommend downloads.
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Multiplayer platform
+        - Co-op mod
+        - Script hook / mod loader
+        - Scripting framework / SDK
+        - Native database / research
+        - Modding tool
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Repository, website, Discord or Fluxer invite, forum thread, announcement video. One per line.
+      placeholder: |
+        https://github.com/owner/repo
+        https://discord.gg/xxxx
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What is it?
+      description: One or two neutral sentences. What does it do, and how far along is it?
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source availability
+      options:
+        - Open source
+        - Closed source
+        - Partly open
+        - Unknown
+  - type: dropdown
+    id: maturity
+    attributes:
+      label: Development state (best guess)
+      options:
+        - Concept / announced only
+        - Prototype / proof of concept
+        - Early alpha (core feature works in a limited way)
+        - Alpha (testers can use it)
+        - Beta (public testing)
+        - Released
+        - Unknown
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence of activity
+      description: Dated links that show it exists and is being worked on (commits, devlogs, videos, Discord announcements).
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your relation to the project
+      options:
+        - None, I just found it
+        - I am (one of) the authors
+        - Other
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: It is related to GTA VI and is a platform, framework, tool or multiplayer/co-op mod (not a single mod, cheat or "free download").
+          required: true
+        - label: It is not a PC port, compatibility layer, leaked build or decompiled game code (these are never listed).
+          required: true
+        - label: I searched the list and open issues and it is not already tracked.
+          required: true

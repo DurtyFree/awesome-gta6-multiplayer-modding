@@ -1,0 +1,33 @@
+id: ml6
+name: ML6
+category: scripthook
+summary: Native modding framework and RAGE 9 SDK for GTA VI on jailbroken PS5 (01.002.001) with an in-game MODS tab, hot-reloadable plugins, scripting and experimental custom assets.
+description: |
+  ML6 is a PS5 payload (ML6.elf) that loads up to 16 .g6mod C plugins, verified .g6patch binary patches, plain-text .g6s scripts and experimental .g6mesh assets, and adds a MODS tab to the pause-menu settings. Plugins can be hot-pushed from a PC over the LAN.
+  The SDK includes headers, RAGE 9 databases, Python CLI tools and 16 plugin sources. Most files are MIT; one loader file ported from ps5debug-NG is GPL-3.0.
+source: open
+license: MIT AND GPL-3.0-only
+languages: [C, Python]
+links:
+  repo: https://github.com/ClumsyPandal1/ML6
+maturity: early-alpha
+maturity_note: v0.1-alpha with preloaded example mods; the README reports long live test sessions on PS5 firmware 11.60. All activity happened on 2026-12-03 and 2026-12-04.
+capabilities:
+  script_threads: done
+  plugin_api: done
+  hot_reload: done
+  native_db: partial
+  docs: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-03
+    type: release
+    note: v0.1-alpha pre-release.
+    url: https://github.com/ClumsyPandal1/ML6/releases/tag/v0.1-alpha
+red_flags:
+  - Kernel-level payload for jailbroken PS5 consoles.
+last_reviewed: 2026-12-16

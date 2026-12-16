@@ -1,0 +1,35 @@
+id: mod-loader-ext
+name: Mod Loader Ext
+category: scripthook
+summary: Extension DLL for the VIctory/Darner ports' mods folder that serves rebuilt .rpf archives and loose files over game paths without writing to the game install.
+description: |
+  mod_loader_ext.dll adds an archive and loose-file layer to the port's existing DLL mods folder. Each data mod is a subfolder with optional mod.json, rpf/ and files/ directories; later folders win on conflicts and a .disabled marker skips a mod.
+  It switches off the archive signature check in memory. The author's DualSense input mod is the first mod that depends on it.
+source: open
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/mexht/mod-loader-ext
+  other:
+    - label: DualSense input mod (uses it)
+      url: https://github.com/mexht/dualsense-input-mod
+maturity: early-alpha
+maturity_note: v0.1.0 with one documented test run on 2026-12-06 (VIctory-xmem fork under Proton) in which both redirects worked. All activity happened on a single day.
+capabilities:
+  asi_loading: "no"
+  native_invocation: "no"
+  docs: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+events:
+  - date: 2026-12-06
+    type: release
+    note: v0.1.0 released.
+    url: https://github.com/mexht/mod-loader-ext/releases/tag/v0.1.0
+red_flags:
+  - Patches the game's archive signature check in memory.
+  - Requires an unofficial PC port (VIctory/Darner) of a leaked console build.
+last_reviewed: 2026-12-16

@@ -1,0 +1,44 @@
+id: rage-tools-natives
+name: rage.tools / vi-natives
+category: research
+summary: 'Searchable GTA VI native reference (rage.tools) backed by ragetools/vi-natives: one file per native with hash, name,
+  confidence, signature and research notes.'
+description: |
+  vi-natives stores one Markdown file per native (hash, name, aliases, confidence, signature, description and the handler research behind the name) for build xboxsx-930 (Xbox Series 1.0.2.1), plus rage::par structs and enums. A dist-branch natives.json is published on every push. rage.tools is a static site reading that data, with a joaat hash calculator and a catalogue of vehicles, weapons, peds, objects and animations. Same team as the OpenRage editor.
+source: open
+languages:
+- Python
+- HTML
+links:
+  repo: https://github.com/ragetools/vi-natives
+  website: https://rage.tools/
+  other:
+  - label: rage.tools site source
+    url: https://github.com/ragetools/rage.tools
+  - label: vi-data (game data tables used by the site)
+    url: https://github.com/ragetools/vi-data
+maturity: alpha
+maturity_note: All 6,829 natives of the Xbox 1.0.2.1 build carry a name, each tagged with a confidence level (many are estimates).
+  Parser structs and enums included; JSON published on every push; static site with name-suggestion form.
+capabilities:
+  native_names: done
+  native_signatures: partial
+  documentation: partial
+  browser_ui: done
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / awesome-gta6-reverse-engineering)
+events:
+- date: 2026-12-08
+  type: commit
+  note: Last push to vi-natives.
+  url: https://github.com/ragetools/vi-natives
+- date: 2026-12-03
+  type: website
+  note: Last push to the rage.tools site repository.
+  url: https://github.com/ragetools/rage.tools
+red_flags:
+- vi-natives has no license file (the rage.tools site repo is MIT).
+last_reviewed: 2026-12-16

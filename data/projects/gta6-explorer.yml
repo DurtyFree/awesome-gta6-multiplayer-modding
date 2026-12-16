@@ -1,0 +1,28 @@
+id: gta6-explorer
+name: gta6x (gta6-explorer)
+category: tooling
+summary: Read-only Python toolkit for exploring GTA VI packages and extracting textures, audio, video, shaders and metadata
+  from the command line.
+source: open
+license: MIT
+languages:
+- Python
+aliases:
+- gta6x
+links:
+  repo: https://github.com/HolyRoses/gta6-explorer
+maturity: alpha
+maturity_note: Standard-library Python CLI covering archives, textures, audio, video, PSIN metadata, shaders and animation
+  inspection; no binary releases.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: partial
+  asset_export: done
+  asset_import: 'no'
+  public_release: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

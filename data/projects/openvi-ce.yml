@@ -1,0 +1,51 @@
+id: openvi-ce
+name: OpenVI-CE (Vice Labs / Se7enSins)
+category: tooling
+summary: 'Closed-source Windows toolkit by Vice Labs (Se7enSins) for exploring GTA VI files: RPF9 archive explorer, 3D model
+  viewer, document and audio viewers.'
+description: |
+  OpenIV-style toolkit for GTA VI developed by Vice Labs, a division of the Se7enSins forum. Its only public code-adjacent output is the GTA6-StringsDatabase file-name list (separate entry). The Vice Labs Discord had about 2,390 members on 2026-12-16.
+source: closed
+aliases:
+- OpenVice
+- Vice Labs
+links:
+  website: https://vice.se7ensins.com/openvice
+  discord: https://discord.gg/openvi-ce
+  forum: https://www.se7ensins.com/forums/forums/openvi-ce.1284/
+  other:
+  - label: GitHub organization
+    url: https://github.com/OpenVI-CE-Team
+  - label: Announcement thread
+    url: https://www.se7ensins.com/forums/threads/inside-openvi-ce-the-gta-vi-modding-toolkit-were-building-at-se7ensins.1936613/
+  - label: GTA6-StringsDatabase (public file-name data)
+    url: https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+maturity: unknown
+maturity_note: 'Org README calls it an active Windows desktop app; the forum announcement reportedly describes v0.3.0 (PS5
+  RPF9 support, script decompiler, save editor preview). Not verified: the site and forum block automated access.'
+capabilities:
+  archive_read: done
+  asset_view: partial
+  asset_export: unknown
+  archive_write: unknown
+  asset_import: unknown
+  public_release: unknown
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+  created: 2026-11-21
+  created_source: Vice Labs Discord guild creation date (from guild id 1573832333902086206)
+events:
+- date: 2026-11-28
+  type: other
+  note: GTA6-StringsDatabase published by the OpenVI-CE team.
+  url: https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
+- date: 2026-11-27
+  type: other
+  note: OpenVI-CE-Team GitHub organization created.
+  url: https://github.com/OpenVI-CE-Team
+red_flags:
+- Closed-source Windows executable distributed through a forum site.
+- Main page and forum return 403 to automated checks, so feature claims are only partly verified.
+last_reviewed: 2026-12-16

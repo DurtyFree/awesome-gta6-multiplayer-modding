@@ -1,0 +1,38 @@
+id: fruitbasket
+name: FruitBasket
+category: framework
+summary: Package manager / app store and SDK for apps on the in-game iFruit phone of GTA VI on jailbroken PS5 (01.002.001), with C and React Native app support.
+description: |
+  FruitBasket is a PS5 payload that adds an app store to the iFruit phone to install, update and remove phone apps and payloads, running up to eight at once. Apps are written in C or React Native with the FruitBasket SDK and can be served from third-party repositories listed in sources.txt.
+  Published apps include a frame-generation fork with a phone menu, a music player, a ped look switcher and a small game.
+source: open
+license: GPL-3.0
+languages: [C, JavaScript]
+links:
+  repo: https://github.com/hadobedo/FruitBasket
+  other:
+    - label: FruitBasket app repository
+      url: https://github.com/hadobedo/FruitBasket-repo
+maturity: alpha
+maturity_note: Regular releases up to v0.3.1 (2026-12-16), several published apps and an SDK with docs; the README still lists workarounds for apps not appearing.
+capabilities:
+  plugin_api: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-16
+    type: release
+    note: v0.3.1 released.
+    url: https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.1
+  - date: 2026-12-16
+    type: release
+    note: v0.3.0 released.
+    url: https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.0
+red_flags:
+  - Payload (ELF) for jailbroken PS5 consoles.
+  - Installs apps and payloads from user-added third-party repositories.
+last_reviewed: 2026-12-16

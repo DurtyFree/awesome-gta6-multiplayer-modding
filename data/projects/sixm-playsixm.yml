@@ -1,0 +1,67 @@
+id: sixm-playsixm
+name: SixM (sixm.win)
+category: multiplayer
+summary: "Multiplayer platform for the GTA VI Xbox-build PC ports: Windows launcher, dedicated server and sandboxed Lua 5.4 resources; public alpha."
+description: |
+  SixM (sixm.win, GitHub organisation PlaySixM) runs an official shared free-roam world called SixM Online plus community servers, with Lua 5.4 resources and HTML/CSS/JS interfaces.
+  Public repositories hold the launcher installer/updater source (MPL-2.0), the SDK (LuaLS annotations, offline test kit), docs, example resources and server packaging (including a Pterodactyl egg); the desktop client and multiplayer runtime are binary-only.
+  It needs the LarpCity or VODKA compatibility layers and a SixM account. It is a different project from getsixm.com and the other projects that use the SixM name.
+source: mixed
+license: MPL-2.0
+languages: [C#, Lua]
+aliases: [PlaySixM, SixM Online]
+links:
+  repo: https://github.com/PlaySixM/launcher
+  website: https://sixm.win/
+  discord: https://discord.gg/playsixm
+  fluxer: https://fluxer.gg/cNnlkKYl
+  docs: https://sixm.win/docs/
+  other:
+    - label: SDK repository
+      url: https://github.com/PlaySixM/sdk
+    - label: Docs repository
+      url: https://github.com/PlaySixM/docs
+    - label: Server packaging repository
+      url: https://github.com/PlaySixM/server
+    - label: Example resources
+      url: https://github.com/PlaySixM/resources
+    - label: Changelog
+      url: https://sixm.win/changelog/
+    - label: X / Twitter
+      url: https://x.com/PlaySixM
+maturity: alpha
+maturity_note: Public alpha launcher (v0.2.42 on the website, v0.2.41 on GitHub) with a live server directory and a downloadable community server. The site lists free roam, proximity voice, text chat, name tags, races and a character creator, and marks some features as still in testing. The runtime is closed, so these claims were not checked independently.
+capabilities:
+  player_sync: done
+  vehicle_sync: partial
+  dedicated_server: done
+  server_scripting: done
+  client_scripting: partial
+  voice_chat: done
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+  created: 2026-12-08
+  created_source: sixm.win domain registration (RDAP); Discord server created 2026-12-09
+events:
+  - date: 2026-12-16
+    type: website
+    note: Changelog lists launcher v0.2.42.
+    url: https://sixm.win/changelog/
+  - date: 2026-12-09
+    type: discord
+    note: Discord server 'SixM Community' created.
+    url: https://discord.gg/playsixm
+red_flags:
+  - Desktop client and multiplayer runtime are closed-source binaries; the installer exe is unsigned.
+  - Playing requires an online account with the project.
+  - 195 stars but 1 fork three days after the repository was created.
+  - Same name as several unrelated 'SixM' projects (getsixm.com, sixmcity.com, others).
+  - Requires an unofficial PC port of a leaked console build.
+notes: The MPL-2.0 license covers only the launcher installer/updater source in PlaySixM/launcher; the other PlaySixM repositories have no detected license.
+last_reviewed: 2026-12-16

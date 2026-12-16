@@ -1,0 +1,36 @@
+id: sixcore-maf
+name: SixCore / Limit Adjuster / Mods Folder Loader (maf)
+category: scripthook
+summary: Closed-source tools by "maf" for the GTA VI PC ports, listed on a mod site, including a small script hook (SixCore), an engine limit adjuster and a mods-folder file loader.
+description: |
+  SixCore is described as a small script hook that gives other mods access to natives, with an F8 native call trace, and that runs alongside ViceHook. Limit Adjuster raises engine pool limits and needs Mods Folder Loader, which makes the game read replacement files (modified RPF archives) from a separate folder via a winhttp.dll proxy.
+  No source repository or project page was found; the only public information is the mod-site listings.
+source: closed
+links:
+  website: https://gta6-mods.io/u/maf
+maturity: unknown
+maturity_note: v1.0.0 downloads are listed (Mods Folder Loader 79 downloads, SixCore 1, by 2026-12-16), but there is no source, documentation or footage to judge from.
+capabilities:
+  native_invocation: unknown
+  docs: "no"
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search, AllGTA6Mods tools category)
+  created: 2026-12-07
+  created_source: https://allgta6mods.com/mod/mods-folder-loader-maf/
+events:
+  - date: 2026-12-13
+    type: website
+    note: SixCore v1.0.0 listed.
+    url: https://allgta6mods.com/mod/sixcore-maf/
+  - date: 2026-12-12
+    type: website
+    note: Limit Adjuster v1.0.0 listed; Mods Folder Loader updated (first released 2026-12-07).
+    url: https://allgta6mods.com/mod/limit-adjuster-maf/
+red_flags:
+  - Closed-source DLLs distributed only through third-party mod sites; no source repository found.
+  - Mods Folder Loader installs as a winhttp.dll proxy.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

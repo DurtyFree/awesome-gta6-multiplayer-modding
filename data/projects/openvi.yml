@@ -1,0 +1,32 @@
+id: openvi
+name: OpenVI (TheoBIET)
+category: tooling
+summary: Open-source OpenIV-style file explorer and data-mining toolkit for GTA VI RPF9 archives with model viewer and 3D
+  world view; built by AI agents.
+description: |
+  Desktop explorer for Windows, macOS and Linux that browses the folders and RPF9 archives of a local install and builds a searchable index of vehicles, weapons, missions and assets. The README states it was built entirely by AI agents.
+source: open
+license: GPL-3.0
+languages:
+- TypeScript
+- Rust
+links:
+  repo: https://github.com/TheoBIET/OpenVI
+  website: https://theobiet.github.io/OpenVI/
+maturity: alpha
+maturity_note: Tauri desktop app with many releases (v0.31.0 on 2026-12-04); reads only unencrypted archive data, no decryption.
+  README labels it early development.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: done
+  asset_export: unknown
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- Installers are not code-signed and update themselves.
+last_reviewed: 2026-12-16

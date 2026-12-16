@@ -1,0 +1,52 @@
+id: vimp-successorfx
+name: VI:MP by SuccessorFX
+category: multiplayer
+summary: "Pre-alpha GTA VI multiplayer adapted from CitizenFX/FXServer (FiveM's codebase): client, FXServer builds and a txAdmin-based panel, by SuccessorFX."
+description: |
+  SuccessorFX (sfx.re) adapts the open CitizenFX client and FXServer stack to GTA VI and publishes the public client/runtime parts in successorfx/sfx and the sfxPanel admin panel (based on txAdmin). The playable client is downloaded from sfx.re.
+  The site has a server directory, docs with a native reference, a forum and a server licence portal. It links TeamViceM/ViceM-Project as the launcher frontend.
+  Not related to the VI-MP organisation (vimp.app).
+source: mixed
+languages: [C++, Lua, TypeScript]
+aliases: [SFX, SuccessorFX, ViceM]
+links:
+  repo: https://github.com/successorfx/sfx
+  website: https://sfx.re/
+  discord: https://discord.gg/GSBfjM4qQQ
+  fluxer: https://fluxer.gg/wejOJoUQ
+  docs: https://docs.sfx.re/
+  forum: https://forum.sfx.re/
+  other:
+    - label: sfxPanel (txAdmin-based)
+      url: https://github.com/successorfx/sfxPanel
+    - label: Organisation front page
+      url: https://github.com/successorfx/SuccessorFX
+    - label: ViceM launcher frontend
+      url: https://github.com/TeamViceM/ViceM-Project
+maturity: prototype
+maturity_note: VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal, which still lists visible movement between two real players as needing testing.
+capabilities:
+  player_sync: unknown
+  dedicated_server: done
+  server_scripting: partial
+  text_chat: partial
+  launcher: partial
+  server_browser: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+  created: 2026-11-26
+  created_source: Discord server 'VI:MP • SuccessorFX' created (snowflake date); sfx.re registered 2026-12-10
+events:
+  - date: 2026-12-15
+    type: website
+    note: "Journal: VI:MP 0.1.0 pre-alpha with client build 1012, FXServer build 5 and SFX Admin 0.1.0."
+    url: https://sfx.re/
+red_flags:
+  - Built on CitizenFX/FiveM code; Cfx.re has been owned by Rockstar since 2023, so takedown risk is high.
+  - The playable client is a closed binary downloaded from sfx.re; server licences go through the project's portal.
+  - Similar name to the unrelated VI:MP (VI-MP organisation).
+  - Requires an unofficial PC port of a leaked console build.
+notes: successorfx/sfx has no detected license; its README points to the upstream CitizenFX license.
+last_reviewed: 2026-12-16

@@ -1,0 +1,28 @@
+id: opensix-cyberpulse
+name: OpenSix (cyberpulse2077)
+category: tooling
+summary: 'Portable Windows archive browser for GTA VI''s Xbox build: search nested RPF9 archives, preview models, textures,
+  audio and video, export FBX, GLB or DDS.'
+source: open
+languages:
+- JavaScript
+links:
+  repo: https://github.com/cyberpulse2077/OpenSix
+maturity: alpha
+maturity_note: Releases up to v1.7.2 (2026-12-04) as a single exe; character assembly and model export shown in README. Unrelated
+  to mybugga/OpenSix.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- Custom non-commercial license (source-available, not OSI open source).
+- Distributed as a single prebuilt executable.
+last_reviewed: 2026-12-16

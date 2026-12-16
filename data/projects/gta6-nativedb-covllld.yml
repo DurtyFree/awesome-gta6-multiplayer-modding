@@ -1,0 +1,26 @@
+id: gta6-nativedb-covllld
+name: gta6-nativedb (Covllld)
+category: research
+summary: Raw dump of 6,820 GTA VI native hashes with thunk/implementation RVAs and argument-slot hints from the Xbox 1.0.2.1
+  executable (JSON, C++ header).
+source: open
+languages:
+- C++
+links:
+  repo: https://github.com/Covllld/gta6-nativedb
+maturity: prototype
+maturity_note: 'One-off extraction: hashes, RVAs, slot and return hints, no names. Created and last pushed on 2026-12-03.'
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  documentation: partial
+  browser_ui: 'no'
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- No license file.
+- README quotes the internal PDB path of the leaked Xbox build.
+last_reviewed: 2026-12-16

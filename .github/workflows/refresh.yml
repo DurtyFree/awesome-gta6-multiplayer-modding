@@ -1,0 +1,73 @@
+name: Refresh metrics
+
+# Weekly (and on demand): fetch stars, forks, Discord / Fluxer member counts and
+# repo activity, append history, regenerate README / project pages / sparklines.
+# After data changes on main it only re-renders, so history stays a weekly series.
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Mondays 05:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/projects/**"
+      - "scripts/**"
+      - "README.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/tracker.py validate
+      - name: Refresh metrics
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/tracker.py refresh
+      - name: Refresh metrics of new projects only
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          new_ids=$(python - <<'EOF'
+          import json, pathlib
+          snap = json.loads(pathlib.Path("data/snapshot.json").read_text()) if pathlib.Path("data/snapshot.json").exists() else {"projects": {}}
+          known = set(snap.get("projects", {}))
+          print(" ".join(p.stem for p in sorted(pathlib.Path("data/projects").glob("*.yml")) if p.stem not in known))
+          EOF
+          )
+          if [ -n "$new_ids" ]; then python scripts/tracker.py refresh --only $new_ids; else echo "No new projects"; fi
+      - run: python scripts/tracker.py render
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: refresh metrics $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Push rejected (attempt $attempt), rebasing on the latest main"
+            git pull --rebase origin main
+            python scripts/tracker.py render
+            if [ -n "$(git status --porcelain)" ]; then
+              git add -A
+              git commit -m "chore: re-render after rebase"
+            fi
+          done
+          exit 1

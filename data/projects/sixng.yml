@@ -1,0 +1,28 @@
+id: sixng
+name: SixNG Extractor
+category: tooling
+summary: 'Rust asset extractor for GTA VI (Xbox Series RPF9) with CLI and desktop app: 3D map streaming, models to glTF, textures,
+  rigged characters, animations, hair.'
+description: |
+  One Rust core library with a JSON-output CLI (sixng) and a desktop app (sixng-gui) to browse, preview and extract from a local install. Documents BCPack texture decoding, vehicle data, strand hair and head deltas in depth.
+source: open
+license: GPL-3.0
+languages:
+- Rust
+links:
+  repo: https://github.com/holdmysocks/SixNG
+maturity: beta
+maturity_note: Very active (v0.50.1 on 2026-12-16) with detailed per-format status tables; extraction covers nearly all textures
+  and most model types. Read/export only.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

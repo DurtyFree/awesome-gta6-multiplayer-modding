@@ -1,0 +1,27 @@
+id: gtavi-native-database-ragengineer
+name: GTAVI-Native-Database (RAGEngineer)
+category: research
+summary: Open GTA VI native database with hashes, parameter signatures and calling-convention types, plus C++20 invoker headers
+  for the Xbox build.
+description: |
+  Community native database targeting the Xbox Series build (game_scarlett_master.exe). Includes natives.json, a compact text reference, C++20 headers with a native invoker and pattern scanner, and docs on the 128-bit entity GUID ABI and scrThread runtime resolution.
+source: open
+license: MIT
+languages:
+- C++
+links:
+  repo: https://github.com/RAGEngineer/GTAVI-Native-Database
+maturity: alpha
+maturity_note: README lists 6,844 natives in 55 namespaces with signatures, a natives.json export, compilable C++20 headers
+  and a runtime setup guide for the Xbox build. How many names are confirmed is not stated.
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  documentation: partial
+  machine_readable: done
+  browser_ui: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

@@ -1,0 +1,31 @@
+id: phone-kit
+name: phone-kit
+category: framework
+summary: Open-source framework that adds HTML/CSS/JavaScript apps to the in-game iFruit phone in GTA VI on the PC ports, built on VISE and installed with Keystone.
+description: |
+  phone-kit adds app tiles to the iFruit home screen and renders local web pages (WebView2) onto the handset's screen, controlled with d-pad or keyboard. Apps can call into the game through a small API answered by Luau scripts and can read or extend other mods' files.
+  It optionally bundles the shadcn-vi design system; an example puts the VI Menu mod menu on the phone.
+source: open
+license: Apache-2.0
+languages: [JavaScript, CSS, Luau]
+links:
+  repo: https://github.com/dazacode/phone-kit
+  website: https://dazacode.github.io/phone-kit/
+maturity: early-alpha
+maturity_note: Four releases (v0.1.0 to v0.3.0) all on 2026-12-14 with in-game screenshots; no stars and no activity since that day.
+capabilities:
+  plugin_api: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-14
+    type: release
+    note: v0.3.0 released (fourth release that day).
+    url: https://github.com/dazacode/phone-kit/releases/tag/v0.3.0
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

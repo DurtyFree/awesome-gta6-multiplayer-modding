@@ -1,0 +1,36 @@
+id: vinet
+name: VINet
+category: framework
+summary: .NET Framework 4.8 script host for GTA VI in the style of ScriptHookVDotNet, running C# mods with hot reload as an .asi on ScriptHookVI (nanoeray).
+description: |
+  VINet is an .asi plugin for ScriptHookVI that starts the .NET runtime in the game and gives C# scripts typed native calls (about 110, each marked confirmed, observed or guessed), a small SHVDN-style API, coroutines, async ped spawning and an overlay.
+  It was tested on build 1.0.2.1 under larp with ScriptHookVI v0.8.1 and describes itself as early groundwork with breaking changes expected.
+source: open
+license: MIT
+languages: [C#, C++]
+links:
+  repo: https://github.com/Kassiter/VINet
+  other:
+    - label: ScriptHookVI (nanoeray), required base
+      url: https://github.com/nanoeray/ScriptHookVI
+maturity: early-alpha
+maturity_note: Works in game for a limited set of natives per the README; first release v0.1.0 on 2026-12-15.
+capabilities:
+  native_invocation: partial
+  script_threads: done
+  plugin_api: partial
+  hot_reload: done
+  docs: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-15
+    type: release
+    note: v0.1.0, first release.
+    url: https://github.com/Kassiter/VINet/releases/tag/v0.1.0
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

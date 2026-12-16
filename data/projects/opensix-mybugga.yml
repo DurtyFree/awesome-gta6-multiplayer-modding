@@ -1,0 +1,27 @@
+id: opensix-mybugga
+name: OpenSix (mybugga)
+category: tooling
+summary: 'C#/WPF OpenIV-style toolkit and mod loader for GTA VI, GTA V, GTA IV, RDR 2 and Max Payne 3: browse, view, extract
+  and edit archives; ASI and addon loading.'
+source: open
+license: MIT
+languages:
+- C#
+- C++
+links:
+  repo: https://github.com/mybugga/OpenSix
+maturity: early-alpha
+maturity_note: Three releases in eight days (v0.3.0 on 2026-12-14) claiming edit mode, mods folder, .oiv installer and a GTA
+  VI mod loader; little outside evidence of use yet. Unrelated to cyberpulse2077/OpenSix.
+capabilities:
+  archive_read: done
+  archive_write: partial
+  asset_view: done
+  asset_export: partial
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

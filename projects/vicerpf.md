@@ -1,0 +1,56 @@
+# vicerpf
+
+> OpenIV-style desktop app, CLI, TUI and library for GTA VI RPF9 archives (Xbox build): extract, search, convert and repack files, then build and install mods.
+
+[← Back to the list](../README.md#modding-tools) · Category: **Modding tools**
+
+By the author of ViceHook. Also available as a Rust crate, Python module and MCP server. Reads keys and cipher tables from the user's own executable; README instructions target the Xbox Series 1.0.2.1 build under PC compatibility layers.
+
+## At a glance
+
+| | |
+|---|---|
+| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
+| Maturity notes | Frequent releases (v0.3.4 on 2026-12-14); decrypts and rewrites archives and ships a mod loader DLL for rebuilt archives. Targets the Xbox build run through PC compatibility layers. |
+| Source | 🔓 Open source (MIT) |
+| Languages | Rust |
+| Repo | <https://github.com/0x000NULL/vicerpf> |
+| Website | <https://projects.ethanaldrich.net/vicerpf/> |
+| ViceHook Discord (author's server) | <https://discord.gg/JMUHz5CDF3> |
+| Created | 2026-12-01 <sub>(GitHub repository creation)</sub> |
+| First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
+| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-16 |
+
+## Latest metrics
+
+Checked 2026-12-16.
+
+- GitHub: ⭐ 16 stars · 🍴 5 forks · 👀 0 watchers · 4 open issues · state `ok` · latest release `v0.3.4` (2026-12-14)
+- Website: `up` (HTTP 200)
+
+<details><summary>Recorded history</summary>
+
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
+|---|---|---|---|---|---|---|---|
+| 2026-12-16 | 16 | 5 | 0 |  |  |  |  |
+
+</details>
+
+## Capabilities
+
+Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no · ❔ unknown
+
+| Capability | State |
+|---|---|
+| Read game archives | ✅ |
+| Write / repack archives | ✅ |
+| View assets | ✅ |
+| Export assets | ✅ |
+| Import / replace assets | ✅ |
+| Public release | ✅ |
+
+---
+
+<sub>Listed for tracking purposes only. Not tested, verified or endorsed. Not affiliated with Rockstar Games or Take-Two Interactive. See the [disclaimer](../README.md#disclaimer). Data: [`data/projects/vicerpf.yml`](../data/projects/vicerpf.yml) · [`data/history/vicerpf.csv`](../data/history/vicerpf.csv). Something wrong? [Report an update](https://github.com/DurtyFree/awesome-gta6-multiplayer-modding/issues/new?template=update-project.yml&title=%5BUpdate%5D+vicerpf&project=vicerpf).</sub>

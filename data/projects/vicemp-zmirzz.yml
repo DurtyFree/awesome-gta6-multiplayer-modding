@@ -1,0 +1,29 @@
+id: vicemp-zmirzz
+name: ViceMP (Zmirzz)
+category: multiplayer
+summary: Open-source Rust dedicated server, VODKA client plugin and Tauri launcher for GTA VI; two clients on one PC saw each other and exchanged damage.
+description: |
+  ViceMP has a dedicated server with a documented wire protocol (Noise NX encryption, compressed snapshots), a client plugin for the VODKA layer, a bot client and a portable launcher. It now bundles VISE as the script host after ScriptHook VI went offline.
+  Not related to the other "ViceMP" repositories on GitHub.
+source: open
+license: GPL-3.0
+languages: [Rust]
+links:
+  repo: https://github.com/Zmirzz/vicemp
+  website: https://zmirzz.github.io/vicemp/
+maturity: prototype
+maturity_note: Two game clients on one PC joined, saw each other move and exchanged damage (protocol 2). Newer protocols are verified only with simulated clients; two-machine play and the VISE-based client have not run in game yet.
+capabilities:
+  player_sync: partial
+  combat_sync: partial
+  dedicated_server: done
+  server_scripting: partial
+  launcher: partial
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

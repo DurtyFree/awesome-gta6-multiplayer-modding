@@ -1,0 +1,28 @@
+id: vi-mp-elaaabozak
+name: VI-MP (elaaabozak)
+category: multiplayer
+summary: Archived C++/Lua multiplayer source (server, client menus, ASI plugin) built for the VI-AIO runner bundle; unrelated to the VI-MP organisation.
+description: |
+  Server with Lua resources, bans and a public server list, client menus with server browser and Discord sign-in, and a VI-MP.asi plugin using a ScriptHookVI build. Releases were published only inside the author's VI-AIO runner bundle.
+  The README describes multiplayer as in testing and integration into the runner as undecided.
+source: open
+license: GPL-3.0
+languages: [C++, Lua]
+links:
+  repo: https://github.com/elaaabozak/VI-MP
+maturity: prototype
+maturity_note: Source only, marked 'in testing'; no standalone release and no footage found.
+capabilities:
+  player_sync: unknown
+  dedicated_server: partial
+  server_scripting: partial
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Builds were distributed only inside a PC port bundle (VI-AIO).
+  - Name collision with VI:MP (VI-MP organisation).
+  - Discord invite in the README had expired on 2026-12-16.
+last_reviewed: 2026-12-16

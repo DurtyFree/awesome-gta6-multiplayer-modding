@@ -1,0 +1,44 @@
+id: menyoo-dx12
+name: Menyoo DX12
+category: coop
+summary: Rust DX12 overlay trainer with a Plugin SDK and "Menyoo Online" story-mode co-op (P2P, relays, dedicated server with Lua) for the Xbox-build PC ports.
+description: |
+  Menyoo DX12 is primarily a trainer and mod menu (vehicles, spooner, first-person camera, plugins) loaded as a dxgi.dll or version.dll proxy. Its "Menyoo Online" part offers 2-player and 4-player story-mode co-op, a desktop server-browser launcher, a dedicated server with SQLite and Lua 5.4 scripting, author-run relays, LAN/UPnP and text chat.
+  The whole Rust workspace is MIT-licensed. It reuses the name of the classic GTA V Menyoo trainer but is by a different author. EzsOnlineGta is based on it.
+source: open
+license: MIT
+languages: [Rust]
+aliases: [Menyoo Online]
+links:
+  repo: https://github.com/joeplenty/menyoo-dx12
+  discord: https://discord.gg/P5yrCNCDFT
+maturity: alpha
+maturity_note: Frequent releases since 2026-11-29 (v4.3.1) and an active Discord; co-op, dedicated server and Lua scripting are documented, but the co-op is a story-mode overlay on unofficial ports and no independent test reports were checked. Kept at alpha until verified.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: done
+  server_scripting: done
+  client_scripting: partial
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-15
+    type: release
+    note: v4.3.1.
+    url: https://github.com/joeplenty/menyoo-dx12/releases/tag/v4.3.1
+  - date: 2026-11-29
+    type: release
+    note: v2.0.0, earliest release still listed.
+    url: https://github.com/joeplenty/menyoo-dx12/releases/tag/v2.0.0
+red_flags:
+  - Prebuilt installer and dxgi.dll proxy; P2P relays run by the author.
+  - Uses the classic GTA V "Menyoo" trainer brand without being by its original author.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

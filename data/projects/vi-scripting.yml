@@ -1,0 +1,40 @@
+id: vi-scripting
+name: VI Scripting (ragetools)
+category: framework
+summary: Lua scripting runtime for GTA VI under the VIctory port, with an in-game F8 console and Lua resources that can be started, stopped and restarted while playing.
+description: |
+  The runtime ships as a launcher executable plus a folder with Lua, Dear ImGui and a built-in natives table. Resources are folders with an optional manifest.lua, exports and events; a Resources window profiles script time, Lua memory and native calls per resource.
+  It needs a VIctory build that loads host DLLs through VICTORY_LOAD_DLLS. The same organisation publishes rage.tools / vi-natives and OpenRage (listed separately).
+source: open
+languages: [Rust, Lua]
+links:
+  repo: https://github.com/ragetools/vi-scripting
+  other:
+    - label: API reference
+      url: https://github.com/ragetools/vi-scripting/blob/main/API.md
+maturity: prototype
+maturity_note: Detailed README and example resources, but no releases and no license; no activity since 2026-12-04. Its target port network was hit by a DMCA takedown around 2026-12-01.
+capabilities:
+  native_invocation: done
+  script_threads: done
+  hot_reload: done
+  native_db: done
+  docs: partial
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-01
+    type: other
+    note: Take-Two DMCA notice covering its target port network.
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md
+  - date: 2026-12-04
+    type: commit
+    note: Last push.
+    url: https://github.com/ragetools/vi-scripting
+red_flags:
+  - No license file.
+  - Requires an unofficial PC port (VIctory) of a leaked console build.
+last_reviewed: 2026-12-16

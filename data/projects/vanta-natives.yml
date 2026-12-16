@@ -1,0 +1,29 @@
+id: vanta-natives
+name: Vanta Natives
+category: research
+summary: Browsable GTA VI native catalog (6,829 natives, Xbox 1.0.2.1) vendored from VISE with disassembly-derived signatures
+  for about a third, cross-checked against other DBs.
+description: |
+  Joins the VISE catalog (MIT), the ScriptHook VI NativeDB (CC BY 4.0) and ragetools/vi-natives by hash, adding parser enums, structs and game events. Usage examples target the VISE Luau runtime.
+source: open
+license: MIT
+languages:
+- Python
+links:
+  repo: https://github.com/VantaGTA6/natives
+  website: https://vantagta6.github.io/natives/
+  discord: https://discord.gg/kn4qXazS9N
+maturity: alpha
+maturity_note: Static site and JSON catalog; 2,490 of 6,829 natives (36.5%) have a signature; validation scripts ensure nothing
+  is invented. Active as of 2026-12-16.
+capabilities:
+  native_names: done
+  native_signatures: partial
+  documentation: partial
+  browser_ui: done
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

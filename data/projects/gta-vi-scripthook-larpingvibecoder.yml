@@ -1,0 +1,34 @@
+id: gta-vi-scripthook-larpingvibecoder
+name: GTA VI Scripthook (larpingvibecoder)
+category: scripthook
+summary: Rust script hook for GTA VI on Windows with its own loader, D3D12 overlay, mod menu, trainer and a versioned C ABI plugin SDK for C, C++ and Rust.
+description: |
+  gta-vi-scripthook is a self-contained DLL that pattern-scans the game for the natives table and script tick, runs script fibers, draws an overlay by hooking the DXGI swap chain and exposes a C ABI (scripthook.h) to plugins. It ships a menu, a 44-feature trainer and examples.
+  Users must build their own natives database from their own executable. The README screenshots come from a synthetic D3D12 test target, not from the game.
+source: open
+license: MIT OR Apache-2.0
+languages: [Rust, C, C++]
+links:
+  repo: https://github.com/larpingvibecoder/gta-vi-scripthook
+maturity: prototype
+maturity_note: One pre-release (v0.1.0) published on the day the repository was created (2026-11-23); no evidence of it running in the game. No activity since.
+capabilities:
+  native_invocation: partial
+  script_threads: partial
+  plugin_api: done
+  native_db: partial
+  docs: done
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search)
+events:
+  - date: 2026-11-23
+    type: release
+    note: v0.1.0 pre-release, same day as the initial commit.
+    url: https://github.com/larpingvibecoder/gta-vi-scripthook/releases/tag/v0.1.0
+red_flags:
+  - Ships a loader executable that launches or attaches to the game process and injects a DLL.
+  - Screenshots show a synthetic test window, not the game.
+last_reviewed: 2026-12-16

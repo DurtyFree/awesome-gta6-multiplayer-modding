@@ -1,0 +1,51 @@
+id: vicehook
+name: ViceHook
+category: scripthook
+summary: Script Hook V-style script hook for GTA VI story mode on the Xbox-build PC ports, loading .asi plugins and Lua mods, with C++ SDK and the bundled ViceMenu trainer.
+description: |
+  ViceHook loads .asi plugins and sandboxed Lua 5.4 mods (since v0.9.0) into offline story mode of the Xbox Series build 1.0.2.1 running under a PC compatibility layer. It ships a C++ plugin SDK, a native console, a native call tracer and the ViceMenu trainer.
+  It is used as a base by other projects, including the VI:MP client, the Kerosene menu and the VHMM shared menu, and ScriptHookVI (nanoeray) adopted its SDK in v0.10.
+source: open
+license: MIT
+languages: [C++, Lua]
+aliases: [ViceMenu]
+links:
+  repo: https://github.com/0x000NULL/vicehook
+  website: https://projects.ethanaldrich.net/vicehook/
+  discord: https://discord.gg/JMUHz5CDF3
+  other:
+    - label: Lua mod template
+      url: https://github.com/0x000NULL/vicehook-lua-template
+    - label: Plugin template
+      url: https://github.com/0x000NULL/vicehook-plugin-template
+maturity: beta
+maturity_note: 15 tagged releases in 17 days (v0.1.0 on 2026-11-30 to v0.11.0 on 2026-12-16), a documented C++ SDK and Lua mod support, and other projects build on it. Pre-1.0, tied to one game build (1.0.2.1), offline story mode only.
+capabilities:
+  native_invocation: done
+  asi_loading: done
+  plugin_api: done
+  hot_reload: done
+  native_db: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+events:
+  - date: 2026-12-16
+    type: release
+    note: v0.11.0 released (third release in two days).
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.11.0
+  - date: 2026-12-16
+    type: discord
+    note: Project Discord server created (9 members on 2026-12-16).
+    url: https://discord.gg/JMUHz5CDF3
+  - date: 2026-12-12
+    type: release
+    note: v0.9.0 adds Lua 5.4 mods to ViceMenu.
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.9.0
+red_flags:
+  - Unsigned DLL that hooks game code; the README explains antivirus warnings and publishes SHA-256 files for each release.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

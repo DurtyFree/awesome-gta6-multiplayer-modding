@@ -1,0 +1,34 @@
+id: viper-couch-coop
+name: Couch Co-op (VIper)
+category: coop
+summary: San Andreas-style shared-screen two-player local co-op mod for the VIper framework; player 2 uses a second controller or keyboard.
+description: |
+  A VIper mod that adds a second local player with movement, aiming with target lock, melee, shared wanted level, vehicle sharing with drive-bys, a shared camera, revive/invincible modes and drop-in/drop-out. Installed through the VIper launcher's mod store; releases are built and attested by GitHub Actions.
+source: open
+license: GPL-3.0
+languages: [Rust]
+links:
+  repo: https://github.com/viper-mods/mod-couch-coop
+  website: https://viper-mods.com/mods/couch-coop
+  other:
+    - label: VIper framework
+      url: https://github.com/viper-community/viper
+maturity: early-alpha
+maturity_note: Code and versioned releases (0.1.12) through the VIper store with credited community testers; no footage checked. Local only, no network sync.
+capabilities:
+  player_sync: "no"
+  combat_sync: done
+  dedicated_server: "no"
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-13
+    type: commit
+    note: Release 0.1.12 (controller input fix), then README credits.
+    url: https://github.com/viper-mods/mod-couch-coop/commits/main
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

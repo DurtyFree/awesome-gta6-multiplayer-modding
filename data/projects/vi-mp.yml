@@ -1,0 +1,58 @@
+id: vi-mp
+name: VI:MP
+category: multiplayer
+summary: Open-source GTA VI multiplayer with dedicated servers, FiveM-style Lua/JS/C# resources and a self-updating launcher; client is a ViceHook plugin for the PC ports.
+description: |
+  VI:MP (vimp.app) is a community multiplayer for GTA VI "in the spirit of FiveM and alt:V": dedicated servers load FiveM-shaped resources (fxmanifest.lua, server.cfg, events, exports, state bags) in Lua, JavaScript or C#, and a launcher lists public, saved and local servers.
+  The in-game client is vimp.asi, a plugin for the project's ViceHook fork. It is tested on larp and also works with other runners (VIctory forks, Darner).
+  It is a different project from "VI:MP by SuccessorFX" (sfx.re), VIMP (getvimp.com) and elaaabozak/VI-MP.
+source: open
+license: GPL-3.0
+languages: [C++, Rust, Lua, C#, JavaScript]
+aliases: [VIMP (vimp.app)]
+links:
+  repo: https://github.com/VI-MP/VI-MP
+  website: https://vimp.app
+  discord: https://discord.gg/PAAVfqVw6M
+  fluxer: https://fluxer.gg/d1mOVKb1
+  other:
+    - label: Resource hub
+      url: https://resources.vimp.app
+    - label: Server master list
+      url: https://masterlist.vimp.app
+    - label: Example server data
+      url: https://github.com/VI-MP/server-data
+    - label: ViceHook fork used by the client
+      url: https://github.com/VI-MP/hook
+maturity: alpha
+maturity_note: "README 'What works today': other players walk, drive, aim and shoot; shared NPCs near each player; name tags, player list, text and voice chat; passengers and PvP rules; Lua/JS/C# resources with ACE permissions, kick and ban; launcher with self-update. Most FiveM natives and resources are not supported yet. Several releases per day."
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  npc_sync: partial
+  combat_sync: done
+  dedicated_server: done
+  server_scripting: done
+  voice_chat: done
+  text_chat: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+events:
+  - date: 2026-12-16
+    type: release
+    note: v0.3.4 stable and v0.3.5-beta.1 published the same day.
+    url: https://github.com/VI-MP/VI-MP/releases
+  - date: 2026-12-12
+    type: discord
+    note: Discord server 'VI:MP Multiplayer Mod' created.
+    url: https://discord.gg/PAAVfqVw6M
+red_flags:
+  - Unsigned installer exe (the README explains antivirus warnings).
+  - Requires an unofficial PC port of a leaked console build.
+notes: README credits a community of contributors (led by bcortezf, launcher and website by Atomik0) and says VI:MP builds on ViceHook, CfxLua, the GTA VI NativeDB, FiveM, SixM, gecko-vimp, ReVIved-MP, viper and Kerosene. Earlier releases were MIT, current code is GPL-3.0. bcortezf/VI-MP redirects here.
+last_reviewed: 2026-12-16

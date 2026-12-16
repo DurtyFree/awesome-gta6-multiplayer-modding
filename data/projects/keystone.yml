@@ -1,0 +1,41 @@
+id: keystone
+name: Keystone
+category: scripthook
+summary: Open-source Rust mod loader for the GTA VI PC ports, with one mods folder for every port, a mod.json manifest format, framework dependency checks and a per-mod crash guard.
+description: |
+  Keystone is a loader layer between the ports and mod frameworks such as ScriptHook VI and VISE. Mods declare in mod.json which framework and game build they need; Keystone orders and loads them through the port's own mods hook and disables a mod that crashes.
+  It has a TUI and a JSON CLI for scripts. It contains no game addresses or native tables; those stay with the frameworks.
+source: open
+license: Apache-2.0
+languages: [Rust]
+links:
+  repo: https://github.com/dazacode/keystone
+  website: https://dazacode.github.io/keystone/
+  other:
+    - label: mod.json format
+      url: https://github.com/dazacode/keystone/blob/main/docs/spec/mod-json.md
+maturity: early-alpha
+maturity_note: Two releases (v0.1.0, v0.2.0); a documented showcase loads ScriptHook VI and a mod menu under VODKA. Very new, little outside adoption so far, no activity since 2026-12-14.
+capabilities:
+  native_invocation: "no"
+  asi_loading: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search / web search)
+events:
+  - date: 2026-12-14
+    type: release
+    note: v0.2.0 released.
+    url: https://github.com/dazacode/keystone/releases/tag/v0.2.0
+  - date: 2026-12-13
+    type: release
+    note: v0.1.0, first release.
+    url: https://github.com/dazacode/keystone/releases/tag/v0.1.0
+red_flags:
+  - Prebuilt unsigned Windows binaries.
+  - Requires an unofficial PC port of a leaked console build.
+notes: Same author publishes phone-kit and shadcn-vi (listed separately) and a port launcher (not listed).
+last_reviewed: 2026-12-16

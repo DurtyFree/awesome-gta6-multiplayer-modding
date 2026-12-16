@@ -1,0 +1,35 @@
+id: percystar
+name: PercyStar
+category: tooling
+summary: Rust RPF9 archive explorer for GTA VI with 3D model viewer, texture decoder, Bink2 video player, Opus audio decoder
+  and shader disassembler.
+description: |
+  Native Rust explorer for RPF9 and TTPF archives with a 10-category model viewer (OBJ/GLB export), all-format RDNA2 texture decoding (PNG/DDS export), RBF0/GFx UI decoding, Bink2 playback and an RDNA2 shader disassembler with HLSL/SPIR-V lifting. Windows and macOS builds.
+source: open
+languages:
+- Rust
+links:
+  repo: https://github.com/rpatty-dev/PercyStar
+  website: https://percystar-breakthroughs.vercel.app/
+maturity: alpha
+maturity_note: Frequent releases up to v1.8.0 (2026-12-07) with model/texture/audio export; README notes development has slowed
+  while the author works on another project.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+events:
+- date: 2026-12-07
+  type: release
+  note: v1.8.0 released.
+  url: https://github.com/rpatty-dev/PercyStar/releases
+red_flags:
+- Custom non-commercial attribution license (source-available, not OSI open source).
+last_reviewed: 2026-12-16

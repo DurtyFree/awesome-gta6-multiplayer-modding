@@ -1,0 +1,1832 @@
+{
+  "refreshed_at": "2026-12-16",
+  "projects": {
+    "4playerscoop": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "vyksav/4PlayersCoop",
+        "stars": 147,
+        "forks": 9,
+        "watchers": 3,
+        "open_issues": 6,
+        "created_at": "2026-12-09T22:40:30Z",
+        "pushed_at": "2026-12-16T05:57:12Z",
+        "license": "GPL-3.0",
+        "language": "HTML",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T05:57:04Z",
+        "latest_release": {
+          "tag": "v2.0.0",
+          "published_at": "2026-12-16T05:41:57Z"
+        }
+      }
+    },
+    "altify-mp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Altify-Developing/altify-mp",
+        "stars": 2,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-09T17:45:33Z",
+        "pushed_at": "2026-12-13T02:28:50Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-13T02:27:41Z"
+      }
+    },
+    "americasm": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Vonsek/AmericasM",
+        "stars": 201,
+        "forks": 9,
+        "watchers": 0,
+        "open_issues": 7,
+        "created_at": "2026-12-08T08:39:46Z",
+        "pushed_at": "2026-12-16T18:49:47Z",
+        "license": "AGPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T18:08:30Z",
+        "latest_release": {
+          "tag": "v3.3.0",
+          "published_at": "2026-12-16T18:44:03Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "AmericasM",
+        "guild_created": "2026-12-14",
+        "members": 59,
+        "online": 33,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 18:45:50 GMT"
+      }
+    },
+    "brokestar-mp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "napalen0/brokestar-launcher",
+        "stars": 5,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-02T12:49:13Z",
+        "pushed_at": "2026-12-14T18:26:47Z",
+        "license": "GPL-3.0",
+        "language": "HTML",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T18:24:24Z",
+        "latest_release": {
+          "tag": "v1.7.7",
+          "published_at": "2026-12-14T18:26:47Z"
+        }
+      },
+      "website": {
+        "state": "blocked",
+        "http_status": 522
+      }
+    },
+    "chomp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "dhannyell/chomp",
+        "stars": 3,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-27T03:34:29Z",
+        "pushed_at": "2026-12-16T13:48:05Z",
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T16:10:08Z",
+        "latest_release": {
+          "tag": "v.1.5.0",
+          "published_at": "2026-12-09T03:22:04Z"
+        }
+      }
+    },
+    "ezsonlinegta": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "EsstorKSP/EzsOnlineGta",
+        "stars": 2,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-08T03:49:39Z",
+        "pushed_at": "2026-12-11T13:32:10Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-08T03:56:23Z",
+        "latest_release": {
+          "tag": "1.3.5",
+          "published_at": "2026-12-11T13:32:10Z"
+        }
+      }
+    },
+    "fastermp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "traidy2222/FasterMP",
+        "stars": 180,
+        "forks": 46,
+        "watchers": 1,
+        "open_issues": 29,
+        "created_at": "2026-12-07T05:48:28Z",
+        "pushed_at": "2026-12-16T22:34:40Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T22:20:40Z",
+        "latest_release": {
+          "tag": "p11.199",
+          "published_at": "2026-12-16T20:26:32Z"
+        }
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "FasterMP",
+        "members": 1490,
+        "online": 242
+      }
+    },
+    "forge9": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "nineforge0/forge9",
+        "stars": 18,
+        "forks": 9,
+        "watchers": 0,
+        "open_issues": 18,
+        "created_at": "2026-11-24T07:08:37Z",
+        "pushed_at": "2026-11-28T23:10:16Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-28T23:10:14Z",
+        "latest_release": {
+          "tag": "v0.2.0",
+          "published_at": "2026-11-28T02:18:59Z"
+        }
+      }
+    },
+    "fruitbasket": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "hadobedo/FruitBasket",
+        "stars": 93,
+        "forks": 3,
+        "watchers": 0,
+        "open_issues": 2,
+        "created_at": "2026-12-09T11:01:20Z",
+        "pushed_at": "2026-12-16T15:46:16Z",
+        "license": "GPL-3.0",
+        "language": "C",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T06:29:49Z",
+        "latest_release": {
+          "tag": "v0.3.1",
+          "published_at": "2026-12-16T06:26:21Z"
+        }
+      }
+    },
+    "gta-vi-data-dumps": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "DurtyFree/gta-vi-data-dumps",
+        "stars": 17,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-23T17:56:57Z",
+        "pushed_at": "2026-11-24T15:42:08Z",
+        "license": null,
+        "language": null,
+        "default_branch": "main",
+        "last_commit_at": "2026-11-24T15:42:06Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "gta-vi-duo": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ToxiCreep/My-only-vice",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-14T03:31:32Z",
+        "pushed_at": "2026-12-16T19:20:39Z",
+        "license": "GPL-3.0",
+        "language": "HTML",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T19:19:52Z"
+      }
+    },
+    "gta-vi-scripthook-larpingvibecoder": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "larpingvibecoder/gta-vi-scripthook",
+        "stars": 2,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-23T17:06:41Z",
+        "pushed_at": "2026-11-23T18:30:23Z",
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-23T18:30:21Z"
+      }
+    },
+    "gta6-coop-peagag": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "PeagaG/gta6-coop-mod",
+        "stars": 0,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-11T01:31:05Z",
+        "pushed_at": "2026-12-11T04:52:45Z",
+        "license": null,
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-11T04:52:29Z",
+        "latest_release": {
+          "tag": "v1.4.10",
+          "published_at": "2026-12-11T04:52:45Z"
+        }
+      }
+    },
+    "gta6-explorer": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "HolyRoses/gta6-explorer",
+        "stars": 28,
+        "forks": 4,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-21T22:29:15Z",
+        "pushed_at": "2026-12-16T00:49:16Z",
+        "license": "MIT",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T00:48:59Z"
+      }
+    },
+    "gta6-hash-database": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "NotHGM/gta6-hash-database",
+        "stars": 26,
+        "forks": 6,
+        "watchers": 0,
+        "open_issues": 1,
+        "created_at": "2026-11-25T18:45:23Z",
+        "pushed_at": "2026-12-16T11:14:11Z",
+        "license": "MIT",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T11:14:10Z",
+        "latest_release": {
+          "tag": "v1.0.0",
+          "published_at": "2026-11-25T18:48:50Z"
+        }
+      }
+    },
+    "gta6-namehash": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "tarekmania/gta6-namehash",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-23T16:50:34Z",
+        "pushed_at": "2026-12-10T05:54:29Z",
+        "license": "MIT",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-10T05:54:08Z"
+      }
+    },
+    "gta6-native-db": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "OnlyMoisties/gta6-native-db",
+        "stars": 39,
+        "forks": 11,
+        "watchers": 2,
+        "open_issues": 1,
+        "created_at": "2026-11-26T22:41:24Z",
+        "pushed_at": "2026-11-28T00:25:49Z",
+        "license": null,
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-28T00:25:45Z"
+      }
+    },
+    "gta6-nativedb-covllld": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Covllld/gta6-nativedb",
+        "stars": 4,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-03T22:06:53Z",
+        "pushed_at": "2026-12-03T22:07:30Z",
+        "license": null,
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-03T22:07:28Z"
+      }
+    },
+    "gta6-strings-database": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "OpenVI-CE-Team/GTA6-StringsDatabase",
+        "stars": 6,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 1,
+        "created_at": "2026-11-28T01:19:30Z",
+        "pushed_at": "2026-11-28T01:19:38Z",
+        "license": "NOASSERTION",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-28T01:19:29Z"
+      }
+    },
+    "gtavi-native-database-ragengineer": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "RAGEngineer/GTAVI-Native-Database",
+        "stars": 5,
+        "forks": 2,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-29T12:30:22Z",
+        "pushed_at": "2026-12-06T22:15:38Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-06T22:15:36Z"
+      }
+    },
+    "gtavi-natives-db-argonz": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "argonz-dev/gtavi-natives-db",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-12T09:34:26Z",
+        "pushed_at": "2026-12-12T10:57:16Z",
+        "license": "MIT",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-12T10:57:21Z"
+      }
+    },
+    "hexm": {
+      "checked_at": "2026-12-16",
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "kerosene": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ACDevkit/Kerosene",
+        "stars": 698,
+        "forks": 92,
+        "watchers": 4,
+        "open_issues": 108,
+        "created_at": "2026-12-03T21:40:03Z",
+        "pushed_at": "2026-12-16T11:24:03Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T11:24:03Z",
+        "latest_release": {
+          "tag": "v0.13.0-alpha",
+          "published_at": "2026-12-16T11:09:25Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "Kerosene.gg",
+        "guild_created": "2026-12-02",
+        "members": 733,
+        "online": 187,
+        "expires_at": null
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "Kerosene.gg",
+        "members": 397,
+        "online": 67
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 11:19:40 GMT"
+      }
+    },
+    "keystone": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "dazacode/keystone",
+        "stars": 3,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-12T04:40:00Z",
+        "pushed_at": "2026-12-14T06:51:05Z",
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T06:51:01Z",
+        "latest_release": {
+          "tag": "v0.2.0",
+          "published_at": "2026-12-14T06:53:20Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Sat, 12 Dec 2026 08:06:32 GMT"
+      }
+    },
+    "larp-gta6-coop": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "marcuslennander-svg/larp-gta6-coop",
+        "stars": 15,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 2,
+        "created_at": "2026-12-06T21:58:10Z",
+        "pushed_at": "2026-12-09T19:29:41Z",
+        "license": null,
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-08T07:12:01Z",
+        "latest_release": {
+          "tag": "v4.3.2",
+          "published_at": "2026-12-09T19:29:42Z"
+        }
+      }
+    },
+    "leonida-forge": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "leonidaforge/leonida-forge",
+        "stars": 5,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 2,
+        "created_at": "2026-11-23T11:43:52Z",
+        "pushed_at": "2026-12-14T07:34:07Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T00:19:45Z"
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "Leonida Forge",
+        "guild_created": "2026-11-24",
+        "members": 10,
+        "online": 5,
+        "expires_at": null
+      }
+    },
+    "leonidamp": {
+      "checked_at": "2026-12-16",
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 17:43:47 GMT"
+      }
+    },
+    "luz": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "acuteflower/luz",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "created_at": "2026-12-11T23:45:00Z",
+        "pushed_at": "2026-12-14T11:21:40Z",
+        "license": "NOASSERTION",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T11:21:31Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 11:22:01 GMT"
+      }
+    },
+    "luzlink": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "acuteflower/luzlink",
+        "stars": 3,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T00:41:26Z",
+        "pushed_at": "2026-12-14T12:43:35Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T12:43:23Z",
+        "latest_release": {
+          "tag": "v0.19.2",
+          "published_at": "2026-12-14T12:43:36Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 11:22:01 GMT"
+      }
+    },
+    "menyoo-dx12": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "joeplenty/menyoo-dx12",
+        "stars": 490,
+        "forks": 41,
+        "watchers": 7,
+        "open_issues": 121,
+        "created_at": "2026-11-28T00:22:47Z",
+        "pushed_at": "2026-12-15T11:35:41Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T11:35:35Z",
+        "latest_release": {
+          "tag": "v4.3.1",
+          "published_at": "2026-12-15T11:35:42Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "Menyoo DX12",
+        "guild_created": "2026-11-29",
+        "members": 909,
+        "online": 287,
+        "expires_at": null
+      }
+    },
+    "ml6": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ClumsyPandal1/ML6",
+        "stars": 8,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "created_at": "2026-12-03T13:57:49Z",
+        "pushed_at": "2026-12-04T01:57:51Z",
+        "license": "NOASSERTION",
+        "language": "C",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-04T01:57:49Z"
+      }
+    },
+    "mod-loader-ext": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "mexht/mod-loader-ext",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-06T14:44:16Z",
+        "pushed_at": "2026-12-06T16:26:44Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-06T16:26:44Z",
+        "latest_release": {
+          "tag": "v0.1.0",
+          "published_at": "2026-12-06T14:44:31Z"
+        }
+      }
+    },
+    "nextgenm": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "skbenni/NextGenM",
+        "stars": 3,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 7,
+        "created_at": "2026-12-13T13:29:15Z",
+        "pushed_at": "2026-12-16T18:42:04Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T18:41:59Z",
+        "latest_release": {
+          "tag": "v2.1.0",
+          "published_at": "2026-12-15T13:13:06Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 14:01:39 GMT"
+      }
+    },
+    "openrage-natives-db": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "openRAGE-org/gta6-natives",
+        "stars": 3,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-05T00:38:05Z",
+        "pushed_at": "2026-12-07T02:14:12Z",
+        "license": null,
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-07T02:14:12Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 07 Dec 2026 02:14:38 GMT"
+      }
+    },
+    "openrage-ragetools": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ragetools/openrage",
+        "stars": 54,
+        "forks": 8,
+        "watchers": 1,
+        "open_issues": 0,
+        "created_at": "2026-11-23T00:25:30Z",
+        "pushed_at": "2026-12-08T05:12:13Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-08T05:12:11Z",
+        "latest_release": {
+          "tag": "v0.2.0",
+          "published_at": "2026-11-30T15:37:15Z"
+        }
+      }
+    },
+    "openrage-two-play": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Two-Play/openRAGE",
+        "stars": 70,
+        "forks": 21,
+        "watchers": 0,
+        "open_issues": 13,
+        "created_at": "2026-11-10T16:14:22Z",
+        "pushed_at": "2026-12-16T10:39:27Z",
+        "license": "NOASSERTION",
+        "language": "Rust",
+        "default_branch": "develop",
+        "last_commit_at": "2026-12-16T10:39:22Z",
+        "latest_release": {
+          "tag": "v0.9.0",
+          "published_at": "2026-12-16T05:50:20Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 05:56:12 GMT"
+      }
+    },
+    "opensix-cyberpulse": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "cyberpulse2077/OpenSix",
+        "stars": 12,
+        "forks": 4,
+        "watchers": 0,
+        "open_issues": 1,
+        "created_at": "2026-11-23T21:26:03Z",
+        "pushed_at": "2026-12-04T08:52:19Z",
+        "license": "NOASSERTION",
+        "language": "JavaScript",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-04T08:52:11Z",
+        "latest_release": {
+          "tag": "v1.7.2",
+          "published_at": "2026-12-04T08:52:44Z"
+        }
+      }
+    },
+    "opensix-mybugga": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "mybugga/OpenSix",
+        "stars": 1,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-06T22:28:46Z",
+        "pushed_at": "2026-12-14T09:22:02Z",
+        "license": "MIT",
+        "language": "C#",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T09:22:01Z",
+        "latest_release": {
+          "tag": "v0.3.0",
+          "published_at": "2026-12-14T08:43:06Z"
+        }
+      }
+    },
+    "openvi": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "TheoBIET/OpenVI",
+        "stars": 100,
+        "forks": 14,
+        "watchers": 1,
+        "open_issues": 3,
+        "created_at": "2026-11-24T18:02:43Z",
+        "pushed_at": "2026-12-05T14:34:08Z",
+        "license": "GPL-3.0",
+        "language": "TypeScript",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-05T14:34:08Z",
+        "latest_release": {
+          "tag": "v0.31.0",
+          "published_at": "2026-12-04T01:54:30Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Fri, 04 Dec 2026 01:04:59 GMT"
+      }
+    },
+    "openvi-ce": {
+      "checked_at": "2026-12-16",
+      "discord": {
+        "state": "ok",
+        "guild": "Vice Labs",
+        "guild_created": "2026-11-21",
+        "members": 2390,
+        "online": 209,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "percystar": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "rpatty-dev/PercyStar",
+        "stars": 134,
+        "forks": 28,
+        "watchers": 3,
+        "open_issues": 1,
+        "created_at": "2026-11-19T23:20:23Z",
+        "pushed_at": "2026-12-07T09:12:52Z",
+        "license": "NOASSERTION",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-07T09:12:46Z",
+        "latest_release": {
+          "tag": "v1.8.0",
+          "published_at": "2026-12-07T09:12:52Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 08:32:43 GMT"
+      }
+    },
+    "phone-kit": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "dazacode/phone-kit",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-14T05:46:20Z",
+        "pushed_at": "2026-12-14T07:03:25Z",
+        "license": "Apache-2.0",
+        "language": "CSS",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T07:03:22Z",
+        "latest_release": {
+          "tag": "v0.3.0",
+          "published_at": "2026-12-14T06:47:16Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 07:03:38 GMT"
+      }
+    },
+    "rage-tools-natives": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ragetools/vi-natives",
+        "stars": 10,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 4,
+        "created_at": "2026-11-29T12:51:11Z",
+        "pushed_at": "2026-12-08T13:16:21Z",
+        "license": null,
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-08T13:16:08Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Thu, 03 Dec 2026 12:41:03 GMT"
+      }
+    },
+    "revivedmp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ReVIvedMP/ReVIved-MP",
+        "stars": 67,
+        "forks": 14,
+        "watchers": 0,
+        "open_issues": 11,
+        "created_at": "2026-12-09T07:08:24Z",
+        "pushed_at": "2026-12-16T21:54:44Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-10T04:28:43Z",
+        "latest_release": {
+          "tag": "v0.1.173-l4.1.22",
+          "published_at": "2026-12-16T21:54:44Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "ReVIvedMP (Formerly SixM)",
+        "guild_created": "2026-12-09",
+        "members": 568,
+        "online": 237,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Tue, 15 Dec 2026 20:04:45 GMT"
+      }
+    },
+    "rpf9-explorer": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "breadbbbb/rpf9-explorer",
+        "stars": 126,
+        "forks": 30,
+        "watchers": 4,
+        "open_issues": 2,
+        "created_at": "2026-11-20T17:34:34Z",
+        "pushed_at": "2026-11-24T07:58:59Z",
+        "license": null,
+        "language": "C#",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-24T07:49:01Z",
+        "latest_release": {
+          "tag": "v1.4",
+          "published_at": "2026-11-24T06:43:12Z"
+        }
+      }
+    },
+    "sawgrass": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "grass-mp/sawgrass",
+        "stars": 4,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 1,
+        "created_at": "2026-12-10T19:43:32Z",
+        "pushed_at": "2026-12-14T18:00:09Z",
+        "license": "NOASSERTION",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T18:00:09Z",
+        "latest_release": {
+          "tag": "launcher-v0.3.25",
+          "published_at": "2026-12-14T17:02:47Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "Sawgrass",
+        "guild_created": "2026-11-26",
+        "members": 52,
+        "online": 12,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 20:29:35 GMT"
+      }
+    },
+    "scripthook-vi-modpapi": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "missing",
+        "http_status": 404
+      }
+    },
+    "scripthookvi-limitgrenadier": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "LimitGrenadierEsteem/ScriptHookVI",
+        "stars": 2,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-05T10:10:15Z",
+        "pushed_at": "2026-12-10T20:52:24Z",
+        "license": null,
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-10T20:52:01Z"
+      }
+    },
+    "scripthookvi-lua-jamubc": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "jamubc/ScriptHookVI",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-25T23:29:09Z",
+        "pushed_at": "2026-11-26T01:46:32Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-26T01:46:28Z"
+      }
+    },
+    "scripthookvi-nanoeray": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "nanoeray/ScriptHookVI",
+        "stars": 5,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-06T21:48:20Z",
+        "pushed_at": "2026-12-15T23:59:33Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T23:59:24Z",
+        "latest_release": {
+          "tag": "v0.10.0",
+          "published_at": "2026-12-16T00:01:34Z"
+        }
+      }
+    },
+    "shadcn-vi": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "dazacode/shadcn-vi",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T05:20:48Z",
+        "pushed_at": "2026-12-14T06:10:34Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T06:10:31Z",
+        "latest_release": {
+          "tag": "v1.0.0",
+          "published_at": "2026-12-13T06:48:22Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Sun, 13 Dec 2026 07:16:27 GMT"
+      }
+    },
+    "six-mp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "sixmp-dev/gta6-multiplayer",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-12T14:56:44Z",
+        "pushed_at": "2026-12-16T20:56:29Z",
+        "license": null,
+        "language": null,
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T20:56:28Z",
+        "latest_release": {
+          "tag": "2026-12-15",
+          "published_at": "2026-12-15T20:35:40Z"
+        }
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "six.mp",
+        "members": 7,
+        "online": 3
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:38:22 GMT"
+      }
+    },
+    "sixadmin": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "sixM-mod/SixAdmin",
+        "stars": 4,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-14T18:48:42Z",
+        "pushed_at": "2026-12-15T15:52:33Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T15:51:57Z"
+      }
+    },
+    "sixcore-maf": {
+      "checked_at": "2026-12-16",
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "sixm-city": {
+      "checked_at": "2026-12-16",
+      "discord": {
+        "state": "ok",
+        "guild": "6M Community",
+        "guild_created": "2026-12-06",
+        "members": 102,
+        "online": 34,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:16:46 GMT"
+      }
+    },
+    "sixm-freeworld": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "01010011011000010111011001101001/SixM",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-11T22:20:05Z",
+        "pushed_at": "2026-12-11T22:26:54Z",
+        "license": null,
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-11T22:26:51Z"
+      }
+    },
+    "sixm-getsixm": {
+      "checked_at": "2026-12-16",
+      "discord": {
+        "state": "ok",
+        "guild": "SixM Community",
+        "guild_created": "2024-02-13",
+        "members": 2247,
+        "online": 1163,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "sixm-labs": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "archived",
+        "full_name": "SixM-labs/SixM",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-27T14:52:44Z",
+        "pushed_at": "2026-11-28T19:50:38Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-11-28T19:50:36Z",
+        "latest_release": {
+          "tag": "v0.2.1",
+          "published_at": "2026-11-27T21:49:31Z"
+        }
+      }
+    },
+    "sixm-playsixm": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "PlaySixM/launcher",
+        "stars": 195,
+        "forks": 1,
+        "watchers": 1,
+        "open_issues": 1,
+        "created_at": "2026-12-13T17:22:48Z",
+        "pushed_at": "2026-12-16T16:41:27Z",
+        "license": "MPL-2.0",
+        "language": "C#",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T16:41:25Z",
+        "latest_release": {
+          "tag": "v0.2.41",
+          "published_at": "2026-12-16T02:31:54Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "SixM Community",
+        "guild_created": "2026-12-09",
+        "members": 273,
+        "online": 105,
+        "expires_at": null
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "SixM",
+        "members": 43,
+        "online": 12
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "sixm-shiwng": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "shiwng/SixM",
+        "stars": 0,
+        "forks": 9,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-26T00:44:30Z",
+        "pushed_at": "2026-11-26T10:08:13Z",
+        "license": "MIT",
+        "language": null,
+        "default_branch": "main",
+        "last_commit_at": "2026-11-25T11:14:11Z"
+      }
+    },
+    "sixm-syancode": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "SyanCode/SixM",
+        "stars": 0,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-24T18:36:44Z",
+        "pushed_at": "2026-12-05T10:02:17Z",
+        "license": null,
+        "language": "JavaScript",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-05T10:02:16Z",
+        "latest_release": {
+          "tag": "v0.5.15",
+          "published_at": "2026-12-04T20:17:07Z"
+        }
+      }
+    },
+    "sixng": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "holdmysocks/SixNG",
+        "stars": 199,
+        "forks": 34,
+        "watchers": 2,
+        "open_issues": 0,
+        "created_at": "2026-11-21T00:08:20Z",
+        "pushed_at": "2026-12-16T13:52:35Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "master",
+        "last_commit_at": "2026-12-16T13:52:23Z",
+        "latest_release": {
+          "tag": "v0.50.1",
+          "published_at": "2026-12-16T14:15:46Z"
+        }
+      }
+    },
+    "tek-multiplayer-prototype": {
+      "checked_at": "2026-12-16"
+    },
+    "twinport": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "tadikwa/twinport",
+        "stars": 6,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-14T05:08:18Z",
+        "pushed_at": "2026-12-16T04:35:54Z",
+        "license": "MIT",
+        "language": "HTML",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T17:53:55Z"
+      }
+    },
+    "vanta-natives": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "VantaGTA6/natives",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-12T19:08:21Z",
+        "pushed_at": "2026-12-16T21:01:04Z",
+        "license": "MIT",
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T21:00:40Z"
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "Vanta - GTA VI",
+        "guild_created": "2026-12-03",
+        "members": 11,
+        "online": 8,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 21:01:45 GMT"
+      }
+    },
+    "vhmm": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Woovie/vicehook-mod-menu",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-06T06:53:03Z",
+        "pushed_at": "2026-12-06T06:53:08Z",
+        "license": "NOASSERTION",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-06T06:52:57Z"
+      }
+    },
+    "vi-mp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "VI-MP/VI-MP",
+        "stars": 44,
+        "forks": 18,
+        "watchers": 0,
+        "open_issues": 51,
+        "created_at": "2026-12-10T03:29:06Z",
+        "pushed_at": "2026-12-16T22:40:00Z",
+        "license": "GPL-3.0",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T17:59:04Z",
+        "latest_release": {
+          "tag": "v0.3.4",
+          "published_at": "2026-12-16T18:11:21Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "VI:MP Multiplayer Mod",
+        "guild_created": "2026-12-12",
+        "members": 179,
+        "online": 69,
+        "expires_at": null
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "VI:MP - VI Multiplayer",
+        "members": 56,
+        "online": 11
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "vi-mp-elaaabozak": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "archived",
+        "full_name": "elaaabozak/VI-MP",
+        "stars": 9,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-10T00:45:40Z",
+        "pushed_at": "2026-12-14T19:58:04Z",
+        "license": "GPL-3.0",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T19:58:04Z"
+      }
+    },
+    "vi-mp-natives": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "VI-MP/natives",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T16:14:57Z",
+        "pushed_at": "2026-12-14T12:47:32Z",
+        "license": null,
+        "language": "Python",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T12:47:31Z"
+      }
+    },
+    "vi-scripthook-js": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "vi-city/vi-scripthook",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-08T11:45:48Z",
+        "pushed_at": "2026-12-10T06:13:09Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-10T00:15:22Z",
+        "latest_release": {
+          "tag": "v0.1.0",
+          "published_at": "2026-12-09T22:33:39Z"
+        }
+      }
+    },
+    "vi-scripting": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "ragetools/vi-scripting",
+        "stars": 2,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-29T17:05:36Z",
+        "pushed_at": "2026-12-04T14:00:14Z",
+        "license": null,
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-04T14:00:14Z"
+      }
+    },
+    "vicehook": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "0x000NULL/vicehook",
+        "stars": 103,
+        "forks": 21,
+        "watchers": 3,
+        "open_issues": 16,
+        "created_at": "2026-11-30T21:45:36Z",
+        "pushed_at": "2026-12-16T20:23:03Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T20:22:59Z",
+        "latest_release": {
+          "tag": "v0.11.0",
+          "published_at": "2026-12-16T17:00:41Z"
+        }
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "ViceHook",
+        "guild_created": "2026-12-16",
+        "members": 9,
+        "online": 4,
+        "expires_at": null
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 19:36:27 GMT"
+      }
+    },
+    "vicemp-zmirzz": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Zmirzz/vicemp",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T17:02:14Z",
+        "pushed_at": "2026-12-15T19:10:20Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T19:10:19Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Sun, 13 Dec 2026 17:03:47 GMT"
+      }
+    },
+    "viceonline": {
+      "checked_at": "2026-12-16"
+    },
+    "vicerpf": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "0x000NULL/vicerpf",
+        "stars": 16,
+        "forks": 5,
+        "watchers": 0,
+        "open_issues": 4,
+        "created_at": "2026-12-01T18:38:53Z",
+        "pushed_at": "2026-12-16T17:21:36Z",
+        "license": "MIT",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T17:21:36Z",
+        "latest_release": {
+          "tag": "v0.3.4",
+          "published_at": "2026-12-14T16:20:27Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:32:12 GMT"
+      }
+    },
+    "vicesuite": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "PEVsufferer/ViceASI",
+        "stars": 4,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-10T02:26:09Z",
+        "pushed_at": "2026-12-13T07:21:47Z",
+        "license": "GPL-3.0",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-13T07:21:45Z",
+        "latest_release": {
+          "tag": "v1.2.0",
+          "published_at": "2026-12-13T06:11:38Z"
+        }
+      }
+    },
+    "vimp-galahad": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Galahad555/vimp",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-13T13:17:19Z",
+        "pushed_at": "2026-12-14T23:11:47Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T23:11:45Z"
+      }
+    },
+    "vimp-getvimp": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Vice-City-Multiplayer/VIMP",
+        "stars": 2,
+        "forks": 3,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-12T21:06:30Z",
+        "pushed_at": "2026-12-14T03:35:59Z",
+        "license": "Apache-2.0",
+        "language": "TypeScript",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-14T03:34:51Z",
+        "latest_release": {
+          "tag": "v0.10.1",
+          "published_at": "2026-12-13T23:43:46Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 00:07:03 GMT"
+      }
+    },
+    "vimp-successorfx": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "successorfx/sfx",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 13,
+        "created_at": "2026-12-10T20:02:12Z",
+        "pushed_at": "2026-12-16T03:01:36Z",
+        "license": "NOASSERTION",
+        "language": "C++",
+        "default_branch": "sfx/gtavi-base",
+        "last_commit_at": "2026-12-15T15:44:15Z"
+      },
+      "discord": {
+        "state": "ok",
+        "guild": "VI:MP • SuccessorFX",
+        "guild_created": "2026-11-26",
+        "members": 1008,
+        "online": 183,
+        "expires_at": null
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "SFX - VI:MP",
+        "members": 62,
+        "online": 14
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "vinet": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "Kassiter/VINet",
+        "stars": 1,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-08T10:43:00Z",
+        "pushed_at": "2026-12-15T17:43:44Z",
+        "license": "MIT",
+        "language": "C#",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-15T17:32:42Z",
+        "latest_release": {
+          "tag": "v0.1.0",
+          "published_at": "2026-12-15T17:43:44Z"
+        }
+      }
+    },
+    "vinetwork": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "nicugnm/ViNetwork",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-11-28T13:44:55Z",
+        "pushed_at": "2026-12-06T13:29:22Z",
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-06T13:28:58Z"
+      }
+    },
+    "viper": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "viper-community/viper",
+        "stars": 60,
+        "forks": 16,
+        "watchers": 1,
+        "open_issues": 3,
+        "created_at": "2026-11-25T15:56:31Z",
+        "pushed_at": "2026-12-16T00:56:43Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T00:56:40Z",
+        "latest_release": {
+          "tag": "v0.3.12",
+          "published_at": "2026-12-15T23:56:22Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
+      }
+    },
+    "viper-couch-coop": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "viper-mods/mod-couch-coop",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-10T00:38:08Z",
+        "pushed_at": "2026-12-13T14:48:13Z",
+        "license": "GPL-3.0",
+        "language": "Rust",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-13T14:48:13Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:41:31 GMT"
+      }
+    },
+    "vise": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "letilav0/VISE",
+        "stars": 292,
+        "forks": 45,
+        "watchers": 0,
+        "open_issues": 20,
+        "created_at": "2026-12-03T22:36:32Z",
+        "pushed_at": "2026-12-16T19:32:27Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T19:10:39Z",
+        "latest_release": {
+          "tag": "v0.6.2",
+          "published_at": "2026-12-15T23:31:55Z"
+        }
+      },
+      "fluxer": {
+        "state": "ok",
+        "guild": "VISE Community",
+        "members": 835,
+        "online": 156
+      }
+    },
+    "xel": {
+      "checked_at": "2026-12-16",
+      "github": {
+        "state": "ok",
+        "full_name": "xel-framework/xel",
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "created_at": "2026-12-15T17:49:44Z",
+        "pushed_at": "2026-12-16T22:21:40Z",
+        "license": "LGPL-3.0",
+        "language": "Luau",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-16T22:21:37Z",
+        "latest_release": {
+          "tag": "v0.4.1",
+          "published_at": "2026-12-16T07:01:47Z"
+        }
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:22:05 GMT"
+      }
+    }
+  }
+}

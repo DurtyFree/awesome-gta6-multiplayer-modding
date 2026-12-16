@@ -1,0 +1,30 @@
+id: sixm-labs
+name: SixM (SixM-labs)
+category: multiplayer
+summary: Game-agnostic, FiveM-style Rust multiplayer framework (server, resources, scripting); discontinued before a GTA VI adapter was built, citing Rockstar's Mod Guidelines.
+source: open
+license: GPL-3.0
+languages: [Rust]
+links:
+  repo: https://github.com/SixM-labs/SixM
+  other:
+    - label: Rockstar Games Mod Guidelines
+      url: https://www.rockstargames.com/community-resources/mod-guidelines
+maturity: prototype
+maturity_note: Dedicated server, resource system and scripting runtime with releases up to v0.2.1; the planned GTA VI adapter was never built.
+capabilities:
+  player_sync: "no"
+  dedicated_server: partial
+  server_scripting: partial
+status: discontinued
+status_note: On 2026-11-28 the README declared the project discontinued because Rockstar's Mod Guidelines limit multiplayer mods to its licensed Creator Platform; no further development or releases. The repository is archived.
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-11-28
+    type: announcement
+    note: Project declared discontinued; GTA VI adapter cancelled, repository archived.
+    url: https://github.com/SixM-labs/SixM
+notes: Unrelated to the other SixM projects.
+last_reviewed: 2026-12-16

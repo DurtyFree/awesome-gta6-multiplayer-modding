@@ -1,0 +1,32 @@
+id: vicerpf
+name: vicerpf
+category: tooling
+summary: 'OpenIV-style desktop app, CLI, TUI and library for GTA VI RPF9 archives (Xbox build): extract, search, convert and
+  repack files, then build and install mods.'
+description: |
+  By the author of ViceHook. Also available as a Rust crate, Python module and MCP server. Reads keys and cipher tables from the user's own executable; README instructions target the Xbox Series 1.0.2.1 build under PC compatibility layers.
+source: open
+license: MIT
+languages:
+- Rust
+links:
+  repo: https://github.com/0x000NULL/vicerpf
+  website: https://projects.ethanaldrich.net/vicerpf/
+  other:
+  - label: ViceHook Discord (author's server)
+    url: https://discord.gg/JMUHz5CDF3
+maturity: alpha
+maturity_note: Frequent releases (v0.3.4 on 2026-12-14); decrypts and rewrites archives and ships a mod loader DLL for rebuilt
+  archives. Targets the Xbox build run through PC compatibility layers.
+capabilities:
+  archive_read: done
+  archive_write: done
+  asset_view: done
+  asset_export: done
+  asset_import: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

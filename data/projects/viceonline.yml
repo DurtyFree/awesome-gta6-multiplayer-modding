@@ -1,0 +1,40 @@
+id: viceonline
+name: ViceOnline
+category: coop
+summary: Two-player private-lobby co-op with text chat, bundled in Leonida Menu v0.6 for jailbroken PS5 consoles.
+description: |
+  ViceOnline was reported on 2026-12-07 as part of Leonida Menu v0.6, a menu for jailbroken PS5 consoles. One player creates a session with a password and the second joins with the session ID; press coverage mentions text chat, a shared minimap and free exploration.
+  Coverage cites the PSXTools.de forum as its source; the developers are not named and no source code is published.
+source: closed
+aliases: [Leonida Menu co-op]
+links:
+  other:
+    - label: Notebookcheck article (2026-12-07)
+      url: https://www.notebookcheck.net/1470297.html
+    - label: Android Headlines article (2026-12-07)
+      url: https://www.androidheadlines.com/2026/12/gta-6-has-gained-a-co-op-mode-but-most-wont-be-able-to-play-it.html
+    - label: Gizmochina article (2026-12-07)
+      url: https://www.gizmochina.com/2026/12/07/gta-6-ps5-mod-two-player-co-op/
+maturity: early-alpha
+maturity_note: Videos show two players driving and shooting together; coverage reports animation and vehicle sync problems and calls it early development. Co-op missions are only "reported".
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  text_chat: done
+  dedicated_server: unknown
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (press)
+  created: 2026-12-07
+  created_source: https://www.notebookcheck.net/1470297.html
+events:
+  - date: 2026-12-07
+    type: news
+    note: Notebookcheck, Android Headlines and Gizmochina report two-player co-op in Leonida Menu v0.6.
+    url: https://www.notebookcheck.net/1470297.html
+red_flags:
+  - Requires a jailbroken PS5 (old firmware, no PSN access).
+  - Closed-source binary distributed through a forum; developers not named.
+last_reviewed: 2026-12-16

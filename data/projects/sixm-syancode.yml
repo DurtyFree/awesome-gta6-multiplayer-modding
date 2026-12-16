@@ -1,0 +1,29 @@
+id: sixm-syancode
+name: SixM (SyanCode)
+category: multiplayer
+summary: JavaScript/Rust launcher and game-agnostic multiplayer framework for VIctory-based GTA VI ports that draws other players as overlay avatars; FiveM-inspired.
+description: |
+  SixM by SyanCode is a launcher with server hosting, mod distribution, menus and a chat/radar overlay; scripts sent by servers run in QuickJS/WebAssembly sandboxes. Other players are drawn as 3D avatars in the world through a module for VIctory, not as game characters.
+  The launcher can download and compile VIctory or a fork on the user's PC. Unrelated to the other SixM projects.
+source: open
+languages: [JavaScript, Rust]
+links:
+  repo: https://github.com/SyanCode/SixM
+maturity: prototype
+maturity_note: Releases up to v0.5.15 (2026-12-04) with launcher, server and overlay; other players appear only as overlay avatars. No commits since 2026-12-05.
+capabilities:
+  player_sync: partial
+  dedicated_server: done
+  server_scripting: partial
+  text_chat: done
+  launcher: done
+  server_browser: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - No license file.
+  - Unsigned prebuilt Windows downloads.
+  - Launcher downloads and builds a PC port (VIctory) on the user's machine.
+last_reviewed: 2026-12-16

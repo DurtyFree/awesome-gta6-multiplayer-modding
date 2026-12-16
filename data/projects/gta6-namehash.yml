@@ -1,0 +1,26 @@
+id: gta6-namehash
+name: gta6-namehash (tarekmania)
+category: research
+summary: Shared hash-to-name dictionary for GTA VI file-format research, built from public GTA V name lists, with confirmed
+  and candidate tiers and a lookup CLI.
+description: |
+  Resolves 32-bit joaat hashes of field, struct and enum names, computing both the case-sensitive and lower-case hash for every public GTA V name. Contains no game files.
+source: open
+license: MIT
+languages:
+- Python
+links:
+  repo: https://github.com/tarekmania/gta6-namehash
+maturity: alpha
+maturity_note: Dictionary plus CLI; confirmed layer of 7,144 names rebuilt from other research repos; used by SixNG as a fallback
+  name source.
+capabilities:
+  native_names: 'no'
+  documentation: partial
+  browser_ui: 'no'
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

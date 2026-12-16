@@ -1,0 +1,46 @@
+id: kerosene
+name: Kerosene
+category: framework
+summary: Open-source story-mode menu/trainer for GTA VI on the Xbox-build PC ports, built on the ViceHook SDK, with an addon API that lets other plugins add pages and spawn entities.
+description: |
+  Kerosene is primarily a trainer (player, weapons customization, vehicles, item spawner, world options) that runs under VIctory, foxhound, darner, larp and its forks, Ocean Drive and VODKA, built on ViceHook. It is listed here because other plugins plug into it through its addon API (a single C header; API 1.2 adds spawning through Kerosene).
+  The VISE installer can optionally install it, and VI:MP credits it.
+source: open
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/ACDevkit/Kerosene
+  website: https://kerosene.gg
+  discord: https://discord.gg/sDN7XhsYy7
+  fluxer: https://fluxer.gg/FzUNNmdM
+  docs: https://github.com/ACDevkit/Kerosene/blob/main/docs/ADDONS.md
+maturity: alpha
+maturity_note: Frequent alpha releases (v0.13.0-alpha on 2026-12-16), large feature set and wide use (about 700 stars); the addon API is young and the menu depends on ViceHook.
+capabilities:
+  plugin_api: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search / web search)
+  created: 2026-12-02
+  created_source: Discord server creation date (guild id snowflake of discord.gg/sDN7XhsYy7)
+events:
+  - date: 2026-12-16
+    type: release
+    note: v0.13.0-alpha with weapon customization, item spawner and menu search.
+    url: https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.0-alpha
+  - date: 2026-12-15
+    type: release
+    note: v0.12.1-alpha released.
+    url: https://github.com/ACDevkit/Kerosene/releases/tag/v0.12.1-alpha
+  - date: 2026-12-02
+    type: discord
+    note: Kerosene.gg Discord server created (733 members on 2026-12-16; Fluxer server 397).
+    url: https://discord.gg/sDN7XhsYy7
+red_flags:
+  - Unsigned DLL/ASI binaries; main download page is on kerosene.gg.
+  - Requires an unofficial PC port of a leaked console build.
+notes: Borderline for this list, since it is mainly a trainer; included for its addon API.
+last_reviewed: 2026-12-16

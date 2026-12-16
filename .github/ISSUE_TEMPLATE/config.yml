@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Contribution guide
+    url: https://github.com/DurtyFree/awesome-gta6-multiplayer-modding/blob/main/CONTRIBUTING.md
+    about: How entries are structured and how to open a pull request instead of an issue.

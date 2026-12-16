@@ -1,0 +1,46 @@
+id: sixm-getsixm
+name: SixM (getsixm.com)
+category: multiplayer
+summary: Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-16.
+description: |
+  SixM on getsixm.com (also written 6M, promoted by the 1LLUSIONS X account) describes a launcher for players, a dedicated server for owners and Lua 5.4 scripting with FiveM-like conventions (fxmanifest, events, exports, natives).
+  The site says early access, Windows 10/11 "coming soon" and no release date; the launcher is "in preparation" and early playtesters are picked on Discord.
+  It is a separate project from sixm.win (different registrar, hosting, Discord server and server technology).
+source: closed
+aliases: [6M, SixM by 1LLUSIONS]
+links:
+  website: https://getsixm.com/
+  discord: https://discord.gg/get6m
+  docs: https://getsixm.com/docs/
+  other:
+    - label: Changelog
+      url: https://getsixm.com/changelog/
+    - label: Status page
+      url: https://getsixm.com/status/
+    - label: 1LLUSIONS on X
+      url: https://x.com/nomore1llusions
+maturity: concept
+maturity_note: Only a website, documentation, launcher mock-ups and a trailer; no download, source or unedited gameplay footage was found. Claims (Rust engine, encrypted connections, sandboxed client scripts) cannot be verified.
+capabilities:
+  dedicated_server: planned
+  server_scripting: planned
+  launcher: planned
+  player_sync: unknown
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: maintainer starter list
+  created: 2026-12-10
+  created_source: First entries in the getsixm.com changelog (10-11 Dec 2026); domain registered 2026-12-11
+events:
+  - date: 2026-12-11
+    type: website
+    note: Website launched; changelog has six entries from 10-11 Dec 2026.
+    url: https://getsixm.com/changelog/
+red_flags:
+  - Closed source with no build available to verify any claim.
+  - Promoted by a third-party X account offering free "Early Supporter" badges before any build exists.
+  - Discord server was created on 2024-02-13, years before the project, so it was likely renamed or repurposed.
+  - Same name as several unrelated 'SixM' projects (sixm.win, sixmcity.com, others).
+notes: Discord member counts are high for a project without a build; the server predates the project, so its count is not a measure of this project alone.
+last_reviewed: 2026-12-16

@@ -1,0 +1,26 @@
+id: chomp
+name: Chomp
+category: tooling
+summary: 'Rust Windows viewer for GTA VI RPF9 archives: world map, file explorer, animation and 3D model preview, export to
+  GLB, DDS, PNG, WAV, Ogg Opus or MP4.'
+source: open
+license: Apache-2.0
+languages:
+- Rust
+links:
+  repo: https://github.com/dhannyell/chomp
+maturity: alpha
+maturity_note: Regular releases (v.1.5.0 on 2026-12-09); experimental texture replacement patches; README images are labeled
+  mockups.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+last_reviewed: 2026-12-16

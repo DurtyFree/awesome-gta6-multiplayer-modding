@@ -1,0 +1,35 @@
+id: nextgenm
+name: NextGenM
+category: multiplayer
+summary: "Open FiveM-style multiplayer for GTA VI on jailbroken PS5: Rust server with Lua resources, a C client core and a PS5 launcher app."
+description: |
+  NextGenM runs "standard" servers (one shared world) and "modded" servers with FiveM-style Lua resources, downloads and client scripts. Players on a jailbroken PS5 (game build PPSA38500 01.002.001) start a launcher app that boots GTA VI connected to a server.
+  Xbox and PC clients are prepared but not available.
+source: open
+license: MIT
+languages: [C++, Rust, Lua]
+links:
+  repo: https://github.com/skbenni/NextGenM
+  website: https://skbenni.github.io/NextGenM/
+maturity: early-alpha
+maturity_note: "README status table: on the console, other players appear as characters that walk, run and drive, and players can ride in each other's cars; script-driven features are written but not yet tested on the console. Three releases (v0.1.0 to v2.1.0) between 2026-12-13 and 2026-12-15."
+capabilities:
+  player_sync: done
+  vehicle_sync: partial
+  combat_sync: planned
+  dedicated_server: done
+  server_scripting: done
+  client_scripting: partial
+  text_chat: partial
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Requires a jailbroken PS5 and console payloads.
+  - Server install script is piped into 'sudo bash'.
+  - Version 2.1.0 published two days after the repository was created.
+last_reviewed: 2026-12-16

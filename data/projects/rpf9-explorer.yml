@@ -1,0 +1,28 @@
+id: rpf9-explorer
+name: rpf9-explorer
+category: tooling
+summary: C# desktop viewer for GTA VI RPF archives with model, texture, audio and video previews, asset export and saved replacement
+  projects (Windows, macOS, Linux).
+source: open
+languages:
+- C#
+links:
+  repo: https://github.com/breadbbbb/rpf9-explorer
+maturity: alpha
+maturity_note: Several releases up to v1.4 (2026-11-24); archive rebuilding not available; indexed RPF9 mode needs a separate
+  local decoder. No push since 2026-11-24.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+- No license file.
+- macOS build only ad-hoc signed, not notarized.
+last_reviewed: 2026-12-16

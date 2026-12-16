@@ -1,0 +1,51 @@
+id: viper
+name: VIper Framework
+category: framework
+summary: Open-source GTA VI mod loader, in-memory runtime and no_std Rust mod SDK for the Xbox-build PC ports, with a separate GUI mod manager and mod marketplace.
+description: |
+  VIper loads mods through ASI or proxy DLLs (viper_asi.dll, xinput1_4.dll, version.dll) into viper_core.dll, which finds the game in memory, hosts mods with hot reload and can coexist with VISE. Mods are no_std Rust crates that cross-compile without MSVC.
+  The VIper Mod Manager (separate repository) adds a desktop app, in-game overlay, profiles and a marketplace on viper-mods.com. It targets build 1.0.2.1 across many compatibility layers.
+source: open
+license: GPL-3.0
+languages: [Rust]
+links:
+  repo: https://github.com/viper-community/viper
+  website: https://viper-mods.com
+  other:
+    - label: VIper Mod Manager
+      url: https://github.com/viper-community/viper-mod-manager
+    - label: Mod template
+      url: https://github.com/viper-mods/mod-template
+    - label: Discord (temporary invite, expires 2026-12-27)
+      url: https://discord.gg/4hbkVNgXy
+maturity: alpha
+maturity_note: Many tagged releases (v0.3.12 on 2026-12-15) with documented SDK, hot reload and a mod marketplace with dozens of mods; still pre-1.0 with frequent beta tags.
+capabilities:
+  asi_loading: done
+  plugin_api: done
+  hot_reload: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search / web search)
+events:
+  - date: 2026-12-15
+    type: release
+    note: v0.3.12 released.
+    url: https://github.com/viper-community/viper/releases/tag/v0.3.12
+  - date: 2026-12-15
+    type: other
+    note: VIper Mod Manager repository created.
+    url: https://github.com/viper-community/viper-mod-manager
+  - date: 2026-11-27
+    type: discord
+    note: Community Discord server created (1,174 members on 2026-12-16).
+    url: https://viper-mods.com
+red_flags:
+  - The install script downloads DLLs at install time (SHA-256 verified) instead of shipping them in the zip.
+  - Marketplace distributes third-party binary mods.
+  - Requires an unofficial PC port of a leaked console build.
+notes: The only Discord invite found (on viper-mods.com and the README) expires on 2026-12-27, so it is not set as links.discord.
+last_reviewed: 2026-12-16

@@ -1,0 +1,29 @@
+id: vimp-galahad
+name: vimp (Galahad555)
+category: multiplayer
+summary: Small open-source multiplayer mod that runs as a VISE plugin with an ENet server, for playing with friends over LAN or VPN on the GTA VI PC ports.
+description: |
+  vimp syncs players, outfits, cars (owner authority), passengers, fights, time and weather between a host and friends found by LAN discovery or IP. The in-game menu is in English or Spanish.
+  Not related to VI:MP (vimp.app) or VIMP (getvimp.com).
+source: open
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/Galahad555/vimp
+maturity: prototype
+maturity_note: "README: 'MVP under construction' (milestones H0-H5 plus outfit and body sync); one 0.1.0 pre-release. Tests run two clients against a real server with simulated worlds."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  combat_sync: partial
+  world_sync: partial
+  dedicated_server: done
+  text_chat: done
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16

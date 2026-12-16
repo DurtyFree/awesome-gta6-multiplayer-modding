@@ -1,0 +1,38 @@
+id: xel
+name: XEL roleplay framework
+category: framework
+summary: Luau roleplay framework for FasterMP (formerly SixM) multiplayer servers, with characters, money, jobs, items, vehicles, HUD and an SDK for server scripts.
+description: |
+  XEL provides core roleplay systems and one XEL object for scripts, with English and French UI, themes and migration guides for ESX and QBCore users. It is a server resource for the FasterMP multiplayer platform, not a standalone mod.
+source: open
+license: LGPL-3.0
+languages: [Luau]
+aliases: [XEL]
+links:
+  repo: https://github.com/xel-framework/xel
+  website: https://xel-framework.github.io/xel/
+  other:
+    - label: FasterMP (target platform)
+      url: https://github.com/traidy2222/FasterMP
+maturity: early-alpha
+maturity_note: Created 2026-12-15 with releases up to v0.4.1 the next day and in-game screenshots; adoption unknown (1 star).
+capabilities:
+  plugin_api: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-16
+  first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-16
+    type: release
+    note: v0.4.1 released.
+    url: https://github.com/xel-framework/xel/releases/tag/v0.4.1
+  - date: 2026-12-15
+    type: release
+    note: v0.1.0, first release.
+    url: https://github.com/xel-framework/xel/releases/tag/v0.1.0
+red_flags:
+  - Targets a multiplayer platform that runs on an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-16
