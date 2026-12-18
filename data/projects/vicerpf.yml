@@ -15,9 +15,11 @@ links:
   other:
   - label: ViceHook Discord (author's server)
     url: https://discord.gg/JMUHz5CDF3
+  - label: vicerpf-modloader (mod loader split out of vicerpf)
+    url: https://github.com/0x000NULL/vicerpf-modloader
 maturity: alpha
-maturity_note: Frequent releases (v0.3.4 on 2026-12-14); decrypts and rewrites archives and ships a mod loader DLL for rebuilt
-  archives. Targets the Xbox build run through PC compatibility layers.
+maturity_note: Frequent releases (v0.4.0 on 2026-12-17); decrypts and rewrites archives; its mod loader DLL for rebuilt archives
+  moved to a separate repository (vicerpf-modloader) on 2026-12-16. Targets the Xbox build run through PC compatibility layers.
 capabilities:
   archive_read: done
   archive_write: done
@@ -29,4 +31,9 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
-last_reviewed: 2026-12-16
+events:
+- date: 2026-12-17
+  type: release
+  note: 'v0.4.0: mod install from zip, mod loader split into its own repository (vicerpf-modloader), build attestations for release files.'
+  url: https://github.com/0x000NULL/vicerpf/releases/tag/v0.4.0
+last_reviewed: 2026-12-18

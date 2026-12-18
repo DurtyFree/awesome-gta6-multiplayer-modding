@@ -17,7 +17,7 @@ links:
     - label: Server list
       url: https://americasm.tech/servers
 maturity: alpha
-maturity_note: Public releases (v3.3.0 on 2026-12-16, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified.
+maturity_note: Public releases (v3.6.0 on 2026-12-17, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified.
 capabilities:
   player_sync: done
   vehicle_sync: done
@@ -35,7 +35,12 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+events:
+  - date: 2026-12-17
+    type: release
+    note: "v3.6.0 released (after v3.5.0 and v3.5.1 the same day): character creator, shared car lights and steering, car radio, vehicle fires, entity-delete natives for client scripts."
+    url: https://github.com/Vonsek/AmericasM/releases/tag/v3.6.0
 red_flags:
   - Prebuilt installer that downloads and installs client files.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

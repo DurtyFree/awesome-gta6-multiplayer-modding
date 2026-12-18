@@ -12,25 +12,30 @@ One Rust core library with a JSON-output CLI (sixng) and a desktop app (sixng-gu
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▰▱ **Beta** — Feature-complete for its scope; public testing, known bugs. |
-| Maturity notes | Very active (v0.50.1 on 2026-12-16) with detailed per-format status tables; extraction covers nearly all textures and most model types. Read/export only. |
+| Maturity notes | Very active (v0.50.3 on 2026-12-17) with detailed per-format status tables; extraction covers nearly all textures and most model types. Read/export only. |
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | Rust |
 | Repo | <https://github.com/holdmysocks/SixNG> |
 | Created | 2026-11-21 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 199 stars · 🍴 34 forks · 👀 2 watchers · 0 open issues · state `ok` · latest release `v0.50.1` (2026-12-16)
+- GitHub: ⭐ 203 stars · 🍴 34 forks · 👀 2 watchers · 0 open issues · state `ok` · latest release `v0.50.3` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/sixng-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 203 | 34 | 2 |  |  |  |  |
 | 2026-12-16 | 199 | 34 | 2 |  |  |  |  |
 
 </details>
@@ -47,6 +52,11 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | ✅ |
 | Import / replace assets | ❌ |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-17** · release · v0.50.3: fixes multi-minute export stalls and adds outfit export progress stages. ([source](https://github.com/holdmysocks/SixNG/releases/tag/v0.50.3))
+- **2026-12-17** · release · v0.50.2: fixes skin-overlay normal-map tile seams and tangent rotation. ([source](https://github.com/holdmysocks/SixNG/releases/tag/v0.50.2))
 
 ---
 

@@ -19,11 +19,11 @@ Website combining a GTA VI secrets wiki and interactive map with developer catal
 | Created | 2026-11-26 <sub>(hexm.net domain registration date (RDAP; earlier captures belong to an unrelated previous owner))</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(website)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - Website: `up` (HTTP 200)
 

@@ -1,0 +1,44 @@
+id: vicem
+name: VICEM
+category: multiplayer
+summary: Announced modding and multiplayer platform for GTA VI (vicem.gg) promising JavaScript, Lua and C# scripting, asset streaming and replays; launcher "coming soon".
+description: |
+  The vicem.gg landing page lists scripting in JavaScript, Lua and C#, drag-and-drop custom asset streaming, a synchronized world population, CEF web UI, a trainer, a map editor and built-in replay recording. The launcher download is marked "coming soon"; there is no code, documentation, team or footage yet. The community chat is a self-hosted Fluxer instance.
+  Not related by any evidence found to TeamViceM/ViceM-Project, the RK-Osss "ViceM" framework or the various ViceMP repositories.
+source: unknown
+links:
+  website: https://vicem.gg/
+  other:
+    - label: Community chat (self-hosted Fluxer)
+      url: https://chat.vicem.gg/
+    - label: X account
+      url: https://x.com/vicem_gg
+maturity: concept
+maturity_note: Landing page with a feature list only; no code, build, screenshots of gameplay or footage found on 2026-12-18.
+capabilities:
+  server_scripting: planned
+  client_scripting: planned
+  custom_assets: planned
+  world_sync: planned
+  launcher: planned
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: maintainer request (x.com/vicem_gg)
+  created: 2026-12-07
+  created_source: vicem.gg domain registration date (WHOIS)
+events:
+  - date: 2026-12-16
+    type: website
+    note: Landing page published with the feature list (HTTP last-modified and sitemap date).
+    url: https://vicem.gg/
+  - date: 2026-12-07
+    type: created
+    note: Domain vicem.gg registered.
+    url: https://vicem.gg/
+red_flags:
+  - No code, build or footage behind the announced features.
+  - Planned launcher download with no stated source availability.
+  - Any play on PC today requires an unofficial port of a leaked console build.
+notes: The X account could not be read on 2026-12-18 (x.com and mirrors refused automated access). Name is easily confused with ViceM, ViceMP and VI:MP projects.
+last_reviewed: 2026-12-18

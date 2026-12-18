@@ -12,7 +12,7 @@ languages:
 links:
   repo: https://github.com/holdmysocks/SixNG
 maturity: beta
-maturity_note: Very active (v0.50.1 on 2026-12-16) with detailed per-format status tables; extraction covers nearly all textures
+maturity_note: Very active (v0.50.3 on 2026-12-17) with detailed per-format status tables; extraction covers nearly all textures
   and most model types. Read/export only.
 capabilities:
   archive_read: done
@@ -25,4 +25,13 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
-last_reviewed: 2026-12-16
+events:
+- date: 2026-12-17
+  type: release
+  note: 'v0.50.3: fixes multi-minute export stalls and adds outfit export progress stages.'
+  url: https://github.com/holdmysocks/SixNG/releases/tag/v0.50.3
+- date: 2026-12-17
+  type: release
+  note: 'v0.50.2: fixes skin-overlay normal-map tile seams and tangent rotation.'
+  url: https://github.com/holdmysocks/SixNG/releases/tag/v0.50.2
+last_reviewed: 2026-12-18

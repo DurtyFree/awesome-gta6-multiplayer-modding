@@ -20,16 +20,16 @@ links:
     url: https://www.se7ensins.com/forums/threads/inside-openvi-ce-the-gta-vi-modding-toolkit-were-building-at-se7ensins.1936613/
   - label: GTA6-StringsDatabase (public file-name data)
     url: https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
-maturity: unknown
-maturity_note: 'Org README calls it an active Windows desktop app; the forum announcement reportedly describes v0.3.0 (PS5
-  RPF9 support, script decompiler, save editor preview). Not verified: the site and forum block automated access.'
+maturity: early-alpha
+maturity_note: 'Public Windows builds since v0.1.0 (2026-11-22 per its changelog, seen in search results), v0.3.0 announced 2026-12-02, download
+  page lists v0.4.0. Features known only from the team''s own announcements; site and forum block automated access.'
 capabilities:
   archive_read: done
   asset_view: partial
   asset_export: unknown
   archive_write: unknown
   asset_import: unknown
-  public_release: unknown
+  public_release: done
 status: auto
 dates:
   first_seen: 2026-12-16
@@ -37,6 +37,10 @@ dates:
   created: 2026-11-21
   created_source: Vice Labs Discord guild creation date (from guild id 1573832333902086206)
 events:
+- date: 2026-12-02
+  type: announcement
+  note: 'Se7enSins announces v0.3.0: PS5 RPF9 support, 3D vehicle mod shop, outfit editor, script decompiler, save editor preview.'
+  url: https://x.com/Se7enSins/status/2128041533139980699
 - date: 2026-11-28
   type: other
   note: GTA6-StringsDatabase published by the OpenVI-CE team.
@@ -48,4 +52,4 @@ events:
 red_flags:
 - Closed-source Windows executable distributed through a forum site.
 - Main page and forum return 403 to automated checks, so feature claims are only partly verified.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

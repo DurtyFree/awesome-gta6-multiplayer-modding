@@ -20,19 +20,24 @@ Sibling repository of the VI:MP multiplayer project. Publishes natives-named.jso
 | VI:MP main repository | <https://github.com/VI-MP/VI-MP> |
 | Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/vi-mp-natives-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
 
 </details>

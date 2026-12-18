@@ -49,6 +49,10 @@ dates:
   created: 2026-12-08
   created_source: sixm.win domain registration (RDAP); Discord server created 2026-12-09
 events:
+  - date: 2026-12-17
+    type: other
+    note: "Launcher, SDK and server repositories opened to community contributions."
+    url: https://github.com/PlaySixM/launcher
   - date: 2026-12-16
     type: website
     note: Changelog lists launcher v0.2.42.
@@ -64,4 +68,4 @@ red_flags:
   - Same name as several unrelated 'SixM' projects (getsixm.com, sixmcity.com, others).
   - Requires an unofficial PC port of a leaked console build.
 notes: The MPL-2.0 license covers only the launcher installer/updater source in PlaySixM/launcher; the other PlaySixM repositories have no detected license.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

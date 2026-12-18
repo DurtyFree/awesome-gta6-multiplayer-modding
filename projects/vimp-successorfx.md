@@ -5,7 +5,7 @@
 [← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
 SuccessorFX (sfx.re) adapts the open CitizenFX client and FXServer stack to GTA VI and publishes the public client/runtime parts in successorfx/sfx and the sfxPanel admin panel (based on txAdmin). The playable client is downloaded from sfx.re.
-The site has a server directory, docs with a native reference, a forum and a server licence portal. It links TeamViceM/ViceM-Project as the launcher frontend.
+The site has a server directory, docs with a native reference, a forum and a server licence portal. The site footer credits TeamViceM (ViceM-Project).
 Not related to the VI-MP organisation (vimp.app).
 
 ## At a glance
@@ -14,10 +14,10 @@ Not related to the VI-MP organisation (vimp.app).
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
-| Maturity notes | VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal, which still lists visible movement between two real players as needing testing. |
+| Maturity notes | VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1016 offered on 2026-12-18), which still lists visible movement between two real players as needing testing. |
 | Source | 🔓/🔒 Partly open |
 | Languages | C++, Lua, TypeScript |
-| Also known as | SFX, SuccessorFX, ViceM |
+| Also known as | SFX, SuccessorFX |
 | Repo | <https://github.com/successorfx/sfx> |
 | Website | <https://sfx.re/> |
 | Discord | <https://discord.gg/GSBfjM4qQQ> |
@@ -26,25 +26,30 @@ Not related to the VI-MP organisation (vimp.app).
 | Forum | <https://forum.sfx.re/> |
 | sfxPanel (txAdmin-based) | <https://github.com/successorfx/sfxPanel> |
 | Organisation front page | <https://github.com/successorfx/SuccessorFX> |
-| ViceM launcher frontend | <https://github.com/TeamViceM/ViceM-Project> |
+| TeamViceM/ViceM-Project (credited on sfx.re) | <https://github.com/TeamViceM/ViceM-Project> |
 | Created | 2026-11-26 <sub>(Discord server 'VI:MP • SuccessorFX' created (snowflake date); sfx.re registered 2026-12-10)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
-| Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-18 <sub>(website)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 13 open issues · state `ok`
-- Discord: 1008 members, 183 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
-- Fluxer: 62 members, 14 online (server “SFX - VI:MP”)
+- Discord: 1021 members, 172 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
+- Fluxer: 62 members, 9 online (server “SFX - VI:MP”)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/vimp-successorfx-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 0 | 0 | 1021 | 172 | 62 | 9 |
 | 2026-12-16 | 1 | 0 | 0 | 1008 | 183 | 62 | 14 |
 
 </details>
@@ -71,6 +76,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-18** · website · Website download shows VI:MP 0.1.0 client build 1016. ([source](https://sfx.re/))
 - **2026-12-15** · website · Journal: VI:MP 0.1.0 pre-alpha with client build 1012, FXServer build 5 and SFX Admin 0.1.0. ([source](https://sfx.re/))
 
 ## Notes

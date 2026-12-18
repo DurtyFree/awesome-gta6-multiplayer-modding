@@ -13,7 +13,7 @@ The public repository holds only the Sawgrass Launcher and its releases; the ser
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
-| Maturity notes | Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.25 is public; server and client are closed and limited to testers. |
+| Maturity notes | Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.27 is offered on the website (0.3.25 on GitHub); server and client are closed and limited to testers. |
 | Source | 🔓/🔒 Partly open (AGPL-3.0) |
 | Languages | Python, Rust, Luau |
 | Repo | <https://github.com/grass-mp/sawgrass> |
@@ -23,21 +23,26 @@ The public repository holds only the Sawgrass Launcher and its releases; the ser
 | Telegram | <https://t.me/sawgrass_mp> |
 | Created | 2026-11-26 <sub>(Discord server 'Sawgrass' created (snowflake date); repository created 2026-12-10)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-18 <sub>(website)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `launcher-v0.3.25` (2026-12-14)
-- Discord: 52 members, 12 online (server “Sawgrass”, server created 2026-11-26)
+- GitHub: ⭐ 35 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `launcher-v0.3.25` (2026-12-14)
+- Discord: 53 members, 17 online (server “Sawgrass”, server created 2026-11-26)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/sawgrass-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 35 | 1 | 0 | 53 | 17 |  |  |
 | 2026-12-16 | 4 | 0 | 0 | 52 | 12 |  |  |
 
 </details>
@@ -63,6 +68,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 - Server and client module are closed source; only the launcher is published.
 - 4,096-player claim is backed only by bot load tests.
 - Requires an unofficial PC port of a leaked console build.
+
+## Timeline
+
+- **2026-12-18** · website · Website offers launcher v0.3.27; the latest GitHub release is still 0.3.25. ([source](https://sawgrass.online))
 
 ## Notes
 

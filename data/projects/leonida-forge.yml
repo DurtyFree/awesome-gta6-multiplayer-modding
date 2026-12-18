@@ -29,4 +29,9 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
-last_reviewed: 2026-12-16
+events:
+- date: 2026-12-17
+  type: commit
+  note: 'Name-table work (LUT versions 7 and 8, built-in sharded name artifact) and resource parser fixes.'
+  url: https://github.com/leonidaforge/leonida-forge/commits/main
+last_reviewed: 2026-12-18

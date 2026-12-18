@@ -14,7 +14,7 @@ links:
     - label: FruitBasket app repository
       url: https://github.com/hadobedo/FruitBasket-repo
 maturity: alpha
-maturity_note: Regular releases up to v0.3.1 (2026-12-16), several published apps and an SDK with docs; the README still lists workarounds for apps not appearing.
+maturity_note: Regular releases up to v0.3.3 (2026-12-17), several published apps and an SDK with docs; the README still lists workarounds for apps not appearing.
 capabilities:
   plugin_api: done
   docs: done
@@ -24,6 +24,14 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+  - date: 2026-12-17
+    type: release
+    note: v0.3.3 fixes a save-load crash with app radio stations and a home-screen hang.
+    url: https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.3
+  - date: 2026-12-17
+    type: release
+    note: v0.3.2 lets apps add radio stations and start without opening the phone.
+    url: https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.2
   - date: 2026-12-16
     type: release
     note: v0.3.1 released.
@@ -35,4 +43,4 @@ events:
 red_flags:
   - Payload (ELF) for jailbroken PS5 consoles.
   - Installs apps and payloads from user-added third-party repositories.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

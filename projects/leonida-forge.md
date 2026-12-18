@@ -20,20 +20,25 @@ Community project building a GPUI desktop app (Windows, Direct3D 12 viewport) an
 | Format research repository | <https://github.com/leonidaforge/research> |
 | Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 5 stars · 🍴 1 forks · 👀 0 watchers · 2 open issues · state `ok`
-- Discord: 10 members, 5 online (server “Leonida Forge”, server created 2026-11-24)
+- Discord: 10 members, 4 online (server “Leonida Forge”, server created 2026-11-24)
+
+### Stars over time
+
+<img src="../assets/sparklines/leonida-forge-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 5 | 1 | 0 | 10 | 4 |  |  |
 | 2026-12-16 | 5 | 1 | 0 | 10 | 5 |  |  |
 
 </details>
@@ -50,6 +55,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | 🟨 |
 | Import / replace assets | ❌ |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-17** · commit · Name-table work (LUT versions 7 and 8, built-in sharded name artifact) and resource parser fixes. ([source](https://github.com/leonidaforge/leonida-forge/commits/main))
 
 ---
 

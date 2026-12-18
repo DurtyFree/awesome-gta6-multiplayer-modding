@@ -20,4 +20,4 @@ dates:
 red_flags:
   - README badges point to CodingRule/SixM, which returns 404; possibly a re-upload.
 notes: Unrelated to the other SixM projects. No commits since 2026-11-26.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

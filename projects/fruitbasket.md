@@ -13,26 +13,31 @@ Published apps include a frame-generation fork with a phone menu, a music player
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Regular releases up to v0.3.1 (2026-12-16), several published apps and an SDK with docs; the README still lists workarounds for apps not appearing. |
+| Maturity notes | Regular releases up to v0.3.3 (2026-12-17), several published apps and an SDK with docs; the README still lists workarounds for apps not appearing. |
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | C, JavaScript |
 | Repo | <https://github.com/hadobedo/FruitBasket> |
 | FruitBasket app repository | <https://github.com/hadobedo/FruitBasket-repo> |
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 93 stars · 🍴 3 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.3.1` (2026-12-16)
+- GitHub: ⭐ 94 stars · 🍴 5 forks · 👀 0 watchers · 4 open issues · state `ok` · latest release `v0.3.3` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/fruitbasket-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 94 | 5 | 0 |  |  |  |  |
 | 2026-12-16 | 93 | 3 | 0 |  |  |  |  |
 
 </details>
@@ -54,6 +59,8 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v0.3.3 fixes a save-load crash with app radio stations and a home-screen hang. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.3))
+- **2026-12-17** · release · v0.3.2 lets apps add radio stations and start without opening the phone. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.2))
 - **2026-12-16** · release · v0.3.1 released. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.1))
 - **2026-12-16** · release · v0.3.0 released. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.0))
 

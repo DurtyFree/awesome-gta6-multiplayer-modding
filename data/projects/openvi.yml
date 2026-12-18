@@ -29,4 +29,4 @@ dates:
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 red_flags:
 - Installers are not code-signed and update themselves.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

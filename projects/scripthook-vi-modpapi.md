@@ -11,7 +11,7 @@ It was licensed GPL-3.0-or-later and several co-op mods (TwinPort, 4PlayersCoop)
 
 | | |
 |---|---|
-| Status | ⚫ **Removed** — Repository, website or invite no longer exists. Repository and the modpapi GitHub account return 404 (last archived alive 2026-12-14; checked 2026-12-16). No reason or announcement found. |
+| Status | ⚫ **Removed** — Repository, website or invite no longer exists. Repository and the modpapi GitHub account return 404, not a DMCA 451 (last archived alive 2026-12-14; checked 2026-12-16 and 2026-12-18). No Take-Two notice in github/dmca names it; no reason, announcement or new home found. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | Archived README called it pre-alpha (status dated 2026-12-02); hook, overlay and sample trainer worked in story mode on the Xbox executable under a compatibility layer. About 85 stars and 50 commits when last archived. |
 | Source | 🔓 Open source (GPL-3.0-or-later) |
@@ -21,11 +21,11 @@ It was licensed GPL-3.0-or-later and several co-op mods (TwinPort, 4PlayersCoop)
 | Created | unknown |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
 | Last sign of activity | 2026-12-14 <sub>(other)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: repository state `missing` (HTTP 404)
 
@@ -48,6 +48,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-18** · removed · Still 404 (2nd check), account included; HTTP 404 rather than DMCA 451, no matching Take-Two notice in github/dmca. GTA6-Mods.io still lists it with a link to the dead account. ([source](https://gta6-mods.io/mods/scripthook-vi))
 - **2026-12-16** · removed · Repository and account return 404 (last Wayback capture alive 2026-12-14). ([source](https://github.com/modpapi/scripthook-vi))
 - **2026-12-14** · other · Last Wayback snapshot of the live repository (about 85 stars). ([source](https://web.archive.org/web/20261214041100/https://github.com/modpapi/scripthook-vi))
 

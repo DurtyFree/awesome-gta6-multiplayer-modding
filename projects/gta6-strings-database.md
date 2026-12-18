@@ -20,18 +20,23 @@ Public data companion to the closed OpenVI-CE explorer (see the openvi-ce entry)
 | Created | 2026-11-28 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 6 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6-strings-database-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 6 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 6 | 0 | 0 |  |  |  |  |
 
 </details>

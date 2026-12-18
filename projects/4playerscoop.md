@@ -5,7 +5,7 @@
 [← Back to the list](../README.md#co-op-mods) · Category: **Co-op mods**
 
 4PlayersCoop adds up to three extra local players to story mode on one PC, each with their own controller, loadout and HUD, under a dynamic shared camera. It has no network multiplayer; remote friends can join only through input-streaming tools.
-v2.0.0 targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1.2.4. Several other co-op mods (TwinPort, GTA VI DUO) are derived from it.
+v2.0.x targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1.2.4. Several other co-op mods (TwinPort, GTA VI DUO) are derived from it.
 
 ## At a glance
 
@@ -13,26 +13,31 @@ v2.0.0 targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Versioned releases (v1.0.0 to v2.0.0 in one week) with multi-controller routing, shared camera, per-player combat, revive and co-op driving; NPC/story-character skin swaps still marked beta. Local co-op only, so network sync does not apply. |
+| Maturity notes | Versioned releases (v1.0.0 to v2.0.1 in nine days) with multi-controller routing, shared camera, per-player combat, revive and co-op driving; NPC/story-character skin swaps still marked beta. Local co-op only, so network sync does not apply. |
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | C++, Python |
 | Repo | <https://github.com/vyksav/4PlayersCoop> |
 | Showcase video | <https://www.youtube.com/watch?v=LuQS2LR_EJQ> |
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 147 stars · 🍴 9 forks · 👀 3 watchers · 6 open issues · state `ok` · latest release `v2.0.0` (2026-12-16)
+- GitHub: ⭐ 157 stars · 🍴 11 forks · 👀 3 watchers · 7 open issues · state `ok` · latest release `v2.0.1` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/4playerscoop-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 157 | 11 | 3 |  |  |  |  |
 | 2026-12-16 | 147 | 9 | 3 |  |  |  |  |
 
 </details>
@@ -56,6 +61,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v2.0.1 hotfix for VODKA v0.7.3 (overlay FPS drop, dynamic camera, P2-P4 driving). ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v2.0.1))
 - **2026-12-16** · release · v2.0.0 for VODKA v0.7.3. ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v2.0.0))
 - **2026-12-12** · release · v1.1.0 for the LarpCity port (about 1,860 downloads of the Windows zip by 2026-12-16). ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v1.1.0))
 - **2026-12-09** · release · v1.0.0, first release. ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v1.0.0))

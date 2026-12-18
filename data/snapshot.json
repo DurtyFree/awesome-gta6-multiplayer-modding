@@ -1,29 +1,29 @@
 {
-  "refreshed_at": "2026-12-16",
+  "refreshed_at": "2026-12-17",
   "projects": {
     "4playerscoop": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "vyksav/4PlayersCoop",
-        "stars": 147,
-        "forks": 9,
+        "stars": 157,
+        "forks": 11,
         "watchers": 3,
-        "open_issues": 6,
+        "open_issues": 7,
         "created_at": "2026-12-09T22:40:30Z",
-        "pushed_at": "2026-12-16T05:57:12Z",
+        "pushed_at": "2026-12-17T22:49:19Z",
         "license": "GPL-3.0",
         "language": "HTML",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T05:57:04Z",
+        "last_commit_at": "2026-12-17T22:20:12Z",
         "latest_release": {
-          "tag": "v2.0.0",
-          "published_at": "2026-12-16T05:41:57Z"
+          "tag": "v2.0.1",
+          "published_at": "2026-12-17T22:49:20Z"
         }
       }
     },
     "altify-mp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Altify-Developing/altify-mp",
@@ -40,41 +40,41 @@
       }
     },
     "americasm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Vonsek/AmericasM",
-        "stars": 201,
+        "stars": 209,
         "forks": 9,
         "watchers": 0,
-        "open_issues": 7,
+        "open_issues": 30,
         "created_at": "2026-12-08T08:39:46Z",
-        "pushed_at": "2026-12-16T18:49:47Z",
+        "pushed_at": "2026-12-17T23:49:08Z",
         "license": "AGPL-3.0",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T18:08:30Z",
+        "last_commit_at": "2026-12-17T19:31:42Z",
         "latest_release": {
-          "tag": "v3.3.0",
-          "published_at": "2026-12-16T18:44:03Z"
+          "tag": "v3.6.0",
+          "published_at": "2026-12-17T20:13:29Z"
         }
       },
       "discord": {
         "state": "ok",
         "guild": "AmericasM",
         "guild_created": "2026-12-14",
-        "members": 59,
-        "online": 33,
+        "members": 73,
+        "online": 32,
         "expires_at": null
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 18:45:50 GMT"
+        "last_modified": "Thu, 17 Dec 2026 20:19:49 GMT"
       }
     },
     "brokestar-mp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "napalen0/brokestar-launcher",
@@ -94,33 +94,34 @@
         }
       },
       "website": {
-        "state": "blocked",
-        "http_status": 522
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Mon, 14 Dec 2026 12:42:35 GMT"
       }
     },
     "chomp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "dhannyell/chomp",
         "stars": 3,
         "forks": 0,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 2,
         "created_at": "2026-11-27T03:34:29Z",
-        "pushed_at": "2026-12-16T13:48:05Z",
+        "pushed_at": "2026-12-17T23:46:34Z",
         "license": "Apache-2.0",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-15T16:10:08Z",
+        "last_commit_at": "2026-12-17T17:08:53Z",
         "latest_release": {
-          "tag": "v.1.5.0",
-          "published_at": "2026-12-09T03:22:04Z"
+          "tag": "v1.6.0",
+          "published_at": "2026-12-17T17:17:45Z"
         }
       }
     },
     "ezsonlinegta": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "EsstorKSP/EzsOnlineGta",
@@ -141,20 +142,20 @@
       }
     },
     "fastermp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "traidy2222/FasterMP",
-        "stars": 180,
-        "forks": 46,
+        "stars": 201,
+        "forks": 53,
         "watchers": 1,
-        "open_issues": 29,
+        "open_issues": 52,
         "created_at": "2026-12-07T05:48:28Z",
-        "pushed_at": "2026-12-16T22:34:40Z",
+        "pushed_at": "2026-12-17T23:31:48Z",
         "license": "GPL-3.0",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T22:20:40Z",
+        "last_commit_at": "2026-12-17T23:16:16Z",
         "latest_release": {
           "tag": "p11.199",
           "published_at": "2026-12-16T20:26:32Z"
@@ -162,13 +163,13 @@
       },
       "fluxer": {
         "state": "ok",
-        "guild": "FasterMP",
-        "members": 1490,
-        "online": 242
+        "guild": "FasterMP (Formerly SixM)",
+        "members": 2044,
+        "online": 304
       }
     },
     "forge9": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "nineforge0/forge9",
@@ -188,42 +189,63 @@
         }
       }
     },
+    "friendzone": {
+      "checked_at": "2026-12-17",
+      "github": {
+        "state": "ok",
+        "full_name": "Galacticlink/Friendzone",
+        "stars": 15,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "created_at": "2026-12-08T02:49:50Z",
+        "pushed_at": "2026-12-15T00:52:11Z",
+        "license": "MIT",
+        "language": "C++",
+        "default_branch": "main",
+        "last_commit_at": "2026-12-12T23:11:00Z",
+        "latest_release": {
+          "tag": "v1.3.6",
+          "published_at": "2026-12-15T00:52:12Z"
+        }
+      }
+    },
     "fruitbasket": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "hadobedo/FruitBasket",
-        "stars": 93,
-        "forks": 3,
+        "stars": 94,
+        "forks": 5,
         "watchers": 0,
-        "open_issues": 2,
+        "open_issues": 4,
         "created_at": "2026-12-09T11:01:20Z",
-        "pushed_at": "2026-12-16T15:46:16Z",
+        "pushed_at": "2026-12-17T19:16:38Z",
         "license": "GPL-3.0",
         "language": "C",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T06:29:49Z",
+        "last_commit_at": "2026-12-17T19:16:36Z",
         "latest_release": {
-          "tag": "v0.3.1",
-          "published_at": "2026-12-16T06:26:21Z"
+          "tag": "v0.3.3",
+          "published_at": "2026-12-17T19:21:25Z"
         }
       }
     },
     "gta-vi-data-dumps": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "DurtyFree/gta-vi-data-dumps",
-        "stars": 17,
+        "stars": 18,
         "forks": 1,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 1,
         "created_at": "2026-11-23T17:56:57Z",
-        "pushed_at": "2026-11-24T15:42:08Z",
+        "pushed_at": "2026-12-16T23:01:59Z",
         "license": null,
         "language": null,
         "default_branch": "main",
-        "last_commit_at": "2026-11-24T15:42:06Z"
+        "last_commit_at": "2026-12-16T22:46:30Z"
       },
       "website": {
         "state": "up",
@@ -232,7 +254,7 @@
       }
     },
     "gta-vi-duo": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ToxiCreep/My-only-vice",
@@ -249,7 +271,7 @@
       }
     },
     "gta-vi-scripthook-larpingvibecoder": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "larpingvibecoder/gta-vi-scripthook",
@@ -266,7 +288,7 @@
       }
     },
     "gta6-coop-peagag": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "PeagaG/gta6-coop-mod",
@@ -287,7 +309,7 @@
       }
     },
     "gta6-explorer": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "HolyRoses/gta6-explorer",
@@ -304,12 +326,12 @@
       }
     },
     "gta6-hash-database": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "NotHGM/gta6-hash-database",
-        "stars": 26,
-        "forks": 6,
+        "stars": 28,
+        "forks": 8,
         "watchers": 0,
         "open_issues": 1,
         "created_at": "2026-11-25T18:45:23Z",
@@ -325,7 +347,7 @@
       }
     },
     "gta6-namehash": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "tarekmania/gta6-namehash",
@@ -334,20 +356,20 @@
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-11-23T16:50:34Z",
-        "pushed_at": "2026-12-10T05:54:29Z",
+        "pushed_at": "2026-12-17T13:53:39Z",
         "license": "MIT",
         "language": "Python",
         "default_branch": "main",
-        "last_commit_at": "2026-12-10T05:54:08Z"
+        "last_commit_at": "2026-12-17T13:53:30Z"
       }
     },
     "gta6-native-db": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "OnlyMoisties/gta6-native-db",
-        "stars": 39,
-        "forks": 11,
+        "stars": 41,
+        "forks": 12,
         "watchers": 2,
         "open_issues": 1,
         "created_at": "2026-11-26T22:41:24Z",
@@ -359,7 +381,7 @@
       }
     },
     "gta6-nativedb-covllld": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Covllld/gta6-nativedb",
@@ -376,7 +398,7 @@
       }
     },
     "gta6-strings-database": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "OpenVI-CE-Team/GTA6-StringsDatabase",
@@ -393,7 +415,7 @@
       }
     },
     "gtavi-native-database-ragengineer": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "RAGEngineer/GTAVI-Native-Database",
@@ -410,7 +432,7 @@
       }
     },
     "gtavi-natives-db-argonz": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "argonz-dev/gtavi-natives-db",
@@ -427,7 +449,7 @@
       }
     },
     "hexm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "website": {
         "state": "up",
         "http_status": 200,
@@ -435,54 +457,54 @@
       }
     },
     "kerosene": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ACDevkit/Kerosene",
-        "stars": 698,
-        "forks": 92,
+        "stars": 741,
+        "forks": 93,
         "watchers": 4,
-        "open_issues": 108,
+        "open_issues": 131,
         "created_at": "2026-12-03T21:40:03Z",
-        "pushed_at": "2026-12-16T11:24:03Z",
+        "pushed_at": "2026-12-17T09:45:40Z",
         "license": "MIT",
         "language": "C++",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T11:24:03Z",
+        "last_commit_at": "2026-12-17T09:45:40Z",
         "latest_release": {
-          "tag": "v0.13.0-alpha",
-          "published_at": "2026-12-16T11:09:25Z"
+          "tag": "v0.13.1-alpha",
+          "published_at": "2026-12-17T08:41:51Z"
         }
       },
       "discord": {
         "state": "ok",
         "guild": "Kerosene.gg",
         "guild_created": "2026-12-02",
-        "members": 733,
-        "online": 187,
+        "members": 814,
+        "online": 221,
         "expires_at": null
       },
       "fluxer": {
         "state": "ok",
         "guild": "Kerosene.gg",
-        "members": 397,
-        "online": 67
+        "members": 442,
+        "online": 60
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 11:19:40 GMT"
+        "last_modified": "Thu, 17 Dec 2026 19:30:42 GMT"
       }
     },
     "keystone": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "dazacode/keystone",
         "stars": 3,
         "forks": 0,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 1,
         "created_at": "2026-12-12T04:40:00Z",
         "pushed_at": "2026-12-14T06:51:05Z",
         "license": "Apache-2.0",
@@ -501,7 +523,7 @@
       }
     },
     "larp-gta6-coop": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "marcuslennander-svg/larp-gta6-coop",
@@ -522,7 +544,7 @@
       }
     },
     "leonida-forge": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "leonidaforge/leonida-forge",
@@ -531,31 +553,31 @@
         "watchers": 0,
         "open_issues": 2,
         "created_at": "2026-11-23T11:43:52Z",
-        "pushed_at": "2026-12-14T07:34:07Z",
+        "pushed_at": "2026-12-17T23:32:51Z",
         "license": "GPL-3.0",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-14T00:19:45Z"
+        "last_commit_at": "2026-12-17T19:29:37Z"
       },
       "discord": {
         "state": "ok",
         "guild": "Leonida Forge",
         "guild_created": "2026-11-24",
         "members": 10,
-        "online": 5,
+        "online": 4,
         "expires_at": null
       }
     },
     "leonidamp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 17:43:47 GMT"
+        "last_modified": "Thu, 17 Dec 2026 22:28:59 GMT"
       }
     },
     "luz": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "acuteflower/luz",
@@ -577,14 +599,14 @@
       }
     },
     "luzlink": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "acuteflower/luzlink",
         "stars": 3,
         "forks": 0,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 1,
         "created_at": "2026-12-13T00:41:26Z",
         "pushed_at": "2026-12-14T12:43:35Z",
         "license": "MIT",
@@ -603,14 +625,14 @@
       }
     },
     "menyoo-dx12": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "joeplenty/menyoo-dx12",
-        "stars": 490,
-        "forks": 41,
+        "stars": 515,
+        "forks": 48,
         "watchers": 7,
-        "open_issues": 121,
+        "open_issues": 127,
         "created_at": "2026-11-28T00:22:47Z",
         "pushed_at": "2026-12-15T11:35:41Z",
         "license": "MIT",
@@ -626,13 +648,13 @@
         "state": "ok",
         "guild": "Menyoo DX12",
         "guild_created": "2026-11-29",
-        "members": 909,
-        "online": 287,
+        "members": 953,
+        "online": 284,
         "expires_at": null
       }
     },
     "ml6": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ClumsyPandal1/ML6",
@@ -649,7 +671,7 @@
       }
     },
     "mod-loader-ext": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "mexht/mod-loader-ext",
@@ -670,7 +692,7 @@
       }
     },
     "nextgenm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "skbenni/NextGenM",
@@ -696,7 +718,7 @@
       }
     },
     "openrage-natives-db": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "openRAGE-org/gta6-natives",
@@ -718,14 +740,14 @@
       }
     },
     "openrage-ragetools": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ragetools/openrage",
         "stars": 54,
         "forks": 8,
         "watchers": 1,
-        "open_issues": 0,
+        "open_issues": 1,
         "created_at": "2026-11-23T00:25:30Z",
         "pushed_at": "2026-12-08T05:12:13Z",
         "license": "MIT",
@@ -739,20 +761,20 @@
       }
     },
     "openrage-two-play": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Two-Play/openRAGE",
         "stars": 70,
         "forks": 21,
         "watchers": 0,
-        "open_issues": 13,
+        "open_issues": 14,
         "created_at": "2026-11-10T16:14:22Z",
-        "pushed_at": "2026-12-16T10:39:27Z",
+        "pushed_at": "2026-12-17T09:15:54Z",
         "license": "NOASSERTION",
         "language": "Rust",
         "default_branch": "develop",
-        "last_commit_at": "2026-12-16T10:39:22Z",
+        "last_commit_at": "2026-12-17T02:25:03Z",
         "latest_release": {
           "tag": "v0.9.0",
           "published_at": "2026-12-16T05:50:20Z"
@@ -765,11 +787,11 @@
       }
     },
     "opensix-cyberpulse": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "cyberpulse2077/OpenSix",
-        "stars": 12,
+        "stars": 13,
         "forks": 4,
         "watchers": 0,
         "open_issues": 1,
@@ -786,7 +808,7 @@
       }
     },
     "opensix-mybugga": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "mybugga/OpenSix",
@@ -795,23 +817,23 @@
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-06T22:28:46Z",
-        "pushed_at": "2026-12-14T09:22:02Z",
+        "pushed_at": "2026-12-17T10:12:27Z",
         "license": "MIT",
         "language": "C#",
         "default_branch": "main",
-        "last_commit_at": "2026-12-14T09:22:01Z",
+        "last_commit_at": "2026-12-17T10:08:28Z",
         "latest_release": {
-          "tag": "v0.3.0",
-          "published_at": "2026-12-14T08:43:06Z"
+          "tag": "v0.3.1",
+          "published_at": "2026-12-17T10:16:30Z"
         }
       }
     },
     "openvi": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "TheoBIET/OpenVI",
-        "stars": 100,
+        "stars": 101,
         "forks": 14,
         "watchers": 1,
         "open_issues": 3,
@@ -833,13 +855,13 @@
       }
     },
     "openvi-ce": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "discord": {
         "state": "ok",
         "guild": "Vice Labs",
         "guild_created": "2026-11-21",
-        "members": 2390,
-        "online": 209,
+        "members": 2388,
+        "online": 192,
         "expires_at": null
       },
       "website": {
@@ -849,11 +871,11 @@
       }
     },
     "percystar": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "rpatty-dev/PercyStar",
-        "stars": 134,
+        "stars": 135,
         "forks": 28,
         "watchers": 3,
         "open_issues": 1,
@@ -875,11 +897,11 @@
       }
     },
     "phone-kit": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "dazacode/phone-kit",
-        "stars": 0,
+        "stars": 1,
         "forks": 0,
         "watchers": 0,
         "open_issues": 0,
@@ -901,14 +923,14 @@
       }
     },
     "rage-tools-natives": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ragetools/vi-natives",
         "stars": 10,
         "forks": 1,
         "watchers": 0,
-        "open_issues": 4,
+        "open_issues": 5,
         "created_at": "2026-11-29T12:51:11Z",
         "pushed_at": "2026-12-08T13:16:21Z",
         "license": null,
@@ -919,18 +941,18 @@
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Thu, 03 Dec 2026 12:41:03 GMT"
+        "last_modified": "Thu, 03 Dec 2026 12:41:00 GMT"
       }
     },
     "revivedmp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ReVIvedMP/ReVIved-MP",
-        "stars": 67,
-        "forks": 14,
-        "watchers": 0,
-        "open_issues": 11,
+        "stars": 75,
+        "forks": 17,
+        "watchers": 1,
+        "open_issues": 12,
         "created_at": "2026-12-09T07:08:24Z",
         "pushed_at": "2026-12-16T21:54:44Z",
         "license": "GPL-3.0",
@@ -946,8 +968,8 @@
         "state": "ok",
         "guild": "ReVIvedMP (Formerly SixM)",
         "guild_created": "2026-12-09",
-        "members": 568,
-        "online": 237,
+        "members": 628,
+        "online": 244,
         "expires_at": null
       },
       "website": {
@@ -957,7 +979,7 @@
       }
     },
     "rpf9-explorer": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "breadbbbb/rpf9-explorer",
@@ -978,12 +1000,12 @@
       }
     },
     "sawgrass": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "grass-mp/sawgrass",
-        "stars": 4,
-        "forks": 0,
+        "stars": 35,
+        "forks": 1,
         "watchers": 0,
         "open_issues": 1,
         "created_at": "2026-12-10T19:43:32Z",
@@ -1001,25 +1023,25 @@
         "state": "ok",
         "guild": "Sawgrass",
         "guild_created": "2026-11-26",
-        "members": 52,
-        "online": 12,
+        "members": 53,
+        "online": 17,
         "expires_at": null
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Mon, 14 Dec 2026 20:29:35 GMT"
+        "last_modified": "Thu, 17 Dec 2026 17:30:24 GMT"
       }
     },
     "scripthook-vi-modpapi": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "missing",
         "http_status": 404
       }
     },
     "scripthookvi-limitgrenadier": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "LimitGrenadierEsteem/ScriptHookVI",
@@ -1036,7 +1058,7 @@
       }
     },
     "scripthookvi-lua-jamubc": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "jamubc/ScriptHookVI",
@@ -1053,12 +1075,12 @@
       }
     },
     "scripthookvi-nanoeray": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "nanoeray/ScriptHookVI",
         "stars": 5,
-        "forks": 1,
+        "forks": 2,
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-06T21:48:20Z",
@@ -1074,7 +1096,7 @@
       }
     },
     "shadcn-vi": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "dazacode/shadcn-vi",
@@ -1100,7 +1122,7 @@
       }
     },
     "six-mp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "sixmp-dev/gta6-multiplayer",
@@ -1109,35 +1131,35 @@
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-12T14:56:44Z",
-        "pushed_at": "2026-12-16T20:56:29Z",
+        "pushed_at": "2026-12-17T23:35:56Z",
         "license": null,
         "language": null,
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T20:56:28Z",
+        "last_commit_at": "2026-12-17T23:35:56Z",
         "latest_release": {
-          "tag": "2026-12-15",
-          "published_at": "2026-12-15T20:35:40Z"
+          "tag": "2026-12-17-2026-12-16",
+          "published_at": "2026-12-17T09:02:53Z"
         }
       },
       "fluxer": {
         "state": "ok",
         "guild": "six.mp",
-        "members": 7,
-        "online": 3
+        "members": 8,
+        "online": 2
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 22:38:22 GMT"
+        "last_modified": "Thu, 17 Dec 2026 23:48:21 GMT"
       }
     },
     "sixadmin": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "sixM-mod/SixAdmin",
         "stars": 4,
-        "forks": 0,
+        "forks": 1,
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-14T18:48:42Z",
@@ -1149,7 +1171,7 @@
       }
     },
     "sixcore-maf": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "website": {
         "state": "up",
         "http_status": 200,
@@ -1157,23 +1179,23 @@
       }
     },
     "sixm-city": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "discord": {
         "state": "ok",
         "guild": "6M Community",
         "guild_created": "2026-12-06",
-        "members": 102,
-        "online": 34,
+        "members": 241,
+        "online": 90,
         "expires_at": null
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 22:16:46 GMT"
+        "last_modified": "Thu, 17 Dec 2026 19:38:53 GMT"
       }
     },
     "sixm-freeworld": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "01010011011000010111011001101001/SixM",
@@ -1190,13 +1212,13 @@
       }
     },
     "sixm-getsixm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "discord": {
         "state": "ok",
         "guild": "SixM Community",
         "guild_created": "2024-02-13",
-        "members": 2247,
-        "online": 1163,
+        "members": 2939,
+        "online": 1435,
         "expires_at": null
       },
       "website": {
@@ -1206,7 +1228,7 @@
       }
     },
     "sixm-labs": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "archived",
         "full_name": "SixM-labs/SixM",
@@ -1227,20 +1249,20 @@
       }
     },
     "sixm-playsixm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "PlaySixM/launcher",
-        "stars": 195,
-        "forks": 1,
+        "stars": 330,
+        "forks": 3,
         "watchers": 1,
         "open_issues": 1,
         "created_at": "2026-12-13T17:22:48Z",
-        "pushed_at": "2026-12-16T16:41:27Z",
-        "license": "MPL-2.0",
+        "pushed_at": "2026-12-17T20:11:05Z",
+        "license": "NOASSERTION",
         "language": "C#",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T16:41:25Z",
+        "last_commit_at": "2026-12-17T20:11:03Z",
         "latest_release": {
           "tag": "v0.2.41",
           "published_at": "2026-12-16T02:31:54Z"
@@ -1250,15 +1272,15 @@
         "state": "ok",
         "guild": "SixM Community",
         "guild_created": "2026-12-09",
-        "members": 273,
-        "online": 105,
+        "members": 508,
+        "online": 190,
         "expires_at": null
       },
       "fluxer": {
         "state": "ok",
         "guild": "SixM",
-        "members": 43,
-        "online": 12
+        "members": 50,
+        "online": 11
       },
       "website": {
         "state": "up",
@@ -1267,7 +1289,7 @@
       }
     },
     "sixm-shiwng": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "shiwng/SixM",
@@ -1284,7 +1306,7 @@
       }
     },
     "sixm-syancode": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "SyanCode/SixM",
@@ -1305,40 +1327,40 @@
       }
     },
     "sixng": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "holdmysocks/SixNG",
-        "stars": 199,
+        "stars": 203,
         "forks": 34,
         "watchers": 2,
         "open_issues": 0,
         "created_at": "2026-11-21T00:08:20Z",
-        "pushed_at": "2026-12-16T13:52:35Z",
+        "pushed_at": "2026-12-17T02:52:00Z",
         "license": "GPL-3.0",
         "language": "Rust",
         "default_branch": "master",
-        "last_commit_at": "2026-12-16T13:52:23Z",
+        "last_commit_at": "2026-12-17T02:51:45Z",
         "latest_release": {
-          "tag": "v0.50.1",
-          "published_at": "2026-12-16T14:15:46Z"
+          "tag": "v0.50.3",
+          "published_at": "2026-12-17T03:20:18Z"
         }
       }
     },
     "tek-multiplayer-prototype": {
-      "checked_at": "2026-12-16"
+      "checked_at": "2026-12-17"
     },
     "twinport": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "tadikwa/twinport",
-        "stars": 6,
+        "stars": 7,
         "forks": 0,
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-14T05:08:18Z",
-        "pushed_at": "2026-12-16T04:35:54Z",
+        "pushed_at": "2026-12-17T18:17:53Z",
         "license": "MIT",
         "language": "HTML",
         "default_branch": "main",
@@ -1346,7 +1368,7 @@
       }
     },
     "vanta-natives": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "VantaGTA6/natives",
@@ -1376,7 +1398,7 @@
       }
     },
     "vhmm": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Woovie/vicehook-mod-menu",
@@ -1393,16 +1415,16 @@
       }
     },
     "vi-mp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "VI-MP/VI-MP",
-        "stars": 44,
-        "forks": 18,
+        "stars": 49,
+        "forks": 21,
         "watchers": 0,
-        "open_issues": 51,
+        "open_issues": 39,
         "created_at": "2026-12-10T03:29:06Z",
-        "pushed_at": "2026-12-16T22:40:00Z",
+        "pushed_at": "2026-12-17T23:34:04Z",
         "license": "GPL-3.0",
         "language": "C++",
         "default_branch": "main",
@@ -1414,17 +1436,17 @@
       },
       "discord": {
         "state": "ok",
-        "guild": "VI:MP Multiplayer Mod",
+        "guild": "VI:MP • Multiplayer",
         "guild_created": "2026-12-12",
-        "members": 179,
-        "online": 69,
+        "members": 217,
+        "online": 82,
         "expires_at": null
       },
       "fluxer": {
         "state": "ok",
         "guild": "VI:MP - VI Multiplayer",
-        "members": 56,
-        "online": 11
+        "members": 64,
+        "online": 10
       },
       "website": {
         "state": "up",
@@ -1433,7 +1455,7 @@
       }
     },
     "vi-mp-elaaabozak": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "archived",
         "full_name": "elaaabozak/VI-MP",
@@ -1447,27 +1469,32 @@
         "language": "C++",
         "default_branch": "main",
         "last_commit_at": "2026-12-14T19:58:04Z"
+      },
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": null
       }
     },
     "vi-mp-natives": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "VI-MP/natives",
         "stars": 0,
         "forks": 0,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 1,
         "created_at": "2026-12-13T16:14:57Z",
-        "pushed_at": "2026-12-14T12:47:32Z",
+        "pushed_at": "2026-12-17T21:23:50Z",
         "license": null,
         "language": "Python",
         "default_branch": "main",
-        "last_commit_at": "2026-12-14T12:47:31Z"
+        "last_commit_at": "2026-12-17T21:23:49Z"
       }
     },
     "vi-scripthook-js": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "vi-city/vi-scripthook",
@@ -1488,7 +1515,7 @@
       }
     },
     "vi-scripting": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "ragetools/vi-scripting",
@@ -1505,41 +1532,49 @@
       }
     },
     "vicehook": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "0x000NULL/vicehook",
-        "stars": 103,
-        "forks": 21,
+        "stars": 117,
+        "forks": 25,
         "watchers": 3,
-        "open_issues": 16,
+        "open_issues": 24,
         "created_at": "2026-11-30T21:45:36Z",
-        "pushed_at": "2026-12-16T20:23:03Z",
+        "pushed_at": "2026-12-17T23:35:39Z",
         "license": "MIT",
         "language": "C++",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T20:22:59Z",
+        "last_commit_at": "2026-12-17T23:35:35Z",
         "latest_release": {
-          "tag": "v0.11.0",
-          "published_at": "2026-12-16T17:00:41Z"
+          "tag": "v0.14.2",
+          "published_at": "2026-12-17T22:28:39Z"
         }
       },
       "discord": {
         "state": "ok",
         "guild": "ViceHook",
         "guild_created": "2026-12-16",
-        "members": 9,
-        "online": 4,
+        "members": 28,
+        "online": 10,
         "expires_at": null
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 19:36:27 GMT"
+        "last_modified": "Thu, 17 Dec 2026 05:25:09 GMT"
+      }
+    },
+    "vicem": {
+      "checked_at": "2026-12-17",
+      "website": {
+        "state": "up",
+        "http_status": 200,
+        "last_modified": "Wed, 16 Dec 2026 22:30:49 GMT"
       }
     },
     "vicemp-zmirzz": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Zmirzz/vicemp",
@@ -1561,36 +1596,36 @@
       }
     },
     "viceonline": {
-      "checked_at": "2026-12-16"
+      "checked_at": "2026-12-17"
     },
     "vicerpf": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "0x000NULL/vicerpf",
-        "stars": 16,
+        "stars": 22,
         "forks": 5,
         "watchers": 0,
-        "open_issues": 4,
+        "open_issues": 8,
         "created_at": "2026-12-01T18:38:53Z",
-        "pushed_at": "2026-12-16T17:21:36Z",
+        "pushed_at": "2026-12-17T22:40:15Z",
         "license": "MIT",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T17:21:36Z",
+        "last_commit_at": "2026-12-17T22:40:12Z",
         "latest_release": {
-          "tag": "v0.3.4",
-          "published_at": "2026-12-14T16:20:27Z"
+          "tag": "v0.4.0",
+          "published_at": "2026-12-17T02:33:51Z"
         }
       },
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 22:32:12 GMT"
+        "last_modified": "Thu, 17 Dec 2026 22:12:08 GMT"
       }
     },
     "vicesuite": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "PEVsufferer/ViceASI",
@@ -1611,7 +1646,7 @@
       }
     },
     "vimp-galahad": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Galahad555/vimp",
@@ -1628,7 +1663,7 @@
       }
     },
     "vimp-getvimp": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Vice-City-Multiplayer/VIMP",
@@ -1654,7 +1689,7 @@
       }
     },
     "vimp-successorfx": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "successorfx/sfx",
@@ -1673,15 +1708,15 @@
         "state": "ok",
         "guild": "VI:MP • SuccessorFX",
         "guild_created": "2026-11-26",
-        "members": 1008,
-        "online": 183,
+        "members": 1021,
+        "online": 172,
         "expires_at": null
       },
       "fluxer": {
         "state": "ok",
         "guild": "SFX - VI:MP",
         "members": 62,
-        "online": 14
+        "online": 9
       },
       "website": {
         "state": "up",
@@ -1690,12 +1725,12 @@
       }
     },
     "vinet": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "Kassiter/VINet",
         "stars": 1,
-        "forks": 1,
+        "forks": 2,
         "watchers": 0,
         "open_issues": 0,
         "created_at": "2026-12-08T10:43:00Z",
@@ -1711,7 +1746,7 @@
       }
     },
     "vinetwork": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "nicugnm/ViNetwork",
@@ -1728,20 +1763,20 @@
       }
     },
     "viper": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "viper-community/viper",
-        "stars": 60,
+        "stars": 61,
         "forks": 16,
         "watchers": 1,
         "open_issues": 3,
         "created_at": "2026-11-25T15:56:31Z",
-        "pushed_at": "2026-12-16T00:56:43Z",
+        "pushed_at": "2026-12-17T00:09:27Z",
         "license": "GPL-3.0",
         "language": "Rust",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T00:56:40Z",
+        "last_commit_at": "2026-12-17T00:09:23Z",
         "latest_release": {
           "tag": "v0.3.12",
           "published_at": "2026-12-15T23:56:22Z"
@@ -1754,7 +1789,7 @@
       }
     },
     "viper-couch-coop": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "viper-mods/mod-couch-coop",
@@ -1772,51 +1807,51 @@
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 22:41:31 GMT"
+        "last_modified": "Thu, 17 Dec 2026 23:53:43 GMT"
       }
     },
     "vise": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "letilav0/VISE",
-        "stars": 292,
-        "forks": 45,
+        "stars": 327,
+        "forks": 51,
         "watchers": 0,
-        "open_issues": 20,
+        "open_issues": 24,
         "created_at": "2026-12-03T22:36:32Z",
-        "pushed_at": "2026-12-16T19:32:27Z",
+        "pushed_at": "2026-12-17T23:39:54Z",
         "license": "MIT",
         "language": "C++",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T19:10:39Z",
+        "last_commit_at": "2026-12-17T23:39:50Z",
         "latest_release": {
-          "tag": "v0.6.2",
-          "published_at": "2026-12-15T23:31:55Z"
+          "tag": "v0.7.1",
+          "published_at": "2026-12-17T07:07:31Z"
         }
       },
       "fluxer": {
         "state": "ok",
         "guild": "VISE Community",
-        "members": 835,
-        "online": 156
+        "members": 941,
+        "online": 151
       }
     },
     "xel": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "github": {
         "state": "ok",
         "full_name": "xel-framework/xel",
-        "stars": 1,
-        "forks": 0,
+        "stars": 4,
+        "forks": 1,
         "watchers": 0,
-        "open_issues": 0,
+        "open_issues": 2,
         "created_at": "2026-12-15T17:49:44Z",
-        "pushed_at": "2026-12-16T22:21:40Z",
+        "pushed_at": "2026-12-17T22:01:47Z",
         "license": "LGPL-3.0",
         "language": "Luau",
         "default_branch": "main",
-        "last_commit_at": "2026-12-16T22:21:37Z",
+        "last_commit_at": "2026-12-17T21:54:35Z",
         "latest_release": {
           "tag": "v0.4.1",
           "published_at": "2026-12-16T07:01:47Z"
@@ -1825,7 +1860,7 @@
       "website": {
         "state": "up",
         "http_status": 200,
-        "last_modified": "Wed, 16 Dec 2026 22:22:05 GMT"
+        "last_modified": "Thu, 17 Dec 2026 22:02:23 GMT"
       }
     }
   }

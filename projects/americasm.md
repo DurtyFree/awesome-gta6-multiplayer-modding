@@ -14,7 +14,7 @@ Not related to the "Americas Launcher" port launcher.
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Public releases (v3.3.0 on 2026-12-16, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified. |
+| Maturity notes | Public releases (v3.6.0 on 2026-12-17, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified. |
 | Source | 🔓 Open source (AGPL-3.0) |
 | Languages | Rust, Lua, C# |
 | Repo | <https://github.com/Vonsek/AmericasM> |
@@ -23,21 +23,26 @@ Not related to the "Americas Launcher" port launcher.
 | Server list | <https://americasm.tech/servers> |
 | Created | 2026-12-08 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 201 stars · 🍴 9 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v3.3.0` (2026-12-16)
-- Discord: 59 members, 33 online (server “AmericasM”, server created 2026-12-14)
+- GitHub: ⭐ 209 stars · 🍴 9 forks · 👀 0 watchers · 30 open issues · state `ok` · latest release `v3.6.0` (2026-12-17)
+- Discord: 73 members, 32 online (server “AmericasM”, server created 2026-12-14)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/americasm-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 209 | 9 | 0 | 73 | 32 |  |  |
 | 2026-12-16 | 201 | 9 | 0 | 59 | 33 |  |  |
 
 </details>
@@ -65,6 +70,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 - Prebuilt installer that downloads and installs client files.
 - Requires an unofficial PC port of a leaked console build.
+
+## Timeline
+
+- **2026-12-17** · release · v3.6.0 released (after v3.5.0 and v3.5.1 the same day): character creator, shared car lights and steering, car radio, vehicle fires, entity-delete natives for client scripts. ([source](https://github.com/Vonsek/AmericasM/releases/tag/v3.6.0))
 
 ---
 

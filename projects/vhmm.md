@@ -21,18 +21,23 @@ It requires ViceHook and supports VIctory, foxhound, darner and larp.
 | Created | 2026-12-06 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-06 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/vhmm-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 1 | 0 | 0 |  |  |  |  |
 
 </details>

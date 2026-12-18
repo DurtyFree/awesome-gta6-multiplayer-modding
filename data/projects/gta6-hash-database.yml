@@ -28,8 +28,12 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
 events:
+- date: 2026-12-16
+  type: commit
+  note: 'Merged PR #2: 22,061 joaat-verified names from an Xbox memory extraction.'
+  url: https://github.com/NotHGM/gta6-hash-database/pull/2
 - date: 2026-12-07
   type: announcement
   note: 'README update: 6,723 new hashes, community index at 1,731,544; 6,445 vehicle mod names.'
   url: https://github.com/NotHGM/gta6-hash-database
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

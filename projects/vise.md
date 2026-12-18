@@ -13,7 +13,7 @@ It targets build 1.0.2.1 under many compatibility layers and is integrated into 
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▰▱ **Beta** — Feature-complete for its scope; public testing, known bugs. |
-| Maturity notes | Frequent tagged releases (v0.4.0 to v0.6.2 between 2026-12-11 and 2026-12-15), Windows and Linux builds with CI, C ABI 1.7, and integration by third-party launchers. Pre-1.0 and tied to build 1.0.2.1. |
+| Maturity notes | Frequent tagged releases (v0.4.0 to v0.7.1 between 2026-12-11 and 2026-12-17), Windows and Linux builds with CI, C ABI 1.8, and integration by third-party launchers. Pre-1.0 and tied to build 1.0.2.1. |
 | Source | 🔓 Open source (MIT) |
 | Languages | C++, Luau |
 | Also known as | VI Script Extender |
@@ -22,20 +22,25 @@ It targets build 1.0.2.1 under many compatibility layers and is integrated into 
 | Native DB portal | <https://letilav0.github.io/VISE/> |
 | Created | 2026-12-03 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 292 stars · 🍴 45 forks · 👀 0 watchers · 20 open issues · state `ok` · latest release `v0.6.2` (2026-12-15)
-- Fluxer: 835 members, 156 online (server “VISE Community”)
+- GitHub: ⭐ 327 stars · 🍴 51 forks · 👀 0 watchers · 24 open issues · state `ok` · latest release `v0.7.1` (2026-12-17)
+- Fluxer: 941 members, 151 online (server “VISE Community”)
+
+### Stars over time
+
+<img src="../assets/sparklines/vise-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 327 | 51 | 0 |  |  | 941 | 151 |
 | 2026-12-16 | 292 | 45 | 0 |  |  | 835 | 156 |
 
 </details>
@@ -62,6 +67,8 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v0.7.1 hotfix for map stalls, a map-open crash and an FPS regression in v0.7.0. ([source](https://github.com/letilav0/VISE/releases/tag/v0.7.1))
+- **2026-12-16** · release · v0.7.0 with menu previews, ViceHook 0.10.1 bridge and C ABI 1.8. ([source](https://github.com/letilav0/VISE/releases/tag/v0.7.0))
 - **2026-12-15** · release · v0.6.2 released. ([source](https://github.com/letilav0/VISE/releases/tag/v0.6.2))
 - **2026-12-15** · release · v0.6.0 released. ([source](https://github.com/letilav0/VISE/releases/tag/v0.6.0))
 - **2026-12-11** · release · v0.4.0 released. ([source](https://github.com/letilav0/VISE/releases/tag/v0.4.0))

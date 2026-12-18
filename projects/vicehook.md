@@ -13,7 +13,7 @@ It is used as a base by other projects, including the VI:MP client, the Kerosene
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▰▱ **Beta** — Feature-complete for its scope; public testing, known bugs. |
-| Maturity notes | 15 tagged releases in 17 days (v0.1.0 on 2026-11-30 to v0.11.0 on 2026-12-16), a documented C++ SDK and Lua mod support, and other projects build on it. Pre-1.0, tied to one game build (1.0.2.1), offline story mode only. |
+| Maturity notes | 19 tagged releases in 18 days (v0.1.0 on 2026-11-30 to v0.14.2 on 2026-12-17), a documented C++ SDK, Lua mods and an in-game self-test (85 checks reported passing under VIctory and larp); other projects build on it. Pre-1.0, tied to one game build (1.0.2.1), offline story mode only. |
 | Source | 🔓 Open source (MIT) |
 | Languages | C++, Lua |
 | Also known as | ViceMenu |
@@ -24,21 +24,26 @@ It is used as a base by other projects, including the VI:MP client, the Kerosene
 | Plugin template | <https://github.com/0x000NULL/vicehook-plugin-template> |
 | Created | 2026-11-30 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 103 stars · 🍴 21 forks · 👀 3 watchers · 16 open issues · state `ok` · latest release `v0.11.0` (2026-12-16)
-- Discord: 9 members, 4 online (server “ViceHook”, server created 2026-12-16)
+- GitHub: ⭐ 117 stars · 🍴 25 forks · 👀 3 watchers · 24 open issues · state `ok` · latest release `v0.14.2` (2026-12-17)
+- Discord: 28 members, 10 online (server “ViceHook”, server created 2026-12-16)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/vicehook-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 117 | 25 | 3 | 28 | 10 |  |  |
 | 2026-12-16 | 103 | 21 | 3 | 9 | 4 |  |  |
 
 </details>
@@ -64,6 +69,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v0.14.2 fixes stutter with ViceMenu loaded. ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.14.2))
+- **2026-12-17** · release · v0.14.0 adds plugin APIs for audio, the game HUD, map markers and world entity lists. ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.14.0))
+- **2026-12-17** · release · v0.13.0 bundles vicerpf for in-game data mods and loads VISE and ScriptHook VI .asi plugins. ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.13.0))
+- **2026-12-17** · release · v0.12.0 adds a ViceMenu mods page, profiles, hotkeys and 13 languages. ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.12.0))
 - **2026-12-16** · release · v0.11.0 released (third release in two days). ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.11.0))
 - **2026-12-16** · discord · Project Discord server created (9 members on 2026-12-16). ([source](https://discord.gg/JMUHz5CDF3))
 - **2026-12-12** · release · v0.9.0 adds Lua 5.4 mods to ViceMenu. ([source](https://github.com/0x000NULL/vicehook/releases/tag/v0.9.0))

@@ -22,19 +22,24 @@ The whole Rust workspace is MIT-licensed. It reuses the name of the classic GTA 
 | Created | 2026-11-28 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 490 stars · 🍴 41 forks · 👀 7 watchers · 121 open issues · state `ok` · latest release `v4.3.1` (2026-12-15)
-- Discord: 909 members, 287 online (server “Menyoo DX12”, server created 2026-11-29)
+- GitHub: ⭐ 515 stars · 🍴 48 forks · 👀 7 watchers · 127 open issues · state `ok` · latest release `v4.3.1` (2026-12-15)
+- Discord: 953 members, 284 online (server “Menyoo DX12”, server created 2026-11-29)
+
+### Stars over time
+
+<img src="../assets/sparklines/menyoo-dx12-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 515 | 48 | 7 | 953 | 284 |  |  |
 | 2026-12-16 | 490 | 41 | 7 | 909 | 287 |  |  |
 
 </details>

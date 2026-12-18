@@ -22,20 +22,25 @@ Since build 194 a jailbroken PS5 can join the same servers through a bridge ELF.
 | Third-party server dashboard | <https://github.com/PocketYogurt/fastermp-dashboard> |
 | Created | 2026-12-07 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 180 stars · 🍴 46 forks · 👀 1 watchers · 29 open issues · state `ok` · latest release `p11.199` (2026-12-16)
-- Fluxer: 1490 members, 242 online (server “FasterMP”)
+- GitHub: ⭐ 201 stars · 🍴 53 forks · 👀 1 watchers · 52 open issues · state `ok` · latest release `p11.199` (2026-12-16)
+- Fluxer: 2044 members, 304 online (server “FasterMP (Formerly SixM)”)
+
+### Stars over time
+
+<img src="../assets/sparklines/fastermp-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 201 | 53 | 1 |  |  | 2044 | 304 |
 | 2026-12-16 | 180 | 46 | 1 |  |  | 1490 | 242 |
 
 </details>

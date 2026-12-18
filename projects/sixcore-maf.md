@@ -12,18 +12,19 @@ No source repository or project page was found; the only public information is t
 | | |
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
-| Maturity | ▱▱▱▱▱▱ **Unknown** — No reliable information about the development state. |
-| Maturity notes | v1.0.0 downloads are listed (Mods Folder Loader 79 downloads, SixCore 1, by 2026-12-16), but there is no source, documentation or footage to judge from. |
+| Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
+| Maturity notes | Closed-source builds (SixCore v1.0.1 on 2026-12-17) that about ten of the author's own published mods depend on, with a few hundred downloads each for the loader and hook; no source, documentation, footage or independent reports, so not rated higher. |
 | Source | 🔒 Closed source |
 | Website | <https://gta6-mods.io/u/maf> |
+| SixCore on GTA6-Mods.io | <https://gta6-mods.io/mods/sixcore> |
 | Created | 2026-12-07 <sub>(https://allgta6mods.com/mod/mods-folder-loader-maf/)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search, AllGTA6Mods tools category))</sub> |
-| Last sign of activity | 2026-12-13 <sub>(website)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(release)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - Website: `up` (HTTP 200)
 
@@ -41,10 +42,12 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 - Closed-source DLLs distributed only through third-party mod sites; no source repository found.
 - Mods Folder Loader installs as a winhttp.dll proxy.
+- The author is labelled "6mods team" on GTA6-Mods.io, the site that hosts the downloads and promotes its own installer app (Overshee).
 - Requires an unofficial PC port of a leaked console build.
 
 ## Timeline
 
+- **2026-12-17** · release · SixCore v1.0.1 (ticks inside game scripts fixed, pointer-argument dump in the native trace). ([source](https://gta6-mods.io/mods/sixcore))
 - **2026-12-13** · website · SixCore v1.0.0 listed. ([source](https://allgta6mods.com/mod/sixcore-maf/))
 - **2026-12-12** · website · Limit Adjuster v1.0.0 listed; Mods Folder Loader updated (first released 2026-12-07). ([source](https://allgta6mods.com/mod/limit-adjuster-maf/))
 

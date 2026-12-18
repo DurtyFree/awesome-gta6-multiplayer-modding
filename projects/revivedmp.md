@@ -26,20 +26,25 @@ The project started as DerpyLeader/SixM, whose repository and account returned 4
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(release v0.1.173-l4.1.22)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 67 stars · 🍴 14 forks · 👀 0 watchers · 11 open issues · state `ok` · latest release `v0.1.173-l4.1.22` (2026-12-16)
-- Discord: 568 members, 237 online (server “ReVIvedMP (Formerly SixM)”, server created 2026-12-09)
+- GitHub: ⭐ 75 stars · 🍴 17 forks · 👀 1 watchers · 12 open issues · state `ok` · latest release `v0.1.173-l4.1.22` (2026-12-16)
+- Discord: 628 members, 244 online (server “ReVIvedMP (Formerly SixM)”, server created 2026-12-09)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/revivedmp-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 75 | 17 | 1 | 628 | 244 |  |  |
 | 2026-12-16 | 67 | 14 | 0 | 568 | 237 |  |  |
 
 </details>

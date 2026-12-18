@@ -21,18 +21,23 @@ It was tested on build 1.0.2.1 under larp with ScriptHookVI v0.8.1 and describes
 | Created | 2026-12-08 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 1 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.1.0` (2026-12-15)
+- GitHub: ⭐ 1 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.1.0` (2026-12-15)
+
+### Stars over time
+
+<img src="../assets/sparklines/vinet-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 2 | 0 |  |  |  |  |
 | 2026-12-16 | 1 | 1 | 0 |  |  |  |  |
 
 </details>

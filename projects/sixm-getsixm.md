@@ -1,6 +1,6 @@
 # SixM (getsixm.com)
 
-> Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-16.
+> Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-18.
 
 [← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
@@ -14,7 +14,7 @@ It is a separate project from sixm.win (different registrar, hosting, Discord se
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▱▱▱▱▱ **Concept** — Announced or described only; no public code or footage of it working. |
-| Maturity notes | Only a website, documentation, launcher mock-ups and a trailer; no download, source or unedited gameplay footage was found. Claims (Rust engine, encrypted connections, sandboxed client scripts) cannot be verified. |
+| Maturity notes | Only a website, documentation, accounts, a resource marketplace, launcher mock-ups and a trailer; no download, source or unedited gameplay footage was found. Claims (Rust engine, encrypted connections, sandboxed client scripts) cannot be verified. |
 | Source | 🔒 Closed source |
 | Also known as | 6M, SixM by 1LLUSIONS |
 | Website | <https://getsixm.com/> |
@@ -25,20 +25,25 @@ It is a separate project from sixm.win (different registrar, hosting, Discord se
 | 1LLUSIONS on X | <https://x.com/nomore1llusions> |
 | Created | 2026-12-10 <sub>(First entries in the getsixm.com changelog (10-11 Dec 2026); domain registered 2026-12-11)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-11 <sub>(website)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(website)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- Discord: 2247 members, 1163 online (server “SixM Community”, server created 2024-02-13)
+- Discord: 2939 members, 1435 online (server “SixM Community”, server created 2024-02-13)
 - Website: `up` (HTTP 200)
+
+### Discord members over time
+
+<img src="../assets/sparklines/sixm-getsixm-large.svg" alt="Discord members over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 |  |  |  | 2939 | 1435 |  |  |
 | 2026-12-16 |  |  |  | 2247 | 1163 |  |  |
 
 </details>
@@ -63,6 +68,9 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · website · Changelog: SixM accounts and a resource marketplace open; launcher and server still not public. ([source](https://getsixm.com/changelog/))
+- **2026-12-16** · website · Changelog: script notifications. ([source](https://getsixm.com/changelog/))
+- **2026-12-15** · website · Changelog: sign-in with a SixM account in the launcher. ([source](https://getsixm.com/changelog/))
 - **2026-12-11** · website · Website launched; changelog has six entries from 10-11 Dec 2026. ([source](https://getsixm.com/changelog/))
 
 ## Notes

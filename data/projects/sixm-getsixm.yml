@@ -1,7 +1,7 @@
 id: sixm-getsixm
 name: SixM (getsixm.com)
 category: multiplayer
-summary: Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-16.
+summary: Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-18.
 description: |
   SixM on getsixm.com (also written 6M, promoted by the 1LLUSIONS X account) describes a launcher for players, a dedicated server for owners and Lua 5.4 scripting with FiveM-like conventions (fxmanifest, events, exports, natives).
   The site says early access, Windows 10/11 "coming soon" and no release date; the launcher is "in preparation" and early playtesters are picked on Discord.
@@ -20,7 +20,7 @@ links:
     - label: 1LLUSIONS on X
       url: https://x.com/nomore1llusions
 maturity: concept
-maturity_note: Only a website, documentation, launcher mock-ups and a trailer; no download, source or unedited gameplay footage was found. Claims (Rust engine, encrypted connections, sandboxed client scripts) cannot be verified.
+maturity_note: Only a website, documentation, accounts, a resource marketplace, launcher mock-ups and a trailer; no download, source or unedited gameplay footage was found. Claims (Rust engine, encrypted connections, sandboxed client scripts) cannot be verified.
 capabilities:
   dedicated_server: planned
   server_scripting: planned
@@ -33,6 +33,18 @@ dates:
   created: 2026-12-10
   created_source: First entries in the getsixm.com changelog (10-11 Dec 2026); domain registered 2026-12-11
 events:
+  - date: 2026-12-17
+    type: website
+    note: "Changelog: SixM accounts and a resource marketplace open; launcher and server still not public."
+    url: https://getsixm.com/changelog/
+  - date: 2026-12-16
+    type: website
+    note: "Changelog: script notifications."
+    url: https://getsixm.com/changelog/
+  - date: 2026-12-15
+    type: website
+    note: "Changelog: sign-in with a SixM account in the launcher."
+    url: https://getsixm.com/changelog/
   - date: 2026-12-11
     type: website
     note: Website launched; changelog has six entries from 10-11 Dec 2026.
@@ -43,4 +55,4 @@ red_flags:
   - Discord server was created on 2024-02-13, years before the project, so it was likely renamed or repurposed.
   - Same name as several unrelated 'SixM' projects (sixm.win, sixmcity.com, others).
 notes: Discord member counts are high for a project without a build; the server predates the project, so its count is not a measure of this project alone.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

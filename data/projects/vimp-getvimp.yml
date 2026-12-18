@@ -35,4 +35,4 @@ red_flags:
   - Server installer is piped from the website into 'sudo bash'.
   - Servers push native .asi mods into players' game folders.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

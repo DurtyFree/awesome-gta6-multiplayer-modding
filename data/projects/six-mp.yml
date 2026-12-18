@@ -4,7 +4,7 @@ category: multiplayer
 summary: Announced closed-source GTA VI multiplayer and roleplay platform; its public GitHub repository holds only the roadmap, patch notes and devlog.
 description: |
   six.mp describes one shared city, dedicated servers and custom game modes, and claims servers of up to 3,000 players. Source code is not published.
-  The site and repository publish a daily devlog (chat, voice chat, carjacking, cover, weather) and a self-reported roadmap at 65%. Community channels are Fluxer and a Russian Telegram channel.
+  The site and repository publish a daily devlog (chat, voice chat, carjacking, cover, weather) and a self-reported roadmap at 66%. Community channels are Fluxer and a Russian Telegram channel.
 source: closed
 links:
   repo: https://github.com/sixmp-dev/gta6-multiplayer
@@ -16,7 +16,7 @@ links:
     - label: Telegram (RU)
       url: https://t.me/sixmpofficial
 maturity: concept
-maturity_note: No public build or source; progress figures (65% overall, player sync 59%) and features come only from the project's own devlog.
+maturity_note: No public build or source; progress figures (66% overall, player sync 59%) and features come only from the project's own devlog.
 capabilities:
   player_sync: unknown
   dedicated_server: unknown
@@ -28,6 +28,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
 events:
+  - date: 2026-12-17
+    type: announcement
+    note: "Devlog for December 16 (\"400 commits in one task\"); progress tracker at 66%."
+    url: https://six.mp/devlog
   - date: 2026-12-15
     type: announcement
     note: "Devlog: cover, vaulting railings and changing weather."
@@ -43,4 +47,4 @@ events:
 red_flags:
   - Large unverified claims (3,000 players per server) with no public build.
   - Repository is markdown only; activity there does not show code progress.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

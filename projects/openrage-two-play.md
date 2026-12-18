@@ -20,20 +20,25 @@ Explorer and modding toolkit for RAGE games on Windows, Linux and macOS. For GTA
 | Docs | <https://openrage.dev/gta-vi/> |
 | Created | 2026-11-10 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 70 stars · 🍴 21 forks · 👀 0 watchers · 13 open issues · state `ok` · latest release `v0.9.0` (2026-12-16)
+- GitHub: ⭐ 70 stars · 🍴 21 forks · 👀 0 watchers · 14 open issues · state `ok` · latest release `v0.9.0` (2026-12-16)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/openrage-two-play-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 70 | 21 | 0 |  |  |  |  |
 | 2026-12-16 | 70 | 21 | 0 |  |  |  |  |
 
 </details>
@@ -50,6 +55,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | ❔ |
 | Import / replace assets | ❌ |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-16** · release · v0.9.0: modding workflow pass, window for installing OIV packages, audio container editing, DDS texture export. ([source](https://github.com/Two-Play/openRAGE/releases/tag/v0.9.0))
 
 ---
 

@@ -33,4 +33,5 @@ red_flags:
   - Unsigned xinput1_4.dll proxy loader.
   - Runs a local MCP server that can execute code in the game process.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+  - Its target runtime (larp) was taken down on GitHub by a Take-Two DMCA notice dated 2026-12-15.
+last_reviewed: 2026-12-18

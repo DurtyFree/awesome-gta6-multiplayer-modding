@@ -22,19 +22,24 @@ It has a TUI and a JSON CLI for scripts. It contains no game addresses or native
 | Created | 2026-12-12 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
 | Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.2.0` (2026-12-14)
+- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.2.0` (2026-12-14)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/keystone-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
 
 </details>

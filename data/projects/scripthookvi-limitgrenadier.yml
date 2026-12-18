@@ -34,4 +34,4 @@ red_flags:
   - No license file and no repository description.
   - Name collides with other unrelated "ScriptHookVI" projects.
   - Built for the author's private port runtime; the same account hosts PC port forks (not linked).
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

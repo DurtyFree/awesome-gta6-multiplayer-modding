@@ -20,19 +20,24 @@ Native Rust explorer for RPF9 and TTPF archives with a 10-category model viewer 
 | Created | 2026-11-19 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
 | Last sign of activity | 2026-12-07 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 134 stars · 🍴 28 forks · 👀 3 watchers · 1 open issues · state `ok` · latest release `v1.8.0` (2026-12-07)
+- GitHub: ⭐ 135 stars · 🍴 28 forks · 👀 3 watchers · 1 open issues · state `ok` · latest release `v1.8.0` (2026-12-07)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/percystar-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 135 | 28 | 3 |  |  |  |  |
 | 2026-12-16 | 134 | 28 | 3 |  |  |  |  |
 
 </details>

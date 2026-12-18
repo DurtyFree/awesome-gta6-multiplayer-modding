@@ -26,4 +26,4 @@ red_flags:
   - No license file.
   - Unsigned prebuilt Windows downloads.
   - Launcher downloads and builds a PC port (VIctory) on the user's machine.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

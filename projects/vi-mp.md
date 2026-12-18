@@ -28,22 +28,27 @@ It is a different project from "VI:MP by SuccessorFX" (sfx.re), VIMP (getvimp.co
 | ViceHook fork used by the client | <https://github.com/VI-MP/hook> |
 | Created | 2026-12-10 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(release)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 44 stars · 🍴 18 forks · 👀 0 watchers · 51 open issues · state `ok` · latest release `v0.3.4` (2026-12-16)
-- Discord: 179 members, 69 online (server “VI:MP Multiplayer Mod”, server created 2026-12-12)
-- Fluxer: 56 members, 11 online (server “VI:MP - VI Multiplayer”)
+- GitHub: ⭐ 49 stars · 🍴 21 forks · 👀 0 watchers · 39 open issues · state `ok` · latest release `v0.3.4` (2026-12-16)
+- Discord: 217 members, 82 online (server “VI:MP • Multiplayer”, server created 2026-12-12)
+- Fluxer: 64 members, 10 online (server “VI:MP - VI Multiplayer”)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/vi-mp-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 49 | 21 | 0 | 217 | 82 | 64 | 10 |
 | 2026-12-16 | 44 | 18 | 0 | 179 | 69 | 56 | 11 |
 
 </details>
@@ -73,6 +78,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v0.3.5-beta.2 to beta.6 published (beta channel): custom map files and streamed files for resources. ([source](https://github.com/VI-MP/VI-MP/releases/tag/v0.3.5-beta.6))
 - **2026-12-16** · release · v0.3.4 stable and v0.3.5-beta.1 published the same day. ([source](https://github.com/VI-MP/VI-MP/releases))
 - **2026-12-12** · discord · Discord server 'VI:MP Multiplayer Mod' created. ([source](https://discord.gg/PAAVfqVw6M))
 

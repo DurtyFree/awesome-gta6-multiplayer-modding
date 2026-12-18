@@ -16,7 +16,7 @@ links:
     - label: Native DB portal
       url: https://letilav0.github.io/VISE/
 maturity: beta
-maturity_note: Frequent tagged releases (v0.4.0 to v0.6.2 between 2026-12-11 and 2026-12-15), Windows and Linux builds with CI, C ABI 1.7, and integration by third-party launchers. Pre-1.0 and tied to build 1.0.2.1.
+maturity_note: Frequent tagged releases (v0.4.0 to v0.7.1 between 2026-12-11 and 2026-12-17), Windows and Linux builds with CI, C ABI 1.8, and integration by third-party launchers. Pre-1.0 and tied to build 1.0.2.1.
 capabilities:
   native_invocation: done
   asi_loading: done
@@ -30,6 +30,14 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-17
+    type: release
+    note: v0.7.1 hotfix for map stalls, a map-open crash and an FPS regression in v0.7.0.
+    url: https://github.com/letilav0/VISE/releases/tag/v0.7.1
+  - date: 2026-12-16
+    type: release
+    note: v0.7.0 with menu previews, ViceHook 0.10.1 bridge and C ABI 1.8.
+    url: https://github.com/letilav0/VISE/releases/tag/v0.7.0
   - date: 2026-12-15
     type: release
     note: v0.6.2 released.
@@ -46,4 +54,4 @@ red_flags:
   - Installs as an unsigned xinput1_4.dll proxy DLL next to the runner executable.
   - The installer can optionally download a third-party trainer (Kerosene) from another repository.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

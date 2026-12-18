@@ -21,18 +21,23 @@ The desktop app edits and runs scripts with native completion; vi-mcp.exe expose
 | Created | 2026-12-08 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-10 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.1.0` (2026-12-09)
+
+### Stars over time
+
+<img src="../assets/sparklines/vi-scripthook-js-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 1 | 0 | 0 |  |  |  |  |
 
 </details>
@@ -55,6 +60,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 - Unsigned xinput1_4.dll proxy loader.
 - Runs a local MCP server that can execute code in the game process.
 - Requires an unofficial PC port of a leaked console build.
+- Its target runtime (larp) was taken down on GitHub by a Take-Two DMCA notice dated 2026-12-15.
 
 ## Timeline
 

@@ -10,25 +10,30 @@
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Regular releases (v.1.5.0 on 2026-12-09); experimental texture replacement patches; README images are labeled mockups. |
+| Maturity notes | Regular releases (v1.6.0 on 2026-12-17); experimental texture replacement patches; README images are labeled mockups. |
 | Source | 🔓 Open source (Apache-2.0) |
 | Languages | Rust |
 | Repo | <https://github.com/dhannyell/chomp> |
 | Created | 2026-11-27 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v.1.5.0` (2026-12-09)
+- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v1.6.0` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/chomp-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
 
 </details>
@@ -45,6 +50,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | ✅ |
 | Import / replace assets | 🟨 |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-17** · release · v1.6.0: Rendered preview mode, vehicle and clothing colours from game data, two character GLB export modes, compiled scripts listed as instructions. ([source](https://github.com/dhannyell/chomp/releases/tag/v1.6.0))
 
 ---
 

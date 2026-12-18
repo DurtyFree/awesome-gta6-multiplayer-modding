@@ -4,11 +4,11 @@ category: multiplayer
 summary: "Pre-alpha GTA VI multiplayer adapted from CitizenFX/FXServer (FiveM's codebase): client, FXServer builds and a txAdmin-based panel, by SuccessorFX."
 description: |
   SuccessorFX (sfx.re) adapts the open CitizenFX client and FXServer stack to GTA VI and publishes the public client/runtime parts in successorfx/sfx and the sfxPanel admin panel (based on txAdmin). The playable client is downloaded from sfx.re.
-  The site has a server directory, docs with a native reference, a forum and a server licence portal. It links TeamViceM/ViceM-Project as the launcher frontend.
+  The site has a server directory, docs with a native reference, a forum and a server licence portal. The site footer credits TeamViceM (ViceM-Project).
   Not related to the VI-MP organisation (vimp.app).
 source: mixed
 languages: [C++, Lua, TypeScript]
-aliases: [SFX, SuccessorFX, ViceM]
+aliases: [SFX, SuccessorFX]
 links:
   repo: https://github.com/successorfx/sfx
   website: https://sfx.re/
@@ -21,10 +21,10 @@ links:
       url: https://github.com/successorfx/sfxPanel
     - label: Organisation front page
       url: https://github.com/successorfx/SuccessorFX
-    - label: ViceM launcher frontend
+    - label: TeamViceM/ViceM-Project (credited on sfx.re)
       url: https://github.com/TeamViceM/ViceM-Project
 maturity: prototype
-maturity_note: VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal, which still lists visible movement between two real players as needing testing.
+maturity_note: VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1016 offered on 2026-12-18), which still lists visible movement between two real players as needing testing.
 capabilities:
   player_sync: unknown
   dedicated_server: done
@@ -39,6 +39,10 @@ dates:
   created: 2026-11-26
   created_source: Discord server 'VI:MP • SuccessorFX' created (snowflake date); sfx.re registered 2026-12-10
 events:
+  - date: 2026-12-18
+    type: website
+    note: "Website download shows VI:MP 0.1.0 client build 1016."
+    url: https://sfx.re/
   - date: 2026-12-15
     type: website
     note: "Journal: VI:MP 0.1.0 pre-alpha with client build 1012, FXServer build 5 and SFX Admin 0.1.0."
@@ -49,4 +53,4 @@ red_flags:
   - Similar name to the unrelated VI:MP (VI-MP organisation).
   - Requires an unofficial PC port of a leaked console build.
 notes: successorfx/sfx has no detected license; its README points to the upstream CitizenFX license.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

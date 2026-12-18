@@ -4,7 +4,7 @@ category: coop
 summary: 2-4 player local shared-screen co-op mod for GTA VI story mode on the Xbox-build PC ports; remote play only through input streaming such as Parsec.
 description: |
   4PlayersCoop adds up to three extra local players to story mode on one PC, each with their own controller, loadout and HUD, under a dynamic shared camera. It has no network multiplayer; remote friends can join only through input-streaming tools.
-  v2.0.0 targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1.2.4. Several other co-op mods (TwinPort, GTA VI DUO) are derived from it.
+  v2.0.x targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1.2.4. Several other co-op mods (TwinPort, GTA VI DUO) are derived from it.
 source: open
 license: GPL-3.0
 languages: [C++, Python]
@@ -14,7 +14,7 @@ links:
     - label: Showcase video
       url: https://www.youtube.com/watch?v=LuQS2LR_EJQ
 maturity: alpha
-maturity_note: Versioned releases (v1.0.0 to v2.0.0 in one week) with multi-controller routing, shared camera, per-player combat, revive and co-op driving; NPC/story-character skin swaps still marked beta. Local co-op only, so network sync does not apply.
+maturity_note: Versioned releases (v1.0.0 to v2.0.1 in nine days) with multi-controller routing, shared camera, per-player combat, revive and co-op driving; NPC/story-character skin swaps still marked beta. Local co-op only, so network sync does not apply.
 capabilities:
   player_sync: "no"
   combat_sync: done
@@ -26,6 +26,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-17
+    type: release
+    note: v2.0.1 hotfix for VODKA v0.7.3 (overlay FPS drop, dynamic camera, P2-P4 driving).
+    url: https://github.com/vyksav/4PlayersCoop/releases/tag/v2.0.1
   - date: 2026-12-16
     type: release
     note: v2.0.0 for VODKA v0.7.3.
@@ -41,4 +45,4 @@ events:
 red_flags:
   - Ships a patched port executable (vodka-coop.exe), port patches and corresponding source.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

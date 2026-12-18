@@ -20,18 +20,23 @@ Tab-separated lookup tables for names the game stores as 32-bit joaat hashes (st
 | Created | 2026-11-25 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 26 stars · 🍴 6 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
+- GitHub: ⭐ 28 stars · 🍴 8 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6-hash-database-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 28 | 8 | 0 |  |  |  |  |
 | 2026-12-16 | 26 | 6 | 0 |  |  |  |  |
 
 </details>
@@ -50,6 +55,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-16** · commit · Merged PR #2: 22,061 joaat-verified names from an Xbox memory extraction. ([source](https://github.com/NotHGM/gta6-hash-database/pull/2))
 - **2026-12-07** · announcement · README update: 6,723 new hashes, community index at 1,731,544; 6,445 vehicle mod names. ([source](https://github.com/NotHGM/gta6-hash-database))
 
 ---

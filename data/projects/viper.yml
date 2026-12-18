@@ -19,7 +19,7 @@ links:
     - label: Discord (temporary invite, expires 2026-12-27)
       url: https://discord.gg/4hbkVNgXy
 maturity: alpha
-maturity_note: Many tagged releases (v0.3.12 on 2026-12-15) with documented SDK, hot reload and a mod marketplace with dozens of mods; still pre-1.0 with frequent beta tags.
+maturity_note: Many tagged releases (v0.3.12 on 2026-12-15) with documented SDK, hot reload and a mod marketplace (the Mod Manager README claims 216+ mods); still pre-1.0 with frequent beta tags.
 capabilities:
   asi_loading: done
   plugin_api: done
@@ -31,6 +31,14 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search / web search)
 events:
+  - date: 2026-12-17
+    type: commit
+    note: README rewritten with runtime matrix, FAQ and five translated READMEs.
+    url: https://github.com/viper-community/viper/commits/main
+  - date: 2026-12-16
+    type: release
+    note: VIper Mod Manager v0.3.12, first release from its own repository.
+    url: https://github.com/viper-community/viper-mod-manager/releases/tag/v0.3.12
   - date: 2026-12-15
     type: release
     note: v0.3.12 released.
@@ -47,5 +55,5 @@ red_flags:
   - The install script downloads DLLs at install time (SHA-256 verified) instead of shipping them in the zip.
   - Marketplace distributes third-party binary mods.
   - Requires an unofficial PC port of a leaked console build.
-notes: The only Discord invite found (on viper-mods.com and the README) expires on 2026-12-27, so it is not set as links.discord.
-last_reviewed: 2026-12-16
+notes: The only Discord invite found (on viper-mods.com and the README, still valid on 2026-12-18) expires on 2026-12-27, so it is not set as links.discord.
+last_reviewed: 2026-12-18

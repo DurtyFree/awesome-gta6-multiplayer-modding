@@ -12,10 +12,10 @@ Run with `--sort updated` and again with `--sort stars`, `--limit 100`, and focu
 gh search repos "<q>" --sort updated --limit 100 --json fullName,description,createdAt,pushedAt,stargazersCount,forksCount,url
 ```
 
-- **Core terms:** `gta6`, `gtavi`, `gta-vi`, `"gta vi"`, `"gta 6"`, `gta6 mod`, `gta6 modding`, `gta6 multiplayer`, `gta6 coop`, `"gta vi co-op"`, `gta6 server`, `gta6 framework`, `gta vi multiplayer`, `gta vi roleplay`, `gta vi online mod`.
+- **Core terms:** `gta6`, `gtavi`, `gta-vi`, `"gta vi"`, `"gta 6"`, `gta6 mod`, `gta6 modding`, `gta6 multiplayer`, `gta6 coop` (also `--sort stars`), `"gta vi co-op"`, `gta6 server`, `gta6 framework`, `gta vi multiplayer`, `gta vi roleplay`, `gta vi online mod`.
 - **Hooks / frameworks:** `scripthook vi`, `scripthookvi`, `gta6 scripthook`, `"scripthook vi plugin"`, `gta6 hook`, `gta6 sdk`, `gta6 lua`, `gta6 mod loader`, `gta vi mod loader`, `"vise plugin"`, `"vicehook plugin"`, `"viper mod"`.
 - **Research / tools:** `gta6 native`, `gta6 natives`, `gta vi natives`, `gta6 rpf`, `rpf9`, `rage 9`, `gta6 menu base`.
-- **Multiplayer names:** `sixm`, `"sixm server"`, `fastermp`, `revivedmp`, `VI-MP`, `vimp`, `"vimp resource"`, `vicemp`, `vice-mp`, `"vice city multiplayer"`, `leonida`, `"leonida rp"`, `leonidamp`.
+- **Multiplayer names:** `"alt:VI"`, `vicem`, `sixm`, `"sixm server"`, `fastermp`, `revivedmp`, `VI-MP`, `vimp`, `"vimp resource"`, `vicemp`, `vice-mp`, `"vice city multiplayer"`, `leonida`, `"leonida rp"`, `leonidamp`.
 - **Topics:** `gh api "search/repositories?q=topic:<t>&sort=updated&per_page=100"` for `gta6`, `gtavi`, `gta-vi`, `gta-6`, `gta6-mod`, `gta6-mods`, `gta6-modding`, `gta6-multiplayer`, `gta6-pc`, `scripthook`, `vice-city`, `leonida`.
 - **Code search** (low yield, 10 requests/min): `gh search code "vise_plugin"`, `"sixm resource"`, `"VI:MP"`.
 - **Owner siblings:** for every tracked owner, `gh api "users/<owner>/repos?sort=updated&per_page=50"` — new SDKs, servers and docs repos appear here first.
@@ -30,7 +30,7 @@ Use web search (extended mode for niche terms), then fetch the pages.
 - `GTA 6 multiplayer mod platform <Month Year>`, `GTA 6 co-op mod <Month Year>`, `GTA 6 PS5 co-op mod jailbreak`, `GTA VI script hook ASI loader native invoker`, `GTA VI natives database nativedb RAGE 9`, `GTA 6 modding tools RPF9`.
 - Names: `"LeonidaMP" OR "Leonida MP" OR "ViceMP" GTA 6`, `SixM FasterMP ReVIvedMP GTA VI multiplayer`, plus the name of every multiplayer project to catch renames and shutdown news.
 - Press: PC Gamer, Kotaku, Dexerto, VideoCardz, Notebookcheck, 80.lv, Game Developer — search `site:<domain> GTA 6 mod multiplayer`.
-- Catalog sites (read only, never download): `https://portwatchvi.com/mods` (versions and dates), `https://allgta6mods.com/category/tools/`, gta6-mods.fr.
+- Catalog sites (read only, never download): `https://gta-hub.org/multiplayer` and `/projects/*` (announcements), `https://www.libertycity.net/files/gta-6`, `https://portwatchvi.com/mods` (versions and dates; JS-rendered, may need a browser), `https://allgta6mods.com/category/tools/`, gta6-mods.fr.
 - Forums: `site:reddit.com GTA 6 multiplayer mod`, `site:gtaforums.com GTA VI modding`, `site:se7ensins.com GTA 6`.
 - Context checks each sweep: Rockstar announcements about GTA VI PC, GTA VI Online, creator tools; Take-Two DMCA waves (`Take-Two DMCA GTA 6 GitHub`, github/dmca repository). Update the README disclaimer dates if the official situation changes.
 

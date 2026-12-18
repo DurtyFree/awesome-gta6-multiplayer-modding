@@ -21,18 +21,23 @@ Native database built from the PS5 build 01.002.001, with names taken from the X
 | Created | 2026-11-26 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 39 stars · 🍴 11 forks · 👀 2 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 41 stars · 🍴 12 forks · 👀 2 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6-native-db-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 41 | 12 | 2 |  |  |  |  |
 | 2026-12-16 | 39 | 11 | 2 |  |  |  |  |
 
 </details>

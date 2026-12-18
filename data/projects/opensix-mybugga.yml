@@ -11,7 +11,7 @@ languages:
 links:
   repo: https://github.com/mybugga/OpenSix
 maturity: early-alpha
-maturity_note: Three releases in eight days (v0.3.0 on 2026-12-14) claiming edit mode, mods folder, .oiv installer and a GTA
+maturity_note: Four releases in twelve days (v0.3.1 on 2026-12-17) claiming edit mode, mods folder, .oiv installer and a GTA
   VI mod loader; little outside evidence of use yet. Unrelated to cyberpulse2077/OpenSix.
 capabilities:
   archive_read: done
@@ -24,4 +24,9 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
-last_reviewed: 2026-12-16
+events:
+- date: 2026-12-17
+  type: release
+  note: 'v0.3.1: standalone Windows CLI; updated vehicle ports and a CLI installer for GTA VI vehicle add-ons.'
+  url: https://github.com/mybugga/OpenSix/releases/tag/v0.3.1
+last_reviewed: 2026-12-18

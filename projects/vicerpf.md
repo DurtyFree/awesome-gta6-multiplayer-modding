@@ -12,28 +12,34 @@ By the author of ViceHook. Also available as a Rust crate, Python module and MCP
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Frequent releases (v0.3.4 on 2026-12-14); decrypts and rewrites archives and ships a mod loader DLL for rebuilt archives. Targets the Xbox build run through PC compatibility layers. |
+| Maturity notes | Frequent releases (v0.4.0 on 2026-12-17); decrypts and rewrites archives; its mod loader DLL for rebuilt archives moved to a separate repository (vicerpf-modloader) on 2026-12-16. Targets the Xbox build run through PC compatibility layers. |
 | Source | 🔓 Open source (MIT) |
 | Languages | Rust |
 | Repo | <https://github.com/0x000NULL/vicerpf> |
 | Website | <https://projects.ethanaldrich.net/vicerpf/> |
 | ViceHook Discord (author's server) | <https://discord.gg/JMUHz5CDF3> |
+| vicerpf-modloader (mod loader split out of vicerpf) | <https://github.com/0x000NULL/vicerpf-modloader> |
 | Created | 2026-12-01 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 16 stars · 🍴 5 forks · 👀 0 watchers · 4 open issues · state `ok` · latest release `v0.3.4` (2026-12-14)
+- GitHub: ⭐ 22 stars · 🍴 5 forks · 👀 0 watchers · 8 open issues · state `ok` · latest release `v0.4.0` (2026-12-17)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/vicerpf-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 22 | 5 | 0 |  |  |  |  |
 | 2026-12-16 | 16 | 5 | 0 |  |  |  |  |
 
 </details>
@@ -50,6 +56,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | ✅ |
 | Import / replace assets | ✅ |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-17** · release · v0.4.0: mod install from zip, mod loader split into its own repository (vicerpf-modloader), build attestations for release files. ([source](https://github.com/0x000NULL/vicerpf/releases/tag/v0.4.0))
 
 ---
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<title>stars: 199 → 203 (2026-12-16 – 2026-12-17)</title>
+<polygon points="34.0,104.0 34.0,104.0 474.0,8.0 474.0,104.0" fill="#2f81f7" fill-opacity="0.15"/>
+<polyline points="34.0,104.0 474.0,8.0" fill="none" stroke="#2f81f7" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="474.0" cy="8.0" r="2" fill="#2f81f7"/>
+<line x1="34" y1="104" x2="474" y2="104" stroke="#8b949e" stroke-width="0.5"/>
+<text x="30" y="12" text-anchor="end" font-family="sans-serif" font-size="10" fill="#8b949e">203</text>
+<text x="30" y="104" text-anchor="end" font-family="sans-serif" font-size="10" fill="#8b949e">199</text>
+<text x="34" y="117" font-family="sans-serif" font-size="10" fill="#8b949e">2026-12-16</text>
+<text x="474" y="117" text-anchor="end" font-family="sans-serif" font-size="10" fill="#8b949e">2026-12-17</text>
+</svg>

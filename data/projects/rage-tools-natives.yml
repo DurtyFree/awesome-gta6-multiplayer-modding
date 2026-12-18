@@ -41,4 +41,4 @@ events:
   url: https://github.com/ragetools/rage.tools
 red_flags:
 - vi-natives has no license file (the rage.tools site repo is MIT).
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

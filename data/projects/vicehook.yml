@@ -19,7 +19,7 @@ links:
     - label: Plugin template
       url: https://github.com/0x000NULL/vicehook-plugin-template
 maturity: beta
-maturity_note: 15 tagged releases in 17 days (v0.1.0 on 2026-11-30 to v0.11.0 on 2026-12-16), a documented C++ SDK and Lua mod support, and other projects build on it. Pre-1.0, tied to one game build (1.0.2.1), offline story mode only.
+maturity_note: 19 tagged releases in 18 days (v0.1.0 on 2026-11-30 to v0.14.2 on 2026-12-17), a documented C++ SDK, Lua mods and an in-game self-test (85 checks reported passing under VIctory and larp); other projects build on it. Pre-1.0, tied to one game build (1.0.2.1), offline story mode only.
 capabilities:
   native_invocation: done
   asi_loading: done
@@ -33,6 +33,22 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-17
+    type: release
+    note: v0.14.2 fixes stutter with ViceMenu loaded.
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.14.2
+  - date: 2026-12-17
+    type: release
+    note: v0.14.0 adds plugin APIs for audio, the game HUD, map markers and world entity lists.
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.14.0
+  - date: 2026-12-17
+    type: release
+    note: v0.13.0 bundles vicerpf for in-game data mods and loads VISE and ScriptHook VI .asi plugins.
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.13.0
+  - date: 2026-12-17
+    type: release
+    note: v0.12.0 adds a ViceMenu mods page, profiles, hotkeys and 13 languages.
+    url: https://github.com/0x000NULL/vicehook/releases/tag/v0.12.0
   - date: 2026-12-16
     type: release
     note: v0.11.0 released (third release in two days).
@@ -48,4 +64,4 @@ events:
 red_flags:
   - Unsigned DLL that hooks game code; the README explains antivirus warnings and publishes SHA-256 files for each release.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

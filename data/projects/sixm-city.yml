@@ -17,7 +17,7 @@ links:
     - label: Development streams on Kick
       url: https://kick.com/0xinflux
 maturity: early-alpha
-maturity_note: Private testing on three official servers (Official 0.42.4, Dev 0.42.16, launcher 0.3.11); progress page counts 66 working, 19 in progress and 8 next items. Evidence is the project's own screenshots, changelog and streams; no public build.
+maturity_note: Private testing on official RP, Deathmatch and Dev servers (Official 0.41.1, Dev 0.42.21, launcher 0.3.11 on 2026-12-17); progress page counts 66 working, 22 in progress and 8 next items. Evidence is the project's own screenshots, changelog and streams; no public build.
 capabilities:
   player_sync: partial
   vehicle_sync: partial
@@ -34,6 +34,10 @@ dates:
   created: 2026-12-06
   created_source: Discord server '6M Community' created (snowflake date); sixmcity.com registered 2026-12-07
 events:
+  - date: 2026-12-17
+    type: website
+    note: "Checkpoint on the website (65 changelog updates); four official RP servers, Dev 0.42.21, client update in testing."
+    url: https://sixmcity.com/
   - date: 2026-12-16
     type: website
     note: Checkpoint on the website (46 changelog updates); public launch on hold.
@@ -42,4 +46,4 @@ red_flags:
   - Closed source; builds only for private testers.
   - Another project using the SixM/6M name.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

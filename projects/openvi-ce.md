@@ -11,8 +11,8 @@ OpenIV-style toolkit for GTA VI developed by Vice Labs, a division of the Se7enS
 | | |
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
-| Maturity | ▱▱▱▱▱▱ **Unknown** — No reliable information about the development state. |
-| Maturity notes | Org README calls it an active Windows desktop app; the forum announcement reportedly describes v0.3.0 (PS5 RPF9 support, script decompiler, save editor preview). Not verified: the site and forum block automated access. |
+| Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
+| Maturity notes | Public Windows builds since v0.1.0 (2026-11-22 per its changelog, seen in search results), v0.3.0 announced 2026-12-02, download page lists v0.4.0. Features known only from the team's own announcements; site and forum block automated access. |
 | Source | 🔒 Closed source |
 | Also known as | OpenVice, Vice Labs |
 | Website | <https://vice.se7ensins.com/openvice> |
@@ -23,20 +23,25 @@ OpenIV-style toolkit for GTA VI developed by Vice Labs, a division of the Se7enS
 | GTA6-StringsDatabase (public file-name data) | <https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase> |
 | Created | 2026-11-21 <sub>(Vice Labs Discord guild creation date (from guild id 1573832333902086206))</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-11-28 <sub>(other)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-02 <sub>(announcement)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- Discord: 2390 members, 209 online (server “Vice Labs”, server created 2026-11-21)
+- Discord: 2388 members, 192 online (server “Vice Labs”, server created 2026-11-21)
 - Website: `up` (HTTP 200)
+
+### Discord members over time
+
+<img src="../assets/sparklines/openvi-ce-large.svg" alt="Discord members over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 |  |  |  | 2388 | 192 |  |  |
 | 2026-12-16 |  |  |  | 2390 | 209 |  |  |
 
 </details>
@@ -52,7 +57,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | View assets | 🟨 |
 | Export assets | ❔ |
 | Import / replace assets | ❔ |
-| Public release | ❔ |
+| Public release | ✅ |
 
 ## ⚠️ Things to be careful about
 
@@ -61,6 +66,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-02** · announcement · Se7enSins announces v0.3.0: PS5 RPF9 support, 3D vehicle mod shop, outfit editor, script decompiler, save editor preview. ([source](https://x.com/Se7enSins/status/2128041533139980699))
 - **2026-11-28** · other · GTA6-StringsDatabase published by the OpenVI-CE team. ([source](https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase))
 - **2026-11-27** · other · OpenVI-CE-Team GitHub organization created. ([source](https://github.com/OpenVI-CE-Team))
 

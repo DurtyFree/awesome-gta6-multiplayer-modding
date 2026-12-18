@@ -41,5 +41,6 @@ events:
 red_flags:
   - Unsigned proxy DLLs (xinput1_4.dll / winmm.dll) loaded by the runtime.
   - Requires an unofficial PC port of a leaked console build.
+  - One of its target runtimes (larp) was taken down on GitHub by a Take-Two DMCA notice dated 2026-12-15.
   - Name collides with other unrelated "ScriptHookVI" projects.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

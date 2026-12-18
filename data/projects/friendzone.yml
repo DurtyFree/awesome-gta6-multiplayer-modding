@@ -1,0 +1,51 @@
+id: friendzone
+name: Friendzone
+category: coop
+summary: Local two-player story co-op with shared camera or split screen for the Xbox-build PC ports, forked from Kerosene, with a launcher that installs a modified VODKA.
+description: |
+  Friendzone adds a second local player on one PC (second controller) who can walk, drive, fly, fight and ride along, with a shared camera that pulls back or an experimental split screen. It also keeps Kerosene's menu (vehicles, weapons, cheats, teleports).
+  It started as a fork of Kerosene under larp. From 1.3.0 the launcher installs and updates a modified VODKA build; the modified VODKA source is attached to each release under GPL-3.0. Versions up to 1.1.5 and the repository source are MIT; 1.2.0 and later, and the launcher, are closed source.
+source: mixed
+license: MIT
+languages: [C++]
+links:
+  repo: https://github.com/Galacticlink/Friendzone
+  other:
+    - label: Upstream Kerosene
+      url: https://github.com/ACDevkit/Kerosene
+maturity: early-alpha
+maturity_note: Seven releases in a week (v1.3.6 on 2026-12-15) with README screenshots of both players aiming and split screen; split screen is marked experimental. Local co-op only, so network sync does not apply.
+capabilities:
+  player_sync: "no"
+  vehicle_sync: "no"
+  combat_sync: done
+  dedicated_server: "no"
+  launcher: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: issue #1
+  created: 2026-12-08
+  created_source: https://github.com/Galacticlink/Friendzone
+events:
+  - date: 2026-12-15
+    type: release
+    note: v1.3.6 lets Player 2 fly helicopters and planes and fixes split-screen driving (about 190 launcher downloads by 2026-12-18).
+    url: https://github.com/Galacticlink/Friendzone/releases/tag/v1.3.6
+  - date: 2026-12-12
+    type: release
+    note: v1.3.0, first release that runs on a modified VODKA instead of larp.
+    url: https://github.com/Galacticlink/Friendzone/releases/tag/v1.3.0
+  - date: 2026-12-10
+    type: release
+    note: v1.2.0; from this version Friendzone is closed source.
+    url: https://github.com/Galacticlink/Friendzone/releases/tag/v1.2.0
+  - date: 2026-12-08
+    type: created
+    note: Repository created; v1.0.0 and v1.1.0 (co-op) released the same day.
+    url: https://github.com/Galacticlink/Friendzone/releases/tag/v1.1.0
+red_flags:
+  - Closed-source, unsigned launcher EXE that installs and updates a modified port runtime (VODKA).
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

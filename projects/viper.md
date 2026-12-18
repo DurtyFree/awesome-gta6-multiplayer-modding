@@ -13,7 +13,7 @@ The VIper Mod Manager (separate repository) adds a desktop app, in-game overlay,
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Many tagged releases (v0.3.12 on 2026-12-15) with documented SDK, hot reload and a mod marketplace with dozens of mods; still pre-1.0 with frequent beta tags. |
+| Maturity notes | Many tagged releases (v0.3.12 on 2026-12-15) with documented SDK, hot reload and a mod marketplace (the Mod Manager README claims 216+ mods); still pre-1.0 with frequent beta tags. |
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | Rust |
 | Repo | <https://github.com/viper-community/viper> |
@@ -23,20 +23,25 @@ The VIper Mod Manager (separate repository) adds a desktop app, in-game overlay,
 | Discord (temporary invite, expires 2026-12-27) | <https://discord.gg/4hbkVNgXy> |
 | Created | 2026-11-25 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 60 stars · 🍴 16 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.3.12` (2026-12-15)
+- GitHub: ⭐ 61 stars · 🍴 16 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.3.12` (2026-12-15)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/viper-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 61 | 16 | 1 |  |  |  |  |
 | 2026-12-16 | 60 | 16 | 1 |  |  |  |  |
 
 </details>
@@ -61,13 +66,15 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · commit · README rewritten with runtime matrix, FAQ and five translated READMEs. ([source](https://github.com/viper-community/viper/commits/main))
+- **2026-12-16** · release · VIper Mod Manager v0.3.12, first release from its own repository. ([source](https://github.com/viper-community/viper-mod-manager/releases/tag/v0.3.12))
 - **2026-12-15** · release · v0.3.12 released. ([source](https://github.com/viper-community/viper/releases/tag/v0.3.12))
 - **2026-12-15** · other · VIper Mod Manager repository created. ([source](https://github.com/viper-community/viper-mod-manager))
 - **2026-11-27** · discord · Community Discord server created (1,174 members on 2026-12-16). ([source](https://viper-mods.com))
 
 ## Notes
 
-The only Discord invite found (on viper-mods.com and the README) expires on 2026-12-27, so it is not set as links.discord.
+The only Discord invite found (on viper-mods.com and the README, still valid on 2026-12-18) expires on 2026-12-27, so it is not set as links.discord.
 
 ---
 

@@ -45,4 +45,4 @@ events:
 red_flags:
   - Prebuilt unsigned DLLs and setup executable (SHA-256 sums published).
   - VImenu's own description mentions a built-in launcher/injector.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

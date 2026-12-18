@@ -19,18 +19,23 @@ The project ships a co-op DLL, a "Player 2 companion bot" executable and a launc
 | Created | 2026-12-06 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
 | Last sign of activity | 2026-12-09 <sub>(release v4.3.2)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
 - GitHub: ⭐ 15 stars · 🍴 1 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v4.3.2` (2026-12-09)
+
+### Stars over time
+
+<img src="../assets/sparklines/larp-gta6-coop-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 15 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 15 | 1 | 0 |  |  |  |  |
 
 </details>

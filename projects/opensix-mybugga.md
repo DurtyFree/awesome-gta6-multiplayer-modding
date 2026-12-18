@@ -10,25 +10,30 @@
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
-| Maturity notes | Three releases in eight days (v0.3.0 on 2026-12-14) claiming edit mode, mods folder, .oiv installer and a GTA VI mod loader; little outside evidence of use yet. Unrelated to cyberpulse2077/OpenSix. |
+| Maturity notes | Four releases in twelve days (v0.3.1 on 2026-12-17) claiming edit mode, mods folder, .oiv installer and a GTA VI mod loader; little outside evidence of use yet. Unrelated to cyberpulse2077/OpenSix. |
 | Source | 🔓 Open source (MIT) |
 | Languages | C#, C++ |
 | Repo | <https://github.com/mybugga/OpenSix> |
 | Created | 2026-12-06 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 1 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.3.0` (2026-12-14)
+- GitHub: ⭐ 1 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.3.1` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/opensix-mybugga-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 1 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 1 | 1 | 0 |  |  |  |  |
 
 </details>
@@ -45,6 +50,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | Export assets | 🟨 |
 | Import / replace assets | 🟨 |
 | Public release | ✅ |
+
+## Timeline
+
+- **2026-12-17** · release · v0.3.1: standalone Windows CLI; updated vehicle ports and a CLI installer for GTA VI vehicle add-ons. ([source](https://github.com/mybugga/OpenSix/releases/tag/v0.3.1))
 
 ---
 

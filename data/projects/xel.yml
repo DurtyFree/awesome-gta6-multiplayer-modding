@@ -25,6 +25,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+  - date: 2026-12-17
+    type: commit
+    note: Speedometer, walkable menus, map blip colours and emote clean-up; first pull requests merged.
+    url: https://github.com/xel-framework/xel/commits/main
   - date: 2026-12-16
     type: release
     note: v0.4.1 released.
@@ -35,4 +39,4 @@ events:
     url: https://github.com/xel-framework/xel/releases/tag/v0.1.0
 red_flags:
   - Targets a multiplayer platform that runs on an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

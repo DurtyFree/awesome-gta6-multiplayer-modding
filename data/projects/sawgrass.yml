@@ -18,7 +18,7 @@ links:
     - label: Telegram
       url: https://t.me/sawgrass_mp
 maturity: prototype
-maturity_note: "Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.25 is public; server and client are closed and limited to testers."
+maturity_note: "Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.27 is offered on the website (0.3.25 on GitHub); server and client are closed and limited to testers."
 capabilities:
   player_sync: partial
   vehicle_sync: partial
@@ -35,9 +35,14 @@ dates:
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
   created: 2026-11-26
   created_source: Discord server 'Sawgrass' created (snowflake date); repository created 2026-12-10
+events:
+  - date: 2026-12-18
+    type: website
+    note: "Website offers launcher v0.3.27; the latest GitHub release is still 0.3.25."
+    url: https://sawgrass.online
 red_flags:
   - Server and client module are closed source; only the launcher is published.
   - 4,096-player claim is backed only by bot load tests.
   - Requires an unofficial PC port of a leaked console build.
 notes: GitHub does not detect the license file; the README states the launcher is AGPL-3.0.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

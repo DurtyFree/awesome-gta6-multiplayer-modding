@@ -34,4 +34,4 @@ events:
 red_flags:
   - Generic process injector (ScriptHookVI-inject.exe) with arbitrary memory read/write.
   - Name collides with other unrelated "ScriptHookVI" projects.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

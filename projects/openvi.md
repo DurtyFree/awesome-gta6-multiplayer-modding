@@ -20,19 +20,24 @@ Desktop explorer for Windows, macOS and Linux that browses the folders and RPF9 
 | Created | 2026-11-24 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-05 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 100 stars · 🍴 14 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.31.0` (2026-12-04)
+- GitHub: ⭐ 101 stars · 🍴 14 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.31.0` (2026-12-04)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/openvi-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 101 | 14 | 1 |  |  |  |  |
 | 2026-12-16 | 100 | 14 | 1 |  |  |  |  |
 
 </details>

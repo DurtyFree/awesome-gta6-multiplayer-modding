@@ -21,18 +21,23 @@ Since v0.10 it includes ViceHook's features (MIT, credited) and names for all 6,
 | Created | 2026-12-06 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(release v0.10.0)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 5 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.10.0` (2026-12-16)
+- GitHub: ⭐ 5 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.10.0` (2026-12-16)
+
+### Stars over time
+
+<img src="../assets/sparklines/scripthookvi-nanoeray-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 5 | 2 | 0 |  |  |  |  |
 | 2026-12-16 | 5 | 1 | 0 |  |  |  |  |
 
 </details>
@@ -55,6 +60,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 - Unsigned proxy DLLs (xinput1_4.dll / winmm.dll) loaded by the runtime.
 - Requires an unofficial PC port of a leaked console build.
+- One of its target runtimes (larp) was taken down on GitHub by a Take-Two DMCA notice dated 2026-12-15.
 - Name collides with other unrelated "ScriptHookVI" projects.
 
 ## Timeline

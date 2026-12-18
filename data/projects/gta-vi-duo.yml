@@ -34,4 +34,4 @@ events:
 red_flags:
   - Repository contains patches against PC port sources (larp, VODKA).
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-16
+last_reviewed: 2026-12-18

@@ -13,7 +13,7 @@ The VISE installer can optionally install it, and VI:MP credits it.
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
-| Maturity notes | Frequent alpha releases (v0.13.0-alpha on 2026-12-16), large feature set and wide use (about 700 stars); the addon API is young and the menu depends on ViceHook. |
+| Maturity notes | Frequent alpha releases (v0.13.1-alpha on 2026-12-17), large feature set and wide use (about 700 stars); the addon API is young and the menu depends on ViceHook. |
 | Source | 🔓 Open source (MIT) |
 | Languages | C++ |
 | Repo | <https://github.com/ACDevkit/Kerosene> |
@@ -23,22 +23,27 @@ The VISE installer can optionally install it, and VI:MP credits it.
 | Docs | <https://github.com/ACDevkit/Kerosene/blob/main/docs/ADDONS.md> |
 | Created | 2026-12-02 <sub>(Discord server creation date (guild id snowflake of discord.gg/sDN7XhsYy7))</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-16 |
+| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-16.
+Checked 2026-12-17.
 
-- GitHub: ⭐ 698 stars · 🍴 92 forks · 👀 4 watchers · 108 open issues · state `ok` · latest release `v0.13.0-alpha` (2026-12-16)
-- Discord: 733 members, 187 online (server “Kerosene.gg”, server created 2026-12-02)
-- Fluxer: 397 members, 67 online (server “Kerosene.gg”)
+- GitHub: ⭐ 741 stars · 🍴 93 forks · 👀 4 watchers · 131 open issues · state `ok` · latest release `v0.13.1-alpha` (2026-12-17)
+- Discord: 814 members, 221 online (server “Kerosene.gg”, server created 2026-12-02)
+- Fluxer: 442 members, 60 online (server “Kerosene.gg”)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/kerosene-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | 741 | 93 | 4 | 814 | 221 | 442 | 60 |
 | 2026-12-16 | 698 | 92 | 4 | 733 | 187 | 397 | 67 |
 
 </details>
@@ -60,6 +65,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-17** · release · v0.13.1-alpha with character restore fixes, more supported runners and ViceHook 0.13.0. ([source](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.1-alpha))
 - **2026-12-16** · release · v0.13.0-alpha with weapon customization, item spawner and menu search. ([source](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.0-alpha))
 - **2026-12-15** · release · v0.12.1-alpha released. ([source](https://github.com/ACDevkit/Kerosene/releases/tag/v0.12.1-alpha))
 - **2026-12-02** · discord · Kerosene.gg Discord server created (733 members on 2026-12-16; Fluxer server 397). ([source](https://discord.gg/sDN7XhsYy7))
