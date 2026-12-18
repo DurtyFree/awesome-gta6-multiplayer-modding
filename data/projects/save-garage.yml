@@ -1,0 +1,49 @@
+id: save-garage
+name: Save Garage
+category: tooling
+summary: Open-source GTA VI story-mode save editor (money, items, vehicles, outfits, stats, completion) for PS5 and, experimentally,
+  Xbox saves; desktop app or local browser UI.
+description: |
+  Python app with a browser front end, in 16 languages. PS5 saves move through the console's own Data Transfer and are decrypted and re-signed by the third-party GarlicSaves service; Xbox cloud saves (experimental) go through the Xbox app on Windows. Does not include save keys: it reads them on request from a third-party repository file. Backs up the original save before changes. Signed releases since 1.30.0.
+notes: Listed as a modding tool even though it is a save editor rather than an asset or archive tool.
+source: open
+license: GPL-3.0
+languages:
+- Python
+- JavaScript
+links:
+  repo: https://github.com/NotHGM/save-garage
+  website: https://savegarage.dev
+maturity: beta
+maturity_note: Very frequent releases (v1.0.0 on 2026-11-24 to v1.64.0 on 2026-12-17, 2,200+ commits, over 500,000 release
+  asset downloads); PS5 path is the main one, Xbox and other platforms are marked experimental.
+capabilities:
+  archive_read: 'no'
+  archive_write: 'no'
+  asset_view: 'no'
+  asset_export: 'no'
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (linked from gta6-hash-database)
+events:
+- date: 2026-12-17
+  type: release
+  note: 'v1.64.0: optional colour themes and named body-shape controls (community pull requests).'
+  url: https://github.com/NotHGM/save-garage/releases/tag/v1.64.0
+- date: 2026-12-15
+  type: release
+  note: v1.63.1.
+  url: https://github.com/NotHGM/save-garage/releases/tag/v1.63.1
+- date: 2026-11-24
+  type: release
+  note: 'v1.0.0: first release.'
+  url: https://github.com/NotHGM/save-garage/releases/tag/v1.0.0
+red_flags:
+- PS5 saves, including the PSN account ID stored in them, are sent to a third-party online service (GarlicSaves) for decryption
+  and re-signing; requires a GarlicSaves account.
+- Save keys are downloaded on request from a third-party repository, not shipped.
+- Releases also include a PS5 payload (ELF) for jailbroken consoles that join a community decryption pool.
+last_reviewed: 2026-12-18

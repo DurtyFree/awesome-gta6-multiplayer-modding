@@ -1,0 +1,51 @@
+id: vicem-rkosss
+name: ViceM (RK-Osss)
+category: multiplayer
+summary: Private-source "FiveM for GTA VI" project with a Lua 5.4 dedicated server and launcher; only a public status page and an update channel hosting a closed launcher EXE.
+description: |
+  The vicem-status page describes a dedicated server with Lua 5.4 resources, net events and SQLite, an in-game client where players see each other with name tags, chat, spawn and teleport, a native bridge for scripts, and a launcher with a public server list. Vehicle sync between players, UDP transport and hardened internet play are listed as not done. The source is private.
+  Vicem_Update is the launcher's update channel: it holds vicem-launcher.exe (about 19 MB, with embedded mods and resources) and a version file; commit messages (Spanish) mention VODKA runner detection and car interpolation up to v0.2.20.
+  No evidence ties it to TeamViceM/ViceM-Project (different authors, licences and architecture) or to vicem.gg (tracked as vicem).
+source: closed
+languages: [Lua]
+links:
+  repo: https://github.com/RK-Osss/vicem-status
+  other:
+    - label: Launcher update channel (Vicem_Update)
+      url: https://github.com/RK-Osss/Vicem_Update
+maturity: prototype
+maturity_note: Self-described pre-alpha; players reportedly see each other, chat and drive locally, but the source is private and no footage or independent report was found.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: done
+  server_scripting: partial
+  client_scripting: partial
+  text_chat: partial
+  launcher: done
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "vicem")
+  created: 2026-12-10
+  created_source: GitHub creation date of RK-Osss/vicem-status
+events:
+  - date: 2026-12-13
+    type: commit
+    note: Launcher v0.2.20 pushed to the update channel (car driven by velocity).
+    url: https://github.com/RK-Osss/Vicem_Update/commits/main
+  - date: 2026-12-13
+    type: release
+    note: Launcher v0.2.4 release (v0.2.0 to v0.2.4 from 2026-12-12).
+    url: https://github.com/RK-Osss/Vicem_Update/releases/tag/v0.2.4
+  - date: 2026-12-10
+    type: website
+    note: Public status page and roadmap published.
+    url: https://github.com/RK-Osss/vicem-status
+red_flags:
+  - Closed launcher executable (vicem-launcher.exe) committed to a repository and self-updated from it; source private.
+  - Same name as the unrelated VICEM (vicem.gg), TeamViceM/ViceM-Project and several ViceMP projects.
+  - Requires an unofficial PC port of a leaked console build.
+notes: The status page's MIT licence covers the page only.
+last_reviewed: 2026-12-18

@@ -1,0 +1,38 @@
+id: g6mp
+name: G6MP (GTA 6 Online)
+category: multiplayer
+summary: Rust skeleton of a FiveM/alt:V-style GTA VI multiplayer framework (UDP protocol, dedicated server, CLI test client, C-ABI bridge SDK); not hooked into the game.
+description: |
+  G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol, a 30 Hz dedicated server with area-of-interest filtering, chat and commands, a CLI client with bot mode, and a C-ABI bridge SDK meant to connect to a compatibility layer. The docs folder holds native database dumps and sync plans that reference SixM. Interpolation, scripting and game integration are roadmap items.
+source: open
+languages: [Rust, Python]
+aliases: [gta6-online]
+links:
+  repo: https://github.com/eNesPL/gta6-online
+maturity: prototype
+maturity_note: Server, protocol and test client code with integration tests, but no game integration; inactive since 2026-11-28.
+capabilities:
+  player_sync: "no"
+  vehicle_sync: "no"
+  dedicated_server: partial
+  server_scripting: planned
+  text_chat: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 multiplayer")
+  created: 2026-11-27
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-11-28
+    type: commit
+    note: Last push (bridge SDK and docs).
+    url: https://github.com/eNesPL/gta6-online/commits/main
+  - date: 2026-11-27
+    type: created
+    note: Initial G6MP framework commit.
+    url: https://github.com/eNesPL/gta6-online
+red_flags:
+  - No license file.
+  - Repository includes large dumps of game-derived native and asset name data (docs/).
+last_reviewed: 2026-12-18

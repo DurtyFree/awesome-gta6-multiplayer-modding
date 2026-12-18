@@ -1,0 +1,49 @@
+id: gta6-modding-sdk-liam
+name: VI - Modding SDK (liam-mcelhaney122)
+category: framework
+summary: Single-player GTA VI 1.0.2.1 modding SDK with a C ABI, generated C/C++/Python/Luau native bindings, a runtime DLL, API docs and a PSO schema; in-game runs read-only so far.
+description: |
+  The SDK has a size-versioned C ABI, typed wrappers for 6,829 native handlers (1,909 named), 426 engine anchors, 89 engine types, a PSO schema (19,662 structures), a mock runtime for offline testing, a Luau host, an optional embedded Python host with hot reload and an ImGui overlay. The generated files come from a private evidence database that is not published.
+  Per the README, the runtime DLL was loaded in game under a VIctory fork and read player data through natives; nothing that writes game state, the overlay or the Python host has run in game yet.
+source: mixed
+languages: [C++, Python, Luau]
+links:
+  repo: https://github.com/liam-mcelhaney122/gta6-modding-sdk
+  docs: https://github.com/liam-mcelhaney122/gta6-modding-sdk/blob/main/docs/api/index.md
+maturity: prototype
+maturity_note: 'README (2026-12-13): built and self-tested offline (571/571 runtime checks against the exe); first in-game runs read-only (identity, anchors, script-thread tick, read natives). No releases.'
+capabilities:
+  native_invocation: partial
+  script_threads: partial
+  plugin_api: partial
+  hot_reload: partial
+  native_db: done
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 sdk")
+events:
+  - date: 2026-12-13
+    type: commit
+    note: README updated with first read-only in-game runs.
+    url: https://github.com/liam-mcelhaney122/gta6-modding-sdk/commit/9a8a74a2ae65a51f612f82274a5fe2a2739e2587
+  - date: 2026-12-10
+    type: commit
+    note: Custom assets, script programs, datastore, control bindings and struct-pointer natives.
+    url: https://github.com/liam-mcelhaney122/gta6-modding-sdk/commit/af6df1fcc5fad5337420d99a6b8b7c6aed605268
+  - date: 2026-12-09
+    type: commit
+    note: Host API 0.10 (inventory and UI apps, race tools, keyboard mod).
+    url: https://github.com/liam-mcelhaney122/gta6-modding-sdk/commit/70a9e21877f81ba85a65fb364bd547aa6e90351e
+  - date: 2026-11-25
+    type: created
+    note: Initial public release of the SDK source.
+    url: https://github.com/liam-mcelhaney122/gta6-modding-sdk/commit/22db2c281ee7d611793a41bd2cd9654cbbb19c72
+red_flags:
+  - 'No license file (README: license not yet chosen).'
+  - Generated data comes from a private database and tooling that are not published.
+  - Includes an injector tool that loads the runtime DLL into a running host process.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

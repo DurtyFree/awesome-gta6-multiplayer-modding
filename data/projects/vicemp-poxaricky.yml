@@ -1,0 +1,36 @@
+id: vicemp-poxaricky
+name: ViceMP (PoxaRicky)
+category: multiplayer
+summary: Portuguese-language C++ ViceHook client plugin and UDP server for GTA VI 1.0.2.1 with LAN discovery, roleplay chat, name tags and a txAdmin-style web panel.
+description: |
+  ViceMP "v4.0 STANDALONE PRO" consists of ViceMP.asi (F9 menu, chat with slash commands, name tags, welcome banner) and ViceMP_Server.exe (UDP port 27777, persistent accounts, web admin panel on localhost:8080). Players connect over LAN, Radmin VPN or Playit.gg tunnels. Versions 2.0 to 4.0 were all pushed within one hour on 2026-12-12.
+  Not related to the other "ViceMP" repositories (e.g. Zmirzz/vicemp) or to vicem.gg.
+source: open
+languages: [C++, HTML]
+links:
+  repo: https://github.com/PoxaRicky/ViceMP-GTAVI
+maturity: prototype
+maturity_note: Three commits on 2026-12-12 with source and prebuilt binaries; no footage, test report or later activity found.
+capabilities:
+  player_sync: unknown
+  dedicated_server: done
+  text_chat: partial
+  server_browser: partial
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "vicemp")
+  created: 2026-12-12
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-12
+    type: commit
+    note: v4.0 "STANDALONE PRO" (independent of Kerosene, own F9 menu, RP chat); v2.0 and v3.0 the same hour.
+    url: https://github.com/PoxaRicky/ViceMP-GTAVI/commits/main
+red_flags:
+  - Prebuilt ViceMP.asi and ViceMP_Server.exe committed to the repository.
+  - No license file.
+  - Same name as several unrelated ViceMP / ViceM projects.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

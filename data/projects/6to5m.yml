@@ -1,0 +1,41 @@
+id: 6to5m
+name: 6to5m
+category: tooling
+summary: Rust CLI and MCP server (6ixpack) that extracts GTA VI (Xbox Series) RPF9 assets and converts maps, vehicles, weapons and peds into GTA V / FiveM formats.
+description: |
+  Reads RPF9 archives from the user's own copy and writes ready-to-stream FiveM resources: terrain, buildings, interiors as MLOs, collision (ybn), placements (ymap/ytyp), paths, navmesh, lights, textures (ytd) and models (ydr/yft), plus single-vehicle, weapon and ped conversions. Also extracts audio, textures (including BCPack) and models to OBJ/GLB. Every CLI command is exposed as an MCP tool for AI agents. Vendors SixNG and builds on bcpack-rs, rpf9-explorer, OpenRPF9, CodeWalker and others with credits. No game files are included.
+source: open
+license: GPL-3.0
+languages: [Rust]
+aliases: [6ixpack]
+links:
+  repo: https://github.com/DesignWithTommy/6to5m
+maturity: early-alpha
+maturity_note: Large feature list and outputs are checked against a CodeWalker loader, but the README marks most GTA V / FiveM outputs (vehicles, weapons, peds, MLOs, LODs) as not yet tested in game. No releases (build from source). No push since 2026-11-23.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: 'no'
+  asset_export: done
+  asset_import: 'no'
+  public_release: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-22
+  created_source: https://github.com/DesignWithTommy/6to5m
+events:
+  - date: 2026-11-23
+    type: commit
+    note: Last push; a launcher component that had been added the same day was moved out of the repository.
+    url: https://github.com/DesignWithTommy/6to5m/commits/main
+  - date: 2026-11-22
+    type: created
+    note: Repository created.
+    url: https://github.com/DesignWithTommy/6to5m
+red_flags:
+  - Converts Rockstar game assets for use in another game; redistributing converted assets may raise IP issues.
+  - Commit history of 2026-11-23 briefly contained a launcher for running a dumped Xbox executable on Windows (since moved to a separate repository, not linked here).
+  - The GTA V part reads GTA V decryption keys from the user's own GTA5.exe at run time.
+last_reviewed: 2026-12-18

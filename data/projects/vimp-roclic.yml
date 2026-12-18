@@ -1,0 +1,47 @@
+id: vimp-roclic
+name: VIMP (ROCLIC)
+category: multiplayer
+summary: C++23 dedicated server, console client, Windows launcher and Lua resources for future GTA VI PC roleplay servers, tested only against a simulated game world.
+description: |
+  VIMP (VI Multiplayer Platform) by ROCLIC has a dedicated server over UDP (GameNetworkingSockets), a versioned binary protocol, a console client, a Windows launcher with a server directory, a web panel, one-time invitations, Lua scripting and proximity voice work. A mock game adapter stands in for the game; the website says GTA VI integration is planned for the future official PC version. README and site in Spanish.
+  Not related to VI:MP (VI-MP organisation), VI:MP by SuccessorFX or other "VIMP" projects.
+source: open
+languages: [C++, Python, Lua]
+aliases: [VI Multiplayer Platform]
+links:
+  repo: https://github.com/ROCLIC/VIMP
+  website: https://roclic.github.io/VIMP/
+  forum: https://github.com/ROCLIC/VIMP/discussions
+maturity: prototype
+maturity_note: 0.1.x alpha builds of server, client and launcher with CI tests, but only against its own simulated world; there is no game integration.
+capabilities:
+  player_sync: "no"
+  vehicle_sync: "no"
+  dedicated_server: done
+  server_scripting: partial
+  voice_chat: planned
+  launcher: partial
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "vimp")
+  created: 2026-12-06
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-16
+    type: commit
+    note: Proximity voice, channels and Lua permission fixes (S15 milestones).
+    url: https://github.com/ROCLIC/VIMP/commits/main
+  - date: 2026-12-13
+    type: release
+    note: v0.1.10-alpha (Windows and Linux packages).
+    url: https://github.com/ROCLIC/VIMP/releases/tag/v0.1.10-alpha
+  - date: 2026-12-06
+    type: created
+    note: Repository created; first alpha releases the same day.
+    url: https://github.com/ROCLIC/VIMP
+red_flags:
+  - No license file.
+  - Same name as several unrelated VI:MP / VIMP projects.
+last_reviewed: 2026-12-18

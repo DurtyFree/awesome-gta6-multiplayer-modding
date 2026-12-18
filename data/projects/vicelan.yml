@@ -1,0 +1,40 @@
+id: vicelan
+name: ViceLAN
+category: coop
+summary: Open-source Rust local-network fork of Kerosene Multi on ViceHook; one game hosts a lobby by IP and code (up to 16 players) with no Internet service involved.
+description: |
+  ViceLAN replaces Kerosene Multi's online relay with a TCP server inside the host's game (or a standalone ViceLAN-Server.exe) and adds its own F7 menu and per-player character models. The host's game supplies clock, weather, wanted level and nearby peds and traffic; each player keeps their own missions and story.
+  The README lists position/heading sync at 20 Hz, health, vehicles, held guns and fired rounds; animations are not synced. README in English and French.
+source: open
+license: CC-BY-NC-SA-4.0
+languages: [Rust]
+links:
+  repo: https://github.com/CeDiBuG/ViceLan
+  other:
+    - label: Kerosene Multi (upstream)
+      url: https://github.com/Satanas1275/Kerosene-multiplayer
+maturity: prototype
+maturity_note: All code pushed on 2026-12-11 with tests for menu, protocol and server; a v2.0.0 tag exists but no published release, footage or test report was found.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  combat_sync: partial
+  world_sync: partial
+  dedicated_server: partial
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta vi multiplayer")
+  created: 2026-12-11
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-11
+    type: commit
+    note: ViceLAN menu (host or join by IP and code), LAN-only server, English/French README; last push.
+    url: https://github.com/CeDiBuG/ViceLan/commits/main
+red_flags:
+  - Requires an unofficial PC port of a leaked console build.
+notes: Category follows its upstream Kerosene Multi, which calls itself co-op; ViceLAN itself allows up to 16 players per lobby. GitHub reports the license as NOASSERTION; LICENSE states CC BY-NC-SA 4.0.
+last_reviewed: 2026-12-18

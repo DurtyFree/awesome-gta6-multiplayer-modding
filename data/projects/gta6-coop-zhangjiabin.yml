@@ -1,0 +1,36 @@
+id: gta6-coop-zhangjiabin
+name: GTA VI Co-op (Zhangjiabin12)
+category: coop
+summary: Source-only story-mode co-op experiment for larp + ViceHook; guests join the host over encrypted TCP and appear as a generic ped body in the host's world.
+description: |
+  Two plugins: coop.asi (session, encryption, pose, chat, kick, rally point, F5 panel in Chinese/English) and CoopBody.asi (spawns the remote player's body through ViceHook). The story protagonists cannot be duplicated, so remote players use an ambient ped model. README and docs in Chinese, with a test plan and engine notes.
+source: open
+languages: [Rust, C++]
+links:
+  repo: https://github.com/Zhangjiabin12/gta6-coop
+maturity: prototype
+maturity_note: Per the README status table, only "guest joins and a body appears at the rally point" was verified in game; name tags, despawn and body movement are implemented but untested. No releases.
+capabilities:
+  player_sync: partial
+  dedicated_server: "no"
+  text_chat: partial
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 coop")
+  created: 2026-12-06
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-09
+    type: commit
+    note: Spring-based pose smoothing; references menyoo-dx12. Last push.
+    url: https://github.com/Zhangjiabin12/gta6-coop/commits/main
+  - date: 2026-12-07
+    type: commit
+    note: STATUS.md records what was verified in game.
+    url: https://github.com/Zhangjiabin12/gta6-coop/blob/main/docs/STATUS.md
+red_flags:
+  - No license file (README says MIT for the project's own code).
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

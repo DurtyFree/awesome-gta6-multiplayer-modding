@@ -1,0 +1,43 @@
+id: awc-rpf9-extractor
+name: AWC from RPF9 Extractor & AWC Radio
+category: tooling
+summary: Python tools that find, play and extract AWC audio (music, radio, score) from GTA VI RPF9 archives, plus a radio player for PC and an Android companion app.
+description: |
+  Two programs in one repository. AWC Tool scans audio.rpf for audio containers without the table of contents, writes Opus streams 1:1 (optionally FLAC/WAV/MP3 via FFmpeg) and lists unencrypted archive contents. AWC Radio rebuilds the in-game radio stations, podcasts and score from the user's own audio config, with an Android app fed by locally generated station packs. English and German interface. No game data included.
+source: open
+license: MIT
+languages: [Python, Java]
+aliases: [AWC Tool, AWC Radio]
+links:
+  repo: https://github.com/Albotterin/AWC_from_RPF9_Extractor
+maturity: alpha
+maturity_note: 23 releases from v1.0.0 (2026-11-22) to v2.16.0 (2026-11-29) with Windows builds and an Android APK; audio only, read/export only. Last push 2026-11-30.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-22
+  created_source: https://github.com/Albotterin/AWC_from_RPF9_Extractor
+events:
+  - date: 2026-11-30
+    type: commit
+    note: Menu and loading screen music added to the score and a jukebox playlist (source only, app 1.22).
+    url: https://github.com/Albotterin/AWC_from_RPF9_Extractor/commits/main
+  - date: 2026-11-29
+    type: release
+    note: 'v2.16.0: window for the unencrypted contents of an RPF9 archive; Android app 1.21.'
+    url: https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/tag/v2.16.0
+  - date: 2026-11-22
+    type: release
+    note: First release v1.0.0.
+    url: https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/tag/v1.0.0
+red_flags:
+  - Release assets are prebuilt Windows executables and an Android APK; the APK can download and install its own updates.
+last_reviewed: 2026-12-18

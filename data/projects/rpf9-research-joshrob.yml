@@ -1,0 +1,38 @@
+id: rpf9-research-joshrob
+name: rpf9-research (JoshRob297)
+category: research
+summary: "Measured reverse engineering of the GTA VI (Xbox Series) RPF9 container: header, TOC packing, name recovery, nested containers, with Python tools and Spanish/English docs."
+description: |
+  Every documented number is backed by a command transcript under raw/. Covers the header and table-region geometry, TOC entry packing, name sources and coverage (215,028 named streams, 9.62%, from a full scan), PSIN, ETPF/EDUP index tables, virtual devices and the package content tree. Tools include an RPF9 header reader, a name-recovery scanner, an index merger and a path-to-bytes resolver for the user's own files. The recovered path index is not published; only salted hashes and a small sample are.
+source: open
+license: GPL-3.0
+languages: [Python]
+links:
+  repo: https://github.com/JoshRob297/rpf9-research
+maturity: alpha
+maturity_note: Bilingual docs set with transcripts and tests; one snapshot release (snapshot-2026-11-24, published 2026-12-09). The TOC cipher key is not recovered. Last push 2026-12-09.
+capabilities:
+  native_names: 'no'
+  native_signatures: 'no'
+  documentation: done
+  browser_ui: 'no'
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-21
+  created_source: https://github.com/JoshRob297/rpf9-research
+events:
+  - date: 2026-12-09
+    type: release
+    note: Snapshot release snapshot-2026-11-24 published; docs on TOC packing, virtual devices and the package content tree merged the same day.
+    url: https://github.com/JoshRob297/rpf9-research/releases/tag/snapshot-2026-11-24
+  - date: 2026-11-21
+    type: created
+    note: Repository created.
+    url: https://github.com/JoshRob297/rpf9-research
+red_flags:
+  - Ships the 64-byte headers of the 22 retail archives (1,408 bytes) as test fixtures.
+  - README positions the data as support for PC recompilation and compatibility-layer projects (not linked here).
+last_reviewed: 2026-12-18

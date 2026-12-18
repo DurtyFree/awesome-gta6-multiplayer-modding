@@ -1,0 +1,37 @@
+id: vi-dll-loader
+name: VI-DLL-Loader
+category: scripthook
+summary: Rust winmm.dll proxy that loads mod DLLs from one folder for the GTA VI PC ports, with per-mod toggles in an ini file and a load log.
+description: |
+  The proxy sits next to the port's executable (VIctory, CNF/larp, PengVIn, Mandy/Leonida and their forks), forwards winmm calls to the system DLL and loads each enabled DLL in DLL_Loader/dlls/. config.ini is synchronized on launch and mod ini files are hard-linked into DLL_Loader/configs/. It does not invoke natives or offer a plugin API.
+  The README's test table lists one mod (VI-Ultrawide) on six forks under Arch Linux/Proton.
+source: open
+languages: [Rust]
+links:
+  repo: https://github.com/outcome/VI-DLL-Loader
+maturity: early-alpha
+maturity_note: One release (v0.1.0 on 2026-12-04) and a README test table with one mod (VI-Ultrawide) loading on six port forks; no commits since 2026-12-08.
+capabilities:
+  native_invocation: "no"
+  asi_loading: done
+  plugin_api: "no"
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta vi mod loader")
+events:
+  - date: 2026-12-08
+    type: commit
+    note: README documents installs and test results for VIctory, CNF/larp, PengVIn and Mandy/Leonida.
+    url: https://github.com/outcome/VI-DLL-Loader/commit/a20dd9ecffb5905654a970b3c19d478d786d85e6
+  - date: 2026-12-04
+    type: release
+    note: v0.1.0, first release.
+    url: https://github.com/outcome/VI-DLL-Loader/releases/tag/v0.1.0
+red_flags:
+  - No license file.
+  - Prebuilt unsigned winmm.dll proxy in the release.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

@@ -1,0 +1,38 @@
+id: gta6-native-invoker
+name: gta6-native-invoker (OnlyMoisties / XeMo)
+category: scripthook
+summary: C++ library for PS5 plugins (.prx) that calls GTA VI script natives by 64-bit hash, with a static 6,472-entry handler table for PPSA38500 version 01.002.001.
+description: |
+  The invoker looks up a native's handler in a table built offline from the eboot (the code is execute-only, so it cannot be scanned at runtime) and calls it on the game thread, borrowing a running script thread's context when needed. An example gets the player ped, makes it invincible and reads its position. Names and parameters come from the same author's gta6-native-db (listed separately).
+source: open
+languages: [C++]
+links:
+  repo: https://github.com/OnlyMoisties/gta6-native-invoker
+  other:
+    - label: gta6-native-db (native names and parameters, same author)
+      url: https://github.com/OnlyMoisties/gta6-native-db
+    - label: Cyprus Network + XeMo Discord (general community server, not project-specific)
+      url: https://discord.gg/J7uw733jUc
+maturity: prototype
+maturity_note: Three commits on 2026-11-28 and none since; source and an example, no releases and no documented in-game results. Script-owned natives (for example REQUEST_ANIM_DICT, DELETE_ENTITY) have no effect when called from a plugin.
+capabilities:
+  native_invocation: partial
+  script_threads: "no"
+  plugin_api: "no"
+  native_db: partial
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (owner siblings of OnlyMoisties)
+events:
+  - date: 2026-11-28
+    type: created
+    note: Native invoker published (6,472-entry handler table and example).
+    url: https://github.com/OnlyMoisties/gta6-native-invoker/commit/1236963c9854219c739cea2a1a4281e416170396
+red_flags:
+  - 'No license file (README sets its own terms: credit XeMo, keep derived projects public, no selling).'
+  - Requires a jailbroken PS5 and a .prx plugin loader.
+  - Works only with PPSA38500 version 01.002.001.
+last_reviewed: 2026-12-18

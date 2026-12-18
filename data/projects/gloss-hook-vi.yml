@@ -1,0 +1,41 @@
+id: gloss-hook-vi
+name: Gloss-Hook-VI
+category: scripthook
+summary: C++17 script-hook runtime for GTA VI Xbox build 1.0.2.1 on a PC port, loading .asi plugins through a versioned C ABI; ships a coordinates example and a Chinese ImGui trainer.
+description: |
+  GlossHookVI.dll is loaded into the game process by a port launcher (Leila, not linked). It checks the build fingerprint, discovers .asi plugins in plugins/, and drives start/update/stop callbacks each frame. The SDK header lists 6,829 native descriptions, but only PLAYER_PED_ID and GET_ENTITY_COORDS have callable wrappers. The README and dev notes are in Chinese.
+source: open
+languages: [C++]
+links:
+  repo: https://github.com/GTAVIMod/Gloss-Hook-VI
+maturity: prototype
+maturity_note: Four commits on 2026-12-03 and 2026-12-04, no releases; two callable natives and a sample plugin. Tied to one launcher and build 1.0.2.1.
+capabilities:
+  native_invocation: partial
+  asi_loading: done
+  plugin_api: partial
+  native_db: partial
+  docs: partial
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 hook")
+events:
+  - date: 2026-12-04
+    type: commit
+    note: Adds the GlossTrainer ImGui plugin.
+    url: https://github.com/GTAVIMod/Gloss-Hook-VI/commit/29f9caf4261407b1d3cdb9ea1e01cf7d6a580da9
+  - date: 2026-12-04
+    type: commit
+    note: Basic runtime implementation.
+    url: https://github.com/GTAVIMod/Gloss-Hook-VI/commit/bdafc271984ca0aef0ed3634d750f761bc3d4be9
+  - date: 2026-12-03
+    type: created
+    note: Repository created.
+    url: https://github.com/GTAVIMod/Gloss-Hook-VI/commit/ba930bb8b54ffebe45ec406031c8c187a2e58b62
+red_flags:
+  - No license file.
+  - Built to be loaded by a port launcher (Leila) that bundles it.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

@@ -1,0 +1,43 @@
+id: nmvi
+name: NMVI (Native Menus VI)
+category: framework
+summary: Framework that lets independent GTA VI mods add screens to the game's native shop and phone menus, built on ViceHook and a VISE stream provider, with a C SDK header.
+description: |
+  NMVI's VISE stream provider reads and verifies stock menu resources from the installed game at launch, builds screens from client recipes and adds routes to the shared shop and phone flows. Its runtime finds client .asi exports (NMVI_GetClient, NMVI_GetPhone), coordinates shop sessions and registers phone tiles. Generated game-derived screens are built locally and not distributed.
+  The first client is the same author's Brian's Boatworks & Marina mod. It targets standard VODKA with Xbox build 1.0.2.1 and needs ViceHook and VISE (both listed separately).
+source: open
+languages: [C++]
+aliases: [Native Menus VI]
+links:
+  repo: https://github.com/sjackp/nmvi
+  docs: https://github.com/sjackp/nmvi/blob/main/sdk/nmvi.h
+maturity: early-alpha
+maturity_note: Created 2026-12-17 with three releases the same day (up to v0.2.0); per the README and release notes, one client mod (Marina) was tested in game with VISE 0.7.1 and ViceHook 0.14.x. Very new, one client, custom prop loading untested.
+capabilities:
+  native_invocation: "no"
+  asi_loading: "no"
+  plugin_api: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta vi")
+events:
+  - date: 2026-12-17
+    type: release
+    note: v0.2.0 adds VISE 0.7.1 add-on .ztyp handling and moves to semantic versions.
+    url: https://github.com/sjackp/nmvi/releases/tag/v0.2.0
+  - date: 2026-12-17
+    type: release
+    note: build-1794606036.1 supports ViceHook 0.3.2 and newer; Marina shop and phone app checked live on ViceHook 0.14.0.
+    url: https://github.com/sjackp/nmvi/releases/tag/build-1794606036.1
+  - date: 2026-12-17
+    type: release
+    note: First release (drop-in zip for VISE 0.6.0 and ViceHook 0.3.2).
+    url: https://github.com/sjackp/nmvi/releases/tag/build-1794606036
+red_flags:
+  - 'No open-source license: the LICENSE file reserves all rights to the original code (third-party parts keep their licenses).'
+  - Replaces VISE's stream provider (plugins/vise-vfs.asi); a VISE update can restore the stock one.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

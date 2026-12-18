@@ -1,0 +1,40 @@
+id: rage9-re
+name: rage9-re
+category: tooling
+summary: Rust and Python decoder for GTA VI script.rpf (PSIN/PSO script data to XML/JSON) and anim.rpf (crAnimation channels) with glTF 2.0 clip export.
+description: |
+  Carves and stitches the zlib streams of nested RPF9 containers, parses PSIN (PSO v122) containers and rebuilds the binary-XML script-data DOM and object graph. For animations it parses crClipDictionary to crAnimSequence, decodes the observed channel classes and exports clips as .glb. Format notes in docs/SCRIPT_FORMAT.md and docs/ANIM_FORMAT.md; tests use synthetic data. No game code or data included.
+source: open
+license: MIT OR Apache-2.0
+languages: [Rust, Python]
+links:
+  repo: https://github.com/Ahmet-Dedeler/rage9-re
+  other:
+    - label: Author's Discord server (shared with bcpack-rs)
+      url: https://discord.gg/CjcDBg3nf
+maturity: early-alpha
+maturity_note: README reports all 1,012 script files parse; animation export works but the skeleton is only partly mapped, about 1% of frame steps jump and not every clip dictionary has been checked. 9 commits, no releases, no push since 2026-11-24.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: 'no'
+  asset_export: partial
+  asset_import: 'no'
+  public_release: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-21
+  created_source: https://github.com/Ahmet-Dedeler/rage9-re
+events:
+  - date: 2026-11-23
+    type: commit
+    note: Fixed parser bounds, glTF 2.0 export, CLI and Python parity bugs.
+    url: https://github.com/Ahmet-Dedeler/rage9-re/commits/master
+  - date: 2026-11-21
+    type: created
+    note: Repository created.
+    url: https://github.com/Ahmet-Dedeler/rage9-re
+red_flags: []
+last_reviewed: 2026-12-18

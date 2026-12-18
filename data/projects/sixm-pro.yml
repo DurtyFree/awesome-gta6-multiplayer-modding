@@ -1,0 +1,46 @@
+id: sixm-pro
+name: SixM Pro
+category: multiplayer
+summary: Chinese-language client launcher and laptop server console around a modified SixM core (sixm.dll / sixm-server.exe) for 2-3 player sessions on the larp and VODKA runners.
+description: |
+  SixM Pro (kxbqn03, commits as zzqwudi) has two Rust apps: a client that injects the core, isolates online saves from single-player saves and discovers rooms over LAN/EasyTier, and a server console for hosting on a laptop (player management, weather/time/police sync, frpc tunnelling, "green" server pack export). The README describes changes to the core: vehicle handover fixes, long teleports, wider sync range and police sync.
+  Release notes say v1.5.0 is based on upstream SixM build 191 (p11.196). That build and protocol numbering matches traidy2222/sixm (now FasterMP), but the repository does not name its upstream.
+source: mixed
+languages: [Rust]
+links:
+  repo: https://github.com/kxbqn03/sixm-pro
+maturity: prototype
+maturity_note: Frequent releases (v1.3.3 to v1.5.1, 2026-12-13 to 2026-12-17) with single-digit download counts; no footage or test reports. Gameplay depends on the modified SixM core.
+capabilities:
+  player_sync: unknown
+  vehicle_sync: unknown
+  world_sync: partial
+  dedicated_server: done
+  launcher: done
+  server_browser: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "sixm")
+  created: 2026-12-13
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-17
+    type: release
+    note: v1.5.1 with smooth weather transitions.
+    url: https://github.com/kxbqn03/sixm-pro/releases/tag/v1.5.1
+  - date: 2026-12-16
+    type: release
+    note: v1.5.0, core updated to upstream SixM build 191 (p11.196).
+    url: https://github.com/kxbqn03/sixm-pro/releases/tag/v1.5.0
+  - date: 2026-12-13
+    type: release
+    note: v1.3.3 to v1.4.3 released on the repository's first day.
+    url: https://github.com/kxbqn03/sixm-pro/releases
+red_flags:
+  - The modified sixm.dll and sixm-server.exe ship only as release binaries; their source is not in the repository, although the likely upstream (FasterMP) is GPL-3.0.
+  - No license file.
+  - Client and server-console executables self-update from the repository's releases.
+  - Same name as several unrelated 'SixM' projects.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

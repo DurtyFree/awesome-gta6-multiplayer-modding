@@ -1,0 +1,36 @@
+id: gtavi-classes
+name: GTAVI-Classes (RAGEngineer)
+category: research
+summary: Header-only C++ class layouts, ECS components, pools and offsets for GTA VI / RAGE 9 (peds, vehicles, players, network, script, VFX, world).
+description: |
+  Reversed class layouts with offset constants and small accessor helpers, grouped into entity, modelinfo, network, object, ped, player, rage, script, vehicle, vfx, weapon and world headers. Sibling of the same author's GTAVI-Native-Database; open to contributions.
+source: open
+languages: [C++]
+links:
+  repo: https://github.com/RAGEngineer/GTAVI-Classes
+maturity: early-alpha
+maturity_note: About 70 headers added in 6 commits between 2026-12-03 and 2026-12-07; offsets claimed verified but the target build is not stated. No releases or docs beyond the README.
+capabilities:
+  native_names: 'no'
+  native_signatures: 'no'
+  documentation: partial
+  browser_ui: 'no'
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (RAGEngineer GitHub account, sibling of GTAVI-Native-Database)
+  created: 2026-12-03
+  created_source: https://github.com/RAGEngineer/GTAVI-Classes
+events:
+  - date: 2026-12-07
+    type: commit
+    note: Added VFX classes (CCoronas, CPuddles, CVfxWheel) and updated CWeather, CTimeCycle and CVehicle.
+    url: https://github.com/RAGEngineer/GTAVI-Classes/commits/main
+  - date: 2026-12-03
+    type: created
+    note: Initial commit of the headers.
+    url: https://github.com/RAGEngineer/GTAVI-Classes
+red_flags:
+  - No license file.
+last_reviewed: 2026-12-18

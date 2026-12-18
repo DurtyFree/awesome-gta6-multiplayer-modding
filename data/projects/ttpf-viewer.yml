@@ -1,0 +1,43 @@
+id: ttpf-viewer
+name: TTPF Viewer
+category: tooling
+summary: Rust desktop viewer and extractor for GTA VI .ttpf texture archives (Xbox Series and PS5) with BCPack decoding, HDR and cubemap previews, PNG/DDS export.
+description: |
+  egui app plus CLI (extract, extract-folder, panorama, list). Detects Xbox RDS5 and PS5 ETPF layouts, decodes BC1-BC7, BC6H HDR and uncompressed formats, shows cube maps in 3D and exports PNG, DDS with mips, or 360° panoramas. Vendors a third-party Xbox BCPack decoder and table; credits SixNG, bcpack-rs, Percy6Stars/PercyStar and GTA6-Asset-Info for format research.
+source: open
+license: MIT
+languages: [Rust]
+links:
+  repo: https://github.com/paryzius/ttpf-viewer
+maturity: alpha
+maturity_note: Six releases v0.1.0-v0.6.0 (2026-11-20 to 2026-11-27) with a Windows build; v0.6.0 added PS5 archives and Xbox BCPack decoding. Read/export only. No push since 2026-11-27.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-20
+  created_source: https://github.com/paryzius/ttpf-viewer
+events:
+  - date: 2026-11-27
+    type: release
+    note: 'v0.6.0: PS5 archive support and Xbox BCPack decoding.'
+    url: https://github.com/paryzius/ttpf-viewer/releases/tag/v0.6.0
+  - date: 2026-11-21
+    type: release
+    note: v0.2.0 to v0.5.0 released the same day.
+    url: https://github.com/paryzius/ttpf-viewer/releases/tag/v0.5.0
+  - date: 2026-11-20
+    type: release
+    note: First release v0.1.0.
+    url: https://github.com/paryzius/ttpf-viewer/releases/tag/v0.1.0
+red_flags:
+  - Release asset is a prebuilt Windows executable.
+  - Source is MIT, but the combined executable is GPL-3.0-only and the vendored BCPack table data is excluded from its upstream source license.
+last_reviewed: 2026-12-18

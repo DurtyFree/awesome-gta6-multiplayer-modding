@@ -1,0 +1,48 @@
+id: gta6coop-lishuting
+name: GTA6Coop (LiShuting-awa)
+category: multiplayer
+summary: ViceHook ASI client, Node.js UDP relay server, web dashboard and WPF launcher that let players on one server see each other in GTA VI on the LARP compatibility layer.
+description: |
+  GTA6Coop (README in Chinese, with an English version) has an in-game server browser (F7), position/heading sync at 20 Hz, walk/run animation sync, remote players' vehicles and a visual-only copy of held weapons (v1.1). The Node.js relay forwards state between players without authoritative simulation (default up to 8 players), and a read-only web dashboard shows players, tracks and traffic. A launcher adds LAN discovery and per-character save backups.
+  Missions, story and save sync are explicitly out of scope. The plugin refuses to load on anything other than the Xbox Series v1.0.2.1 executable.
+source: open
+license: MIT
+languages: [C++, JavaScript, C#]
+links:
+  repo: https://github.com/LiShuting-awa/GTA6Coop
+  docs: https://github.com/LiShuting-awa/GTA6Coop/blob/master/README.en.md
+maturity: prototype
+maturity_note: Version 1.2.0 per the changelog with screenshots of the in-game server browser, HUD and dashboard, but no footage of two players together and no GitHub releases; clients get a zip from the server host.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  combat_sync: "no"
+  dedicated_server: done
+  server_browser: done
+  launcher: done
+  anti_cheat: "no"
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 coop" --sort stars)
+  created: 2026-12-10
+  created_source: GitHub repository creation date; changelog 1.0.0 dated 2026-12-10
+events:
+  - date: 2026-12-13
+    type: commit
+    note: Native WPF + WebView2 launcher replaces the Node SEA executable.
+    url: https://github.com/LiShuting-awa/GTA6Coop/commits/master
+  - date: 2026-12-11
+    type: other
+    note: Changelog version 1.2.0.
+    url: https://github.com/LiShuting-awa/GTA6Coop/blob/master/CHANGELOG.md
+  - date: 2026-12-10
+    type: created
+    note: Repository created; changelog versions 1.0.0 and 1.1.0.
+    url: https://github.com/LiShuting-awa/GTA6Coop
+red_flags:
+  - Repository contains prebuilt ViceHook.dll and ViceMenu.asi binaries (vendored from ViceHook, MIT).
+  - No GitHub releases; the client zip is passed around by server hosts.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

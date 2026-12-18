@@ -1,0 +1,57 @@
+id: audacity6
+name: Audacity6
+category: framework
+summary: GTA VI Rust scripting SDK and a6modloader mod loader with a documentation site listing 6,829 natives, JOAAT hashes and voice names; runs on ViceHook-compatible hooks.
+description: |
+  The documentation site covers a Rust SDK (audacity6-sdk) for .asi plugins and a6modloader packages (mod.toml manifests, hot reload on Insert, fault isolation), a searchable native reference (6,829 natives in 55 namespaces), a JOAAT hash dictionary, voice identifiers, offsets for Xbox Series build 1.0.2.1, and llms.txt files for AI coding agents. The loader and SDK crates are in the separate Audacity-6-Modloader repository (GPL-3.0-or-later; v1.0.0 on 2026-12-11).
+  The docs also describe FiveM-style "OneSync" multiplayer server scripting; the networking crate it names (audacity6-net) is not in the public repositories. The same group publishes a launcher that installs a port build (not linked).
+source: mixed
+license: MIT
+languages: [Rust]
+links:
+  repo: https://github.com/Audacity6L/Audacity-6-Modloader
+  website: https://audacity6io.github.io/Audacity-6-Docs/
+  discord: https://discord.gg/USJFxrpCM4
+  docs: https://audacity6io.github.io/Audacity-6-Docs/
+  other:
+    - label: Documentation repository
+      url: https://github.com/Audacity6io/Audacity-6-Docs
+maturity: prototype
+maturity_note: 'Mod loader v1.0.0 (2026-12-11) is labelled "Phase 1": implemented but not yet verified in game across builds. Docs repo has three commits (2026-12-14 to 2026-12-15). Multiplayer features are documented only; no public server code.'
+capabilities:
+  native_invocation: partial
+  asi_loading: partial
+  plugin_api: partial
+  hot_reload: partial
+  native_db: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 natives")
+  created: 2026-12-06
+  created_source: Discord server creation date (guild id snowflake of discord.gg/USJFxrpCM4)
+events:
+  - date: 2026-12-15
+    type: commit
+    note: Docs add about 96,000 carved hashes and RPF name-carving tools.
+    url: https://github.com/Audacity6io/Audacity-6-Docs/commit/68880b2f62e783f628c095730ebdcd3f84ce67c2
+  - date: 2026-12-14
+    type: website
+    note: Documentation site published (v1.0.0 of the docs repository).
+    url: https://github.com/Audacity6io/Audacity-6-Docs/releases/tag/v1.0.0
+  - date: 2026-12-11
+    type: release
+    note: a6modloader v1.0.0 with a hello_mod example package.
+    url: https://github.com/Audacity6L/Audacity-6-Modloader/releases/tag/v1.0.0
+  - date: 2026-12-06
+    type: discord
+    note: Audacity 6 Discord server created (4 members on 2026-12-18).
+    url: https://discord.gg/USJFxrpCM4
+red_flags:
+  - The project's launcher downloads and installs a port build of the game (not linked here).
+  - Documented multiplayer server crates are not in the public repositories.
+  - Prebuilt unsigned loader DLL in the mod loader release.
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

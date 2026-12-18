@@ -1,0 +1,44 @@
+id: bcpack-rs
+name: bcpack-rs
+category: tooling
+summary: Rust crate, CLI and Python reference decoder for Xbox Series BCPack (MDU rANS) textures as used in GTA VI TTPF stores; exports BC1-BC7 to DDS/PNG.
+description: |
+  Clean-room decoder for BCPack, the entropy codec of the Xbox Series X|S Media Decompression Unit, with a written spec (docs/BCPACK_SPEC.md). The rANS layer uses Microsoft's public silicon-rans tables; block reconstruction covers BC1, BC3, BC4, BC5, BC6H and BC7 using bundled fitted tables. The CLI exports textures from .ttpf pools to DDS (all mips, arrays, cubemaps) or PNG previews. Used as a dependency by other GTA VI tools such as 6to5m and in ttpf-viewer's tests. No game data in the repository.
+source: open
+license: MIT OR Apache-2.0
+languages: [Rust, Python]
+links:
+  repo: https://github.com/Ahmet-Dedeler/bcpack-rs
+  other:
+    - label: Author's Discord server (shared with rage9-re)
+      url: https://discord.gg/CjcDBg3nf
+maturity: alpha
+maturity_note: README reports byte-exact agreement with independent SDK output on 392 reference chunks and 22 full textures across all six formats; unknown table entries are refused rather than guessed. No tagged releases (build from source). Last push 2026-12-05.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: 'no'
+  asset_export: done
+  asset_import: 'no'
+  public_release: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-21
+  created_source: https://github.com/Ahmet-Dedeler/bcpack-rs
+events:
+  - date: 2026-12-05
+    type: commit
+    note: Merged PR #15 fixing BCPack decoding validation.
+    url: https://github.com/Ahmet-Dedeler/bcpack-rs/pull/15
+  - date: 2026-12-02
+    type: commit
+    note: Fixed RDS5 table termination and documented pixel precision.
+    url: https://github.com/Ahmet-Dedeler/bcpack-rs/commits/master
+  - date: 2026-11-21
+    type: created
+    note: Repository created.
+    url: https://github.com/Ahmet-Dedeler/bcpack-rs
+red_flags: []
+last_reviewed: 2026-12-18

@@ -1,0 +1,61 @@
+id: kerosene-multiplayer
+name: Kerosene Multi
+category: coop
+summary: Open-source Rust free-roam co-op addon for the Kerosene menu on ViceHook; lobby players see each other via third-party ROCKNITE relay nodes, host owns clock, weather, police.
+description: |
+  Kerosene Multi (Multi.asi) is an addon page in Kerosene's menu. Players create a private lobby (6-character code) or a public one listed for everyone; packets go through the ROCKNITE online-services relay nodes, so nobody hosts a server. The lobby creator's game owns clock, weather and wanted level; each player keeps their own story.
+  The README lists position sync at 20 Hz, character model and outfit sync, shared cars with passengers (1.2.0) and puppets of the host's nearby peds and traffic. Weapons and damage are not synced yet.
+  Separate from Kerosene itself (tracked as kerosene). ViceLAN (CeDiBuG) is a LAN fork of it.
+source: open
+license: CC-BY-NC-SA-4.0
+languages: [Rust, C++]
+aliases: [Kerosene Multiplayer, Multi.asi]
+links:
+  repo: https://github.com/Satanas1275/Kerosene-multiplayer
+  other:
+    - label: ViceLAN (LAN fork)
+      url: https://github.com/CeDiBuG/ViceLan
+maturity: prototype
+maturity_note: Five releases (1.0.0 to 1.2.0, about 820 downloads by 2026-12-18), but the 1.2.0 notes say it was tested with one game and a bot; a second human client and extended driving still need in-game verification.
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  combat_sync: "no"
+  world_sync: partial
+  dedicated_server: "no"
+  server_browser: partial
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (forks and derivatives of tracked Kerosene)
+  created: 2026-12-07
+  created_source: GitHub repository creation date
+events:
+  - date: 2026-12-17
+    type: commit
+    note: Street replication fixes (removed faulting vehicle queries, deferred deletion checks).
+    url: https://github.com/Satanas1275/Kerosene-multiplayer/commits/main
+  - date: 2026-12-16
+    type: release
+    note: 1.2.0 with shared cars for passengers and character/outfit sync.
+    url: https://github.com/Satanas1275/Kerosene-multiplayer/releases/tag/1.2.0
+  - date: 2026-12-13
+    type: release
+    note: 1.1.1 released.
+    url: https://github.com/Satanas1275/Kerosene-multiplayer/releases/tag/1.1.1
+  - date: 2026-12-09
+    type: release
+    note: 1.0.0, 1.0.1 and 1.1.0 released.
+    url: https://github.com/Satanas1275/Kerosene-multiplayer/releases/tag/1.1.0
+  - date: 2026-12-07
+    type: created
+    note: Repository created.
+    url: https://github.com/Satanas1275/Kerosene-multiplayer
+red_flags:
+  - Depends on a third-party relay service (ROCKNITE nodes); players without an account are placed in the node's anonymous "crack" lobby class.
+  - Release zips ship a prebuilt ASI binary.
+  - Requires an unofficial PC port of a leaked console build.
+notes: GitHub reports the license as NOASSERTION; the LICENSE file and README state CC BY-NC-SA 4.0.
+last_reviewed: 2026-12-18

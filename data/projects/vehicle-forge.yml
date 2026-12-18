@@ -1,0 +1,41 @@
+id: vehicle-forge
+name: Vehicle Forge
+category: tooling
+summary: Vehicle add-on SDK for GTA VI that imports GLB/glTF cars, edits components and handling, and compiles native add-on packages
+  from the user's own game data.
+description: |
+  PySide6 editor with a Rust/C++ native helper and an integrated SixNG-derived resource reader that reads startup XML from the user's own common.rpf and executable (Windows x64, title build 1.0.2.1). Includes an original training model (Kestrel). The in-game spawn menu comes from the companion Vise Forge, an MIT fork of VISE.
+source: open
+license: GPL-3.0
+languages:
+- Python
+- Rust
+- C++
+links:
+  repo: https://github.com/zexrox/vehicle-forge
+  other:
+  - label: Vise Forge (companion VISE fork with the in-game add-on menu)
+    url: https://github.com/zexrox/vise-forge
+maturity: early-alpha
+maturity_note: Source-only developer preview (v0.1.0-dev.1). README reports native registration, spawning and driving of the
+  sample vehicle on one validated PC compatibility-layer configuration; other hosts experimental.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: partial
+  asset_export: 'no'
+  asset_import: partial
+  public_release: 'no'
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 sdk")
+events:
+- date: 2026-12-17
+  type: created
+  note: Repository and companion Vise Forge fork published; 51 commits by 2026-12-18.
+  url: https://github.com/zexrox/vehicle-forge
+red_flags:
+- No binary releases; native components must be built locally with external inputs.
+- Only validated on the Xbox build run on PC through a compatibility layer.
+last_reviewed: 2026-12-18

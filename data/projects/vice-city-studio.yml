@@ -1,0 +1,45 @@
+id: vice-city-studio
+name: Vice City Studio
+category: tooling
+summary: 'All-in-one Windows modding app for GTA VI (Xbox build on PC): vehicle, part, character, outfit, map, menu and lighting
+  editors, archive browser, mod manager and save editor.'
+description: |
+  WinUI 3 app with a Rust model backend, a C++ mod loader that also runs Lua scripts, and plugin support. Bundles a modified vicerpf for archives and a modified copy of Save Garage's engine for its save editor. Mods live in their own folder; the loader adds winmm.dll to the game folder and disables the archive signature check in memory while the game runs. States it contains no game files or keys.
+source: open
+license: GPL-3.0
+languages:
+- C#
+- Rust
+- C++
+- Python
+links:
+  repo: https://github.com/DVS-code/Vice-City-Studio
+maturity: early-alpha
+maturity_note: Seven releases in three days (v0.1.0 to v0.5.1, 2026-12-13 to 2026-12-15); README calls it an early version.
+  Feature claims are broad and unverified; requires the Xbox build run on PC through compatibility layers.
+capabilities:
+  archive_read: done
+  archive_write: partial
+  asset_view: done
+  asset_export: done
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 modding")
+events:
+- date: 2026-12-15
+  type: release
+  note: 'v0.5.1: menu and folder migration hotfix.'
+  url: https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.5.1
+- date: 2026-12-13
+  type: release
+  note: 'v0.1.0: first release.'
+  url: https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.1.0
+red_flags:
+- Installer is unsigned; README tells users to bypass the Windows SmartScreen warning.
+- PS5 save editing sends the save file and PSN account ID to a third-party online service (GarlicSaves).
+- Mod loader disables the game's archive signature check in memory; README says story mode only.
+- Mods can include scripts and buttons that start external programs.
+last_reviewed: 2026-12-18

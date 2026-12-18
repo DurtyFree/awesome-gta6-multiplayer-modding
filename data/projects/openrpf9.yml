@@ -1,0 +1,38 @@
+id: openrpf9
+name: OpenRPF9
+category: tooling
+summary: Lightweight C# WinForms tool for inspecting GTA VI RPF9 archives by carving unencrypted zlib streams, with hex/text preview, export and a TTPF texture view.
+description: |
+  Bypasses the encrypted RPF9 table of contents: checks the header magic, scans aligned offsets for compressed payloads, inflates them and tags each stream as text or binary. Streams can be previewed and exported one by one or in bulk; TTPF texture files can be opened and viewed. Credited by 6to5m for its stream-carving approach.
+source: open
+license: MIT
+languages: [C#]
+links:
+  repo: https://github.com/shrewbrewsh/OpenRPF9
+maturity: early-alpha
+maturity_note: Two releases (ORPF-v0.1 on 2026-11-21, ORPF-v1.1 on 2026-11-23) with a Windows build; works without file names since the TOC is not decrypted. 7 commits, no push since 2026-11-23.
+capabilities:
+  archive_read: partial
+  archive_write: 'no'
+  asset_view: partial
+  asset_export: partial
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (credited in 6to5m README)
+  created: 2026-11-21
+  created_source: https://github.com/shrewbrewsh/OpenRPF9
+events:
+  - date: 2026-11-23
+    type: release
+    note: ORPF-v1.1 released.
+    url: https://github.com/shrewbrewsh/OpenRPF9/releases/tag/ORPF-v1.1
+  - date: 2026-11-21
+    type: release
+    note: First release ORPF-v0.1.
+    url: https://github.com/shrewbrewsh/OpenRPF9/releases/tag/ORPF-v0.1
+red_flags:
+  - Release asset is a prebuilt Windows executable.
+last_reviewed: 2026-12-18

@@ -1,0 +1,39 @@
+id: miragemp
+name: MirageMP
+category: multiplayer
+summary: Announced closed-source GTA VI multiplayer and roleplay platform claiming 1,000+ player worlds at 60 Hz; not playable, no in-game client yet.
+description: |
+  Known only from its gta-hub.org project page (published 2026-12-08 by "Crest"). It describes a C++20 dedicated server with spatial replication, server-authoritative anti-cheat, a roleplay medical system, sandboxed TypeScript and Luau resources with hot-reload, a DX12 Chromium UI and signed asset streaming, and says these are verified only in automated suites; in-game client integration is the next milestone.
+  The page lists hexm.net (tracked as hexm) as its "companion portal"; hexm.net's front page did not mention MirageMP on 2026-12-18.
+source: closed
+languages: [C++, TypeScript, Luau]
+links:
+  website: https://gta-hub.org/projects/miragemp
+  other:
+    - label: Listed companion portal (hexm.net)
+      url: https://hexm.net/
+maturity: concept
+maturity_note: Announcement page only, marked "Not playable yet"; no code, build, screenshots or footage. Player-count claims rest on simulated players.
+capabilities:
+  player_sync: planned
+  dedicated_server: planned
+  server_scripting: planned
+  client_scripting: planned
+  custom_assets: planned
+  anti_cheat: planned
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (web search, gta-hub.org)
+  created: 2026-12-08
+  created_source: gta-hub.org project page publication date
+events:
+  - date: 2026-12-08
+    type: announcement
+    note: '"Introducing MirageMP" announcement on gta-hub.org.'
+    url: https://gta-hub.org/projects/miragemp
+red_flags:
+  - Closed source with no code, build or footage behind the claims.
+  - Claims of 1,000-2,000 players per world are based on simulated players only.
+  - Anonymous author (handle only).
+last_reviewed: 2026-12-18

@@ -1,0 +1,52 @@
+id: vicerpf-modloader
+name: vicerpf-modloader (vicerpf_mods)
+category: scripthook
+summary: Open-source mod loader DLL for the GTA VI Xbox-build PC ports that makes the game open archives rebuilt by vicerpf in place of its own, without changing the game install.
+description: |
+  vicerpf_mods.dll is loaded by the port as a mod and redirects the game's archive and texture-store opens (CreateFileW, CreateFile2) to rebuilt copies under mods\rpf, logging opens and reads. It patches the archive signature check in memory unless every rebuilt archive keeps its signature (since v0.2.0 of the loader code).
+  It was split out of vicerpf (listed separately, same author as ViceHook) on 2026-12-16 with its history; vicerpf 0.3.0 to 0.3.4 shipped it next to vicerpf.exe. It works under VIctory and its forks, darner, and larp and its forks (VODKA among them). It does not invoke natives or load other plugins.
+source: open
+license: MIT
+languages: [C++]
+aliases: [vicerpf_mods]
+links:
+  repo: https://github.com/0x000NULL/vicerpf-modloader
+  other:
+    - label: vicerpf (archive tool that builds the archives it loads)
+      url: https://github.com/0x000NULL/vicerpf
+maturity: alpha
+maturity_note: Two standalone releases (v0.1.0, v0.1.1) with SHA-256 files and build attestations, a CI harness, and README-documented in-game launches under VIctory (2026-12-01 to 2026-12-02) where rebuilt archives were read and modified texts and textures appeared. Narrow scope (archive redirection), Xbox build 1.0.2.1 only.
+capabilities:
+  native_invocation: "no"
+  asi_loading: "no"
+  plugin_api: "no"
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (owner siblings of 0x000NULL)
+  created: 2026-12-01
+  created_source: https://github.com/0x000NULL/vicerpf-modloader/commit/8542da66b4b867b4576b2e9e9826c64d2b4a40ad
+events:
+  - date: 2026-12-17
+    type: release
+    note: v0.1.1 leaves the archive signature check on when every rebuilt archive keeps its signature and logs other loaders.
+    url: https://github.com/0x000NULL/vicerpf-modloader/releases/tag/v0.1.1
+  - date: 2026-12-16
+    type: release
+    note: v0.1.0, first release as a separate repository.
+    url: https://github.com/0x000NULL/vicerpf-modloader/releases/tag/v0.1.0
+  - date: 2026-12-16
+    type: created
+    note: Split out of vicerpf into its own repository, with history.
+    url: https://github.com/0x000NULL/vicerpf-modloader
+  - date: 2026-12-01
+    type: commit
+    note: First loader commit (then inside vicerpf); a rebuilt common.rpf was loaded in game the same day per the README.
+    url: https://github.com/0x000NULL/vicerpf-modloader/commit/8542da66b4b867b4576b2e9e9826c64d2b4a40ad
+red_flags:
+  - Turns off the game's archive signature check in memory unless all rebuilt archives keep their signatures.
+  - Prebuilt unsigned DLL (with SHA-256 file and GitHub build attestation).
+  - Requires an unofficial PC port of a leaked console build.
+last_reviewed: 2026-12-18

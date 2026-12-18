@@ -1,0 +1,39 @@
+id: viceviewervi
+name: Vice Viewer VI
+category: tooling
+summary: Read-only Windows explorer for GTA VI PS5 RPF9 archives with in-file search, texture, model, audio and data-record viewers, and decoded or raw extraction.
+description: |
+  C# (.NET 8) desktop app with a command line for search, extraction and data-record export. Reads archives in place from a PS5 game folder or a ZArchive (.zar) file and never writes to them. Ships no keys: it locates them in the user's own decrypted eboot.bin (checked on 01.002.001, 01.002.002 and 01.003.000). About 1.9 million built-in file names, most from the OpenVI-CE strings database (not covered by the repository's MIT license).
+source: open
+license: MIT
+languages:
+- C#
+links:
+  repo: https://github.com/rpfexplorer/ViceViewerVI
+maturity: alpha
+maturity_note: Two releases (v0.1.0 on 2026-11-27, v0.2.0 on 2026-12-17); browsing, search, texture/model/audio previews and
+  extraction work per README; no write support, no skeletons, terrain and video have no viewer yet. Requires a decrypted
+  PS5 eboot.bin.
+capabilities:
+  archive_read: done
+  archive_write: 'no'
+  asset_view: done
+  asset_export: done
+  asset_import: 'no'
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering cross-reference)
+events:
+- date: 2026-12-17
+  type: release
+  note: 'v0.2.0: in-file search, fxdb shader databases, texture packs (ttdb), models with textures, data-record export; release exe built on GitHub Actions.'
+  url: https://github.com/rpfexplorer/ViceViewerVI/releases/tag/v0.2.0
+- date: 2026-11-27
+  type: release
+  note: 'v0.1.0: first release (single Windows exe).'
+  url: https://github.com/rpfexplorer/ViceViewerVI/releases/tag/v0.1.0
+red_flags:
+- Built-in name list comes from a third-party database marked "all rights reserved", outside the MIT license.
+last_reviewed: 2026-12-18

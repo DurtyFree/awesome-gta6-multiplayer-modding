@@ -1,0 +1,40 @@
+id: rpf9-research-sentinel
+name: 0x52504639 RPF9 research (SentinelInteractive)
+category: research
+summary: RPF9 and TTPF format research for GTA VI with graded per-type format documentation, coverage tables and aggregate catalogues; no assets, keys or names.
+description: |
+  Documentation set covering the RPF9 container header and record tables, RDS5/ETPF texture stores, the BCPack entropy layer, placement resources, localisation tables (counted, not dumped) and every resource type with per-field confidence and coverage grades. Aggregate numbers are in data/counts.md and data/catalog-summary.json. Documents what the table cipher is not; publishes no keys or key material. A weekly workflow validates and dates the snapshot.
+source: open
+license: MIT
+languages: [Python, PowerShell]
+links:
+  repo: https://github.com/SentinelInteractive/0x52504639
+maturity: alpha
+maturity_note: Extensive graded format docs (over 40 resource-type reports) and machine-readable summary counts; TOC cipher key, BCPack surfaces and animation clips listed as open. Last content commit 2026-12-07; later pushes are automated snapshot checks.
+capabilities:
+  native_names: 'no'
+  native_signatures: 'no'
+  documentation: done
+  browser_ui: 'no'
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-18
+  first_seen_via: discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering)
+  created: 2026-11-21
+  created_source: https://github.com/SentinelInteractive/0x52504639
+events:
+  - date: 2026-12-07
+    type: commit
+    note: Published renderer-in-flight-wait.md; weekly automated snapshot checks continue (latest 2026-12-14).
+    url: https://github.com/SentinelInteractive/0x52504639/commits/main
+  - date: 2026-11-26
+    type: commit
+    note: Added the complete graded format documentation set and material parameter identifier table.
+    url: https://github.com/SentinelInteractive/0x52504639/blob/main/docs/formats/README.md
+  - date: 2026-11-21
+    type: created
+    note: Repository created.
+    url: https://github.com/SentinelInteractive/0x52504639
+red_flags: []
+last_reviewed: 2026-12-18
