@@ -23,15 +23,15 @@ Not related to the "Americas Launcher" port launcher.
 | Server list | <https://americasm.tech/servers> |
 | Created | 2026-12-08 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 209 stars · 🍴 9 forks · 👀 0 watchers · 30 open issues · state `ok` · latest release `v3.6.0` (2026-12-17)
-- Discord: 73 members, 32 online (server “AmericasM”, server created 2026-12-14)
+- GitHub: ⭐ 216 stars · 🍴 11 forks · 👀 0 watchers · 13 open issues · state `ok` · latest release `v4.0.1` (2026-12-20)
+- Discord: 111 members, 42 online (server “AmericasM”, server created 2026-12-14)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -42,6 +42,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 216 | 11 | 0 | 111 | 42 |  |  |
 | 2026-12-17 | 209 | 9 | 0 | 73 | 32 |  |  |
 | 2026-12-16 | 201 | 9 | 0 | 59 | 33 |  |  |
 

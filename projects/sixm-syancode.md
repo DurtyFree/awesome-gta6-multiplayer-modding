@@ -24,7 +24,7 @@ The launcher can download and compile VIctory or a fork on the user's PC. Unrela
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 0 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.5.15` (2026-12-04)
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 0 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 0 | 1 | 0 |  |  |  |  |
 

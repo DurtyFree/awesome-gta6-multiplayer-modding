@@ -27,9 +27,9 @@ The launcher repository is GPL-3.0; the server kit repository holds docs and exa
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 5 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.7.7` (2026-12-14)
+- GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.7.7` (2026-12-14)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -40,6 +40,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |
 | 2026-12-17 | 5 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 5 | 0 | 0 |  |  |  |  |
 

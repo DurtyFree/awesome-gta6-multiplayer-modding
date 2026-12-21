@@ -21,14 +21,14 @@ By the author of ViceHook. Also available as a Rust crate, Python module and MCP
 | vicerpf-modloader (mod loader split out of vicerpf) | <https://github.com/0x000NULL/vicerpf-modloader> |
 | Created | 2026-12-01 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 22 stars · 🍴 5 forks · 👀 0 watchers · 8 open issues · state `ok` · latest release `v0.4.0` (2026-12-17)
+- GitHub: ⭐ 34 stars · 🍴 7 forks · 👀 0 watchers · 6 open issues · state `ok` · latest release `v0.9.0` (2026-12-21)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 34 | 7 | 0 |  |  |  |  |
 | 2026-12-17 | 22 | 5 | 0 |  |  |  |  |
 | 2026-12-16 | 16 | 5 | 0 |  |  |  |  |
 

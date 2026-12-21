@@ -24,7 +24,7 @@ It is unclear whether both belong to the same team.
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - Website: `up` (HTTP 200)
 

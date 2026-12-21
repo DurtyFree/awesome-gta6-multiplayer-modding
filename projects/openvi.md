@@ -24,9 +24,9 @@ Desktop explorer for Windows, macOS and Linux that browses the folders and RPF9 
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 101 stars · 🍴 14 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.31.0` (2026-12-04)
+- GitHub: ⭐ 104 stars · 🍴 15 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.31.0` (2026-12-04)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 104 | 15 | 1 |  |  |  |  |
 | 2026-12-17 | 101 | 14 | 1 |  |  |  |  |
 | 2026-12-16 | 100 | 14 | 1 |  |  |  |  |
 

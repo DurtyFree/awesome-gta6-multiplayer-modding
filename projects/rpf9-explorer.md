@@ -21,9 +21,9 @@
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 126 stars · 🍴 30 forks · 👀 4 watchers · 2 open issues · state `ok` · latest release `v1.4` (2026-11-24)
+- GitHub: ⭐ 128 stars · 🍴 31 forks · 👀 4 watchers · 3 open issues · state `ok` · latest release `v1.4` (2026-11-24)
 
 ### Stars over time
 
@@ -33,6 +33,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 128 | 31 | 4 |  |  |  |  |
 | 2026-12-17 | 126 | 30 | 4 |  |  |  |  |
 | 2026-12-16 | 126 | 30 | 4 |  |  |  |  |
 

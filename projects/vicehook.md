@@ -24,15 +24,15 @@ It is used as a base by other projects, including the VI:MP client, the Kerosene
 | Plugin template | <https://github.com/0x000NULL/vicehook-plugin-template> |
 | Created | 2026-11-30 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 117 stars · 🍴 25 forks · 👀 3 watchers · 24 open issues · state `ok` · latest release `v0.14.2` (2026-12-17)
-- Discord: 28 members, 10 online (server “ViceHook”, server created 2026-12-16)
+- GitHub: ⭐ 152 stars · 🍴 27 forks · 👀 4 watchers · 20 open issues · state `ok` · latest release `v0.28.1` (2026-12-20)
+- Discord: 88 members, 20 online (server “ViceHook”, server created 2026-12-16)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -43,6 +43,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 152 | 27 | 4 | 88 | 20 |  |  |
 | 2026-12-17 | 117 | 25 | 3 | 28 | 10 |  |  |
 | 2026-12-16 | 103 | 21 | 3 | 9 | 4 |  |  |
 

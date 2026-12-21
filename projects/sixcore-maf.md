@@ -24,7 +24,7 @@ No source repository or project page was found; the only public information is t
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - Website: `up` (HTTP 200)
 

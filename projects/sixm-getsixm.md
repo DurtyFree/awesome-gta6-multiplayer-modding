@@ -30,9 +30,9 @@ It is a separate project from sixm.win (different registrar, hosting, Discord se
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- Discord: 2939 members, 1435 online (server “SixM Community”, server created 2024-02-13)
+- Discord: 5416 members, 2140 online (server “SixM Community”, server created 2024-02-13)
 - Website: `up` (HTTP 200)
 
 ### Discord members over time
@@ -43,6 +43,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 |  |  |  | 5416 | 2140 |  |  |
 | 2026-12-17 |  |  |  | 2939 | 1435 |  |  |
 | 2026-12-16 |  |  |  | 2247 | 1163 |  |  |
 

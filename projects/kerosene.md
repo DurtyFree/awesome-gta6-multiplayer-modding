@@ -23,16 +23,16 @@ The VISE installer can optionally install it, and VI:MP credits it.
 | Docs | <https://github.com/ACDevkit/Kerosene/blob/main/docs/ADDONS.md> |
 | Created | 2026-12-02 <sub>(Discord server creation date (guild id snowflake of discord.gg/sDN7XhsYy7))</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 741 stars · 🍴 93 forks · 👀 4 watchers · 131 open issues · state `ok` · latest release `v0.13.1-alpha` (2026-12-17)
-- Discord: 814 members, 221 online (server “Kerosene.gg”, server created 2026-12-02)
-- Fluxer: 442 members, 60 online (server “Kerosene.gg”)
+- GitHub: ⭐ 869 stars · 🍴 113 forks · 👀 7 watchers · 142 open issues · state `ok` · latest release `v0.14.1-alpha` (2026-12-20)
+- Discord: 1075 members, 229 online (server “Kerosene.gg”, server created 2026-12-02)
+- Fluxer: 564 members, 72 online (server “Kerosene.gg”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -43,6 +43,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 869 | 113 | 7 | 1075 | 229 | 564 | 72 |
 | 2026-12-17 | 741 | 93 | 4 | 814 | 221 | 442 | 60 |
 | 2026-12-16 | 698 | 92 | 4 | 733 | 187 | 397 | 67 |
 

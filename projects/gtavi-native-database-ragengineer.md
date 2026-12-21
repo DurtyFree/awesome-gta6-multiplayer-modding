@@ -23,9 +23,9 @@ Community native database targeting the Xbox Series build (game_scarlett_master.
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 5 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 6 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -35,6 +35,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 6 | 3 | 0 |  |  |  |  |
 | 2026-12-17 | 5 | 2 | 0 |  |  |  |  |
 | 2026-12-16 | 5 | 2 | 0 |  |  |  |  |
 

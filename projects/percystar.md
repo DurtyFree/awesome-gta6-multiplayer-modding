@@ -24,9 +24,9 @@ Native Rust explorer for RPF9 and TTPF archives with a 10-category model viewer 
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 135 stars · 🍴 28 forks · 👀 3 watchers · 1 open issues · state `ok` · latest release `v1.8.0` (2026-12-07)
+- GitHub: ⭐ 134 stars · 🍴 27 forks · 👀 3 watchers · 1 open issues · state `ok` · latest release `v1.8.0` (2026-12-07)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 134 | 27 | 3 |  |  |  |  |
 | 2026-12-17 | 135 | 28 | 3 |  |  |  |  |
 | 2026-12-16 | 134 | 28 | 3 |  |  |  |  |
 

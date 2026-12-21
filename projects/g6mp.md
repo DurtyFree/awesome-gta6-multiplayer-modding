@@ -2,7 +2,7 @@
 
 > Rust skeleton of a FiveM/alt:V-style GTA VI multiplayer framework (UDP protocol, dedicated server, CLI test client, C-ABI bridge SDK); not hooked into the game.
 
-[← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
+[← Back to the list](../README.md#-graveyard) · Category: **Multiplayer platforms**
 
 G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol, a 30 Hz dedicated server with area-of-interest filtering, chat and commands, a CLI client with bot mode, and a C-ABI bridge SDK meant to connect to a compatibility layer. The docs folder holds native database dumps and sync plans that reference SixM. Interpolation, scripting and game integration are roadmap items.
 
@@ -10,7 +10,7 @@ G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol
 
 | | |
 |---|---|
-| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Status | ⚫ **Removed** — Repository, website or invite no longer exists. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | Server, protocol and test client code with integration tests, but no game integration; inactive since 2026-11-28. |
 | Source | 🔓 Open source |
@@ -19,14 +19,14 @@ G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol
 | Repo | <https://github.com/eNesPL/gta6-online> |
 | Created | 2026-11-27 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 multiplayer"))</sub> |
-| Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-11-28 <sub>(commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 2 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: repository state `missing` (HTTP 404)
 
 <details><summary>Recorded history</summary>
 

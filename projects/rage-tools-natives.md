@@ -26,9 +26,9 @@ vi-natives stores one Markdown file per native (hash, name, aliases, confidence,
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 10 stars · 🍴 1 forks · 👀 0 watchers · 5 open issues · state `ok`
+- GitHub: ⭐ 10 stars · 🍴 1 forks · 👀 0 watchers · 6 open issues · state `ok`
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 10 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 10 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 10 | 1 | 0 |  |  |  |  |
 

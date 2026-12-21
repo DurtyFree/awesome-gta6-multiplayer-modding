@@ -25,7 +25,7 @@ Not related to the other "ViceMP" repositories on GitHub.
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 - Website: `up` (HTTP 200)
@@ -38,6 +38,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
 | 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
 

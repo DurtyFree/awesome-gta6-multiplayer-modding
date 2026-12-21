@@ -25,9 +25,9 @@ One editor, one command line and one Rust library for Rockstar RAGE games. Reads
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 54 stars · 🍴 8 forks · 👀 1 watchers · 1 open issues · state `ok` · latest release `v0.2.0` (2026-11-30)
+- GitHub: ⭐ 57 stars · 🍴 8 forks · 👀 1 watchers · 2 open issues · state `ok` · latest release `v0.2.0` (2026-11-30)
 
 ### Stars over time
 
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 57 | 8 | 1 |  |  |  |  |
 | 2026-12-17 | 54 | 8 | 1 |  |  |  |  |
 | 2026-12-16 | 54 | 8 | 1 |  |  |  |  |
 

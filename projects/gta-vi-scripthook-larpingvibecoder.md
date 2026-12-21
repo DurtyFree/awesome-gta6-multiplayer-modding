@@ -24,7 +24,7 @@ Users must build their own natives database from their own executable. The READM
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |
 | 2026-12-17 | 2 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 2 | 0 | 0 |  |  |  |  |
 

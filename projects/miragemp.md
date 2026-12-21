@@ -25,7 +25,7 @@ The page lists hexm.net (tracked as hexm) as its "companion portal"; hexm.net's 
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - Website: `up` (HTTP 200)
 

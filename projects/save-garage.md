@@ -19,20 +19,25 @@ Python app with a browser front end, in 16 languages. PS5 saves move through the
 | Website | <https://savegarage.dev> |
 | Created | 2026-11-24 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (linked from gta6-hash-database))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 746 stars · 🍴 107 forks · 👀 1 watchers · 207 open issues · state `ok` · latest release `v1.64.0` (2026-12-17)
+- GitHub: ⭐ 875 stars · 🍴 123 forks · 👀 3 watchers · 286 open issues · state `ok` · latest release `v1.67.0` (2026-12-20)
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/save-garage-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 875 | 123 | 3 |  |  |  |  |
 | 2026-12-18 | 746 | 107 | 1 |  |  |  |  |
 
 </details>

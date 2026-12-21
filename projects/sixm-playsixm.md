@@ -31,16 +31,16 @@ It needs the LarpCity or VODKA compatibility layers and a SixM account. It is a 
 | X / Twitter | <https://x.com/PlaySixM> |
 | Created | 2026-12-08 <sub>(sixm.win domain registration (RDAP); Discord server created 2026-12-09)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 330 stars · 🍴 3 forks · 👀 1 watchers · 1 open issues · state `ok` · latest release `v0.2.41` (2026-12-16)
-- Discord: 508 members, 190 online (server “SixM Community”, server created 2026-12-09)
-- Fluxer: 50 members, 11 online (server “SixM”)
+- GitHub: ⭐ 352 stars · 🍴 2 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.2.44` (2026-12-20)
+- Discord: 1914 members, 651 online (server “SixM Community”, server created 2026-12-09)
+- Fluxer: 89 members, 9 online (server “SixM”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -51,6 +51,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 352 | 2 | 1 | 1914 | 651 | 89 | 9 |
 | 2026-12-17 | 330 | 3 | 1 | 508 | 190 | 50 | 11 |
 | 2026-12-16 | 195 | 1 | 1 | 273 | 105 | 43 | 12 |
 

@@ -20,14 +20,14 @@ Published apps include a frame-generation fork with a phone menu, a music player
 | FruitBasket app repository | <https://github.com/hadobedo/FruitBasket-repo> |
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 94 stars · 🍴 5 forks · 👀 0 watchers · 4 open issues · state `ok` · latest release `v0.3.3` (2026-12-17)
+- GitHub: ⭐ 103 stars · 🍴 5 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.3.7` (2026-12-20)
 
 ### Stars over time
 
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 103 | 5 | 0 |  |  |  |  |
 | 2026-12-17 | 94 | 5 | 0 |  |  |  |  |
 | 2026-12-16 | 93 | 3 | 0 |  |  |  |  |
 

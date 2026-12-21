@@ -24,14 +24,19 @@ Clean-room decoder for BCPack, the entropy codec of the Xbox Series X|S Media De
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 28 stars · 🍴 7 forks · 👀 0 watchers · 0 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/bcpack-rs-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 28 | 7 | 0 |  |  |  |  |
 | 2026-12-18 | 28 | 7 | 0 |  |  |  |  |
 
 </details>

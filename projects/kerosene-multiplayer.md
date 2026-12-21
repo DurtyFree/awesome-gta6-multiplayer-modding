@@ -22,19 +22,24 @@ Separate from Kerosene itself (tracked as kerosene). ViceLAN (CeDiBuG) is a LAN 
 | ViceLAN (LAN fork) | <https://github.com/CeDiBuG/ViceLan> |
 | Created | 2026-12-07 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (forks and derivatives of tracked Kerosene))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 22 stars · 🍴 5 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `1.2.0` (2026-12-16)
+- GitHub: ⭐ 23 stars · 🍴 6 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `1.4.0` (2026-12-20)
+
+### Stars over time
+
+<img src="../assets/sparklines/kerosene-multiplayer-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 23 | 6 | 0 |  |  |  |  |
 | 2026-12-18 | 22 | 5 | 0 |  |  |  |  |
 
 </details>

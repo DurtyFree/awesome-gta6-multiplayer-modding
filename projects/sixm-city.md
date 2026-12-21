@@ -28,9 +28,9 @@ The site keeps a public progress log with screenshots and dated checkpoints, and
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- Discord: 241 members, 90 online (server “6M Community”, server created 2026-12-06)
+- Discord: invite state `invalid`
 - Website: `up` (HTTP 200)
 
 ### Discord members over time

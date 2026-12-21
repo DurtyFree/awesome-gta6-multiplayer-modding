@@ -25,14 +25,19 @@ The invoker looks up a native's handler in a table built offline from the eboot 
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 1 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6-native-invoker-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 1 | 2 | 0 |  |  |  |  |
 | 2026-12-18 | 1 | 2 | 0 |  |  |  |  |
 
 </details>

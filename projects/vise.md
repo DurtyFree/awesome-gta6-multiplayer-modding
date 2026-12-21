@@ -22,15 +22,15 @@ It targets build 1.0.2.1 under many compatibility layers and is integrated into 
 | Native DB portal | <https://letilav0.github.io/VISE/> |
 | Created | 2026-12-03 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 327 stars · 🍴 51 forks · 👀 0 watchers · 24 open issues · state `ok` · latest release `v0.7.1` (2026-12-17)
-- Fluxer: 941 members, 151 online (server “VISE Community”)
+- GitHub: ⭐ 422 stars · 🍴 71 forks · 👀 2 watchers · 23 open issues · state `ok` · latest release `v0.9.5` (2026-12-21)
+- Fluxer: 1383 members, 157 online (server “VISE Community”)
 
 ### Stars over time
 
@@ -40,6 +40,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 422 | 71 | 2 |  |  | 1383 | 157 |
 | 2026-12-17 | 327 | 51 | 0 |  |  | 941 | 151 |
 | 2026-12-16 | 292 | 45 | 0 |  |  | 835 | 156 |
 

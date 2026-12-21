@@ -23,14 +23,19 @@
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 14 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 19 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/rpfpacklib-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 19 | 1 | 0 |  |  |  |  |
 | 2026-12-18 | 14 | 1 | 0 |  |  |  |  |
 
 </details>

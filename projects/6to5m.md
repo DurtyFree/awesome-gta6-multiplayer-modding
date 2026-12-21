@@ -24,14 +24,19 @@ Reads RPF9 archives from the user's own copy and writes ready-to-stream FiveM re
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 24 stars · 🍴 6 forks · 👀 1 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 25 stars · 🍴 6 forks · 👀 1 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/6to5m-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 25 | 6 | 1 |  |  |  |  |
 | 2026-12-18 | 24 | 6 | 1 |  |  |  |  |
 
 </details>

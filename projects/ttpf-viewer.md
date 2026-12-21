@@ -23,14 +23,19 @@ egui app plus CLI (extract, extract-folder, panorama, list). Detects Xbox RDS5 a
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 26 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.0` (2026-11-27)
+
+### Stars over time
+
+<img src="../assets/sparklines/ttpf-viewer-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 26 | 3 | 0 |  |  |  |  |
 | 2026-12-18 | 26 | 3 | 0 |  |  |  |  |
 
 </details>

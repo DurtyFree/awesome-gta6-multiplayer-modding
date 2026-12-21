@@ -24,14 +24,19 @@ The README's test table lists one mod (VI-Ultrawide) on six forks under Arch Lin
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.1.0` (2026-12-04)
+
+### Stars over time
+
+<img src="../assets/sparklines/vi-dll-loader-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |
 | 2026-12-18 | 4 | 0 | 0 |  |  |  |  |
 
 </details>

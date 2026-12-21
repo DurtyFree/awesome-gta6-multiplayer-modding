@@ -23,7 +23,7 @@ Website combining a GTA VI secrets wiki and interactive map with developer catal
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - Website: `up` (HTTP 200)
 

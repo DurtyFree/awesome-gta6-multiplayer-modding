@@ -24,14 +24,19 @@ Release notes say v1.5.0 is based on upstream SixM build 191 (p11.196). That bui
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.5.1` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/sixm-pro-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
 | 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
 
 </details>

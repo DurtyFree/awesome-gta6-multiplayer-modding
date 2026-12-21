@@ -19,19 +19,24 @@ It is built from SixM's code (traidy2222/sixm, now FasterMP), credited in ATTRIB
 | Repo | <https://github.com/TalonEye/gta6coop> |
 | Created | 2026-12-14 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 coop"))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.2.1` (2026-12-17)
+- GitHub: ⭐ 2 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.3.0` (2026-12-19)
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6coop-taloneye-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 | 1 | 0 |  |  |  |  |
 | 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
 
 </details>

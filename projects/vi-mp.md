@@ -28,16 +28,16 @@ It is a different project from "VI:MP by SuccessorFX" (sfx.re), VIMP (getvimp.co
 | ViceHook fork used by the client | <https://github.com/VI-MP/hook> |
 | Created | 2026-12-10 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(release)</sub> |
+| Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 49 stars · 🍴 21 forks · 👀 0 watchers · 39 open issues · state `ok` · latest release `v0.3.4` (2026-12-16)
-- Discord: 217 members, 82 online (server “VI:MP • Multiplayer”, server created 2026-12-12)
-- Fluxer: 64 members, 10 online (server “VI:MP - VI Multiplayer”)
+- GitHub: ⭐ 55 stars · 🍴 26 forks · 👀 1 watchers · 42 open issues · state `ok` · latest release `v0.3.5` (2026-12-19)
+- Discord: 325 members, 99 online (server “VI:MP • Multiplayer”, server created 2026-12-12)
+- Fluxer: 76 members, 7 online (server “VI:MP - VI Multiplayer”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -48,6 +48,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 55 | 26 | 1 | 325 | 99 | 76 | 7 |
 | 2026-12-17 | 49 | 21 | 0 | 217 | 82 | 64 | 10 |
 | 2026-12-16 | 44 | 18 | 0 | 179 | 69 | 56 | 11 |
 

@@ -25,9 +25,9 @@ Native database built from the PS5 build 01.002.001, with names taken from the X
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 41 stars · 🍴 12 forks · 👀 2 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 42 stars · 🍴 12 forks · 👀 2 watchers · 1 open issues · state `ok`
 
 ### Stars over time
 
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 42 | 12 | 2 |  |  |  |  |
 | 2026-12-17 | 41 | 12 | 2 |  |  |  |  |
 | 2026-12-16 | 39 | 11 | 2 |  |  |  |  |
 

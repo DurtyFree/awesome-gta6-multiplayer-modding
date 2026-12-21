@@ -24,7 +24,7 @@ Clean, ready-to-use data sets for GTA VI in the style of the author's GTA V and 
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 18 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
 - Website: `up` (HTTP 200)
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 18 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 18 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 17 | 1 | 0 |  |  |  |  |
 

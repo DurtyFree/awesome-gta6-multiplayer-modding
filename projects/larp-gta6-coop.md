@@ -23,7 +23,7 @@ The project ships a co-op DLL, a "Player 2 companion bot" executable and a launc
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 15 stars · 🍴 1 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v4.3.2` (2026-12-09)
 
@@ -35,6 +35,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 15 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 15 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 15 | 1 | 0 |  |  |  |  |
 

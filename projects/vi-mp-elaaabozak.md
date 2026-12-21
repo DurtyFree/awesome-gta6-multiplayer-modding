@@ -2,7 +2,7 @@
 
 > Archived C++/Lua multiplayer source (server, client menus, ASI plugin) built for the VI-AIO runner bundle; continued as VIMP (vimp.fr), unrelated to the VI-MP organisation.
 
-[← Back to the list](../README.md#-graveyard) · Category: **Multiplayer platforms**
+[← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
 Server with Lua resources, bans and a public server list, client menus with server browser and Discord sign-in, and a VI-MP.asi plugin using a ScriptHookVI build. Releases were published only inside the author's VI-AIO runner bundle.
 The README describes multiplayer as in testing and integration into the runner as undecided.
@@ -12,7 +12,7 @@ The repository was archived on 2026-12-14 when the author created elaaabozak/VIM
 
 | | |
 |---|---|
-| Status | 📦 **Archived** — Repository archived (read-only) by its owner. |
+| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | Source only, marked 'in testing'; no standalone release and no footage found. |
 | Source | 🔓 Open source (GPL-3.0) |
@@ -21,16 +21,16 @@ The repository was archived on 2026-12-14 when the author created elaaabozak/VIM
 | Repo | <https://github.com/elaaabozak/VI-MP> |
 | Website | <https://vimp.fr> |
 | Successor repository (README only) | <https://github.com/elaaabozak/VIMP> |
-| Created | 2026-12-10 <sub>(GitHub repository creation)</sub> |
+| Created | unknown |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-18 <sub>(website)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 9 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `archived`
+- GitHub: repository state `missing` (HTTP 404)
 - Website: `up` (HTTP 200)
 
 ### Stars over time

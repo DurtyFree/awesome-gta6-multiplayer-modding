@@ -26,7 +26,7 @@ Coverage cites the PSXTools.de forum as its source; the developers are not named
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 
 ## Capabilities

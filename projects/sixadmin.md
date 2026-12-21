@@ -23,9 +23,9 @@ Rust and TypeScript server supervisor for the SixM multiplayer project by traidy
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 4 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 5 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -35,6 +35,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 5 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 4 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 4 | 0 | 0 |  |  |  |  |
 

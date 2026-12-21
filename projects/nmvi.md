@@ -21,19 +21,24 @@ The first client is the same author's Brian's Boatworks & Marina mod. It targets
 | Docs | <https://github.com/sjackp/nmvi/blob/main/sdk/nmvi.h> |
 | Created | 2026-12-17 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta vi"))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.2.0` (2026-12-17)
+- GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.2.0` (2026-12-17)
+
+### Stars over time
+
+<img src="../assets/sparklines/nmvi-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |
 | 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
 
 </details>

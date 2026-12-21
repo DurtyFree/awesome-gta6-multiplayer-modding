@@ -25,9 +25,9 @@ It optionally bundles the shadcn-vi design system; an example puts the VI Menu m
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.3.0` (2026-12-14)
+- GitHub: ⭐ 3 stars · 🍴 2 forks · 👀 0 watchers · 5 open issues · state `ok` · latest release `v0.3.0` (2026-12-14)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -38,6 +38,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 3 | 2 | 0 |  |  |  |  |
 | 2026-12-17 | 1 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
 

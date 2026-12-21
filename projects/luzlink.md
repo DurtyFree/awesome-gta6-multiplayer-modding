@@ -26,7 +26,7 @@ The README marks each feature as seen working in game or only passing offline te
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.19.2` (2026-12-14)
 - Website: `up` (HTTP 200)
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 3 | 0 | 0 |  |  |  |  |
 | 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
 

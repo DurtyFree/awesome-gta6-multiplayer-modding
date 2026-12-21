@@ -23,14 +23,19 @@ Documentation set covering the RPF9 container header and record tables, RDS5/ETP
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 13 stars · 🍴 4 forks · 👀 0 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/rpf9-research-sentinel-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 13 | 4 | 0 |  |  |  |  |
 | 2026-12-18 | 13 | 4 | 0 |  |  |  |  |
 
 </details>

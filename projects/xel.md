@@ -21,14 +21,14 @@ XEL provides core roleplay systems and one XEL object for scripts, with English 
 | FasterMP (target platform) | <https://github.com/traidy2222/FasterMP> |
 | Created | 2026-12-15 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 4 stars · 🍴 1 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.4.1` (2026-12-16)
+- GitHub: ⭐ 9 stars · 🍴 6 forks · 👀 1 watchers · 10 open issues · state `ok` · latest release `v1.0.1` (2026-12-20)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 9 | 6 | 1 |  |  |  |  |
 | 2026-12-17 | 4 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 1 | 0 | 0 |  |  |  |  |
 

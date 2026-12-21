@@ -19,19 +19,24 @@ PySide6 editor with a Rust/C++ native helper and an integrated SixNG-derived res
 | Vise Forge (companion VISE fork with the in-game add-on menu) | <https://github.com/zexrox/vise-forge> |
 | Created | 2026-12-17 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 sdk"))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 11 stars · 🍴 2 forks · 👀 0 watchers · 20 open issues · state `ok`
+- GitHub: ⭐ 40 stars · 🍴 6 forks · 👀 2 watchers · 16 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/vehicle-forge-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 40 | 6 | 2 |  |  |  |  |
 | 2026-12-18 | 11 | 2 | 0 |  |  |  |  |
 
 </details>

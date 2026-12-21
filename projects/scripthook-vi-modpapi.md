@@ -25,7 +25,7 @@ It was licensed GPL-3.0-or-later and several co-op mods (TwinPort, 4PlayersCoop)
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: repository state `missing` (HTTP 404)
 

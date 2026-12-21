@@ -25,15 +25,15 @@ The project started as DerpyLeader/SixM, whose repository and account returned 4
 | Roadmap | <https://github.com/ReVIvedMP/ReVIved-MP/blob/main/docs/ROADMAP.md> |
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(release v0.1.173-l4.1.22)</sub> |
+| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 75 stars · 🍴 17 forks · 👀 1 watchers · 12 open issues · state `ok` · latest release `v0.1.173-l4.1.22` (2026-12-16)
-- Discord: 628 members, 244 online (server “ReVIvedMP (Formerly SixM)”, server created 2026-12-09)
+- GitHub: ⭐ 90 stars · 🍴 20 forks · 👀 1 watchers · 13 open issues · state `ok` · latest release `v0.1.173-l4.1.22` (2026-12-16)
+- Discord: 725 members, 192 online (server “ReVIvedMP”, server created 2026-12-09)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -44,6 +44,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 90 | 20 | 1 | 725 | 192 |  |  |
 | 2026-12-17 | 75 | 17 | 1 | 628 | 244 |  |  |
 | 2026-12-16 | 67 | 14 | 0 | 568 | 237 |  |  |
 

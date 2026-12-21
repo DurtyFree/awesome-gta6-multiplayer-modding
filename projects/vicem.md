@@ -25,7 +25,7 @@ Not related by any evidence found to TeamViceM/ViceM-Project, the RK-Osss "ViceM
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - Website: `up` (HTTP 200)
 

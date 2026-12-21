@@ -21,19 +21,24 @@ It was split out of vicerpf (listed separately, same author as ViceHook) on 2026
 | vicerpf (archive tool that builds the archives it loads) | <https://github.com/0x000NULL/vicerpf> |
 | Created | 2026-12-01 <sub>(https://github.com/0x000NULL/vicerpf-modloader/commit/8542da66b4b867b4576b2e9e9826c64d2b4a40ad)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (owner siblings of 0x000NULL))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.1.1` (2026-12-17)
+- GitHub: ⭐ 0 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.2.4` (2026-12-20)
+
+### Stars over time
+
+<img src="../assets/sparklines/vicerpf-modloader-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 1 | 0 |  |  |  |  |
 | 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
 
 </details>

@@ -24,14 +24,19 @@ Two programs in one repository. AWC Tool scans audio.rpf for audio containers wi
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 25 stars · 🍴 2 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v2.16.0` (2026-11-29)
+- GitHub: ⭐ 25 stars · 🍴 3 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v2.16.0` (2026-11-29)
+
+### Stars over time
+
+<img src="../assets/sparklines/awc-rpf9-extractor-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 25 | 3 | 0 |  |  |  |  |
 | 2026-12-18 | 25 | 2 | 0 |  |  |  |  |
 
 </details>

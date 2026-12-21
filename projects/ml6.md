@@ -24,9 +24,9 @@ The SDK includes headers, RAGE 9 databases, Python CLI tools and 16 plugin sourc
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 8 stars · 🍴 0 forks · 👀 1 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 8 stars · 🍴 0 forks · 👀 1 watchers · 1 open issues · state `ok`
 
 ### Stars over time
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 8 | 0 | 1 |  |  |  |  |
 | 2026-12-17 | 8 | 0 | 1 |  |  |  |  |
 | 2026-12-16 | 8 | 0 | 1 |  |  |  |  |
 

@@ -25,14 +25,19 @@ Per the README, the runtime DLL was loaded in game under a VIctory fork and read
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 8 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 9 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
+
+### Stars over time
+
+<img src="../assets/sparklines/gta6-modding-sdk-liam-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 9 | 1 | 0 |  |  |  |  |
 | 2026-12-18 | 8 | 0 | 0 |  |  |  |  |
 
 </details>

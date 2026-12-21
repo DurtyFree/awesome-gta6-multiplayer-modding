@@ -20,14 +20,14 @@ v2.0.x targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1
 | Showcase video | <https://www.youtube.com/watch?v=LuQS2LR_EJQ> |
 | Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 157 stars · 🍴 11 forks · 👀 3 watchers · 7 open issues · state `ok` · latest release `v2.0.1` (2026-12-17)
+- GitHub: ⭐ 173 stars · 🍴 14 forks · 👀 4 watchers · 10 open issues · state `ok` · latest release `v2.1.0` (2026-12-19)
 
 ### Stars over time
 
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 173 | 14 | 4 |  |  |  |  |
 | 2026-12-17 | 157 | 11 | 3 |  |  |  |  |
 | 2026-12-16 | 147 | 9 | 3 |  |  |  |  |
 

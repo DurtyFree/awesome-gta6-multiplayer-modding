@@ -24,9 +24,9 @@ Command-line toolkit with full TOC re-encryption, a PSIN binary-XML decoder, sch
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 18 stars · 🍴 9 forks · 👀 0 watchers · 18 open issues · state `ok` · latest release `v0.2.0` (2026-11-28)
+- GitHub: ⭐ 19 stars · 🍴 9 forks · 👀 0 watchers · 18 open issues · state `ok` · latest release `v0.2.0` (2026-11-28)
 
 ### Stars over time
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 19 | 9 | 0 |  |  |  |  |
 | 2026-12-17 | 18 | 9 | 0 |  |  |  |  |
 | 2026-12-16 | 18 | 9 | 0 |  |  |  |  |
 

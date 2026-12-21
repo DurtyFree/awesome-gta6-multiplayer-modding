@@ -18,19 +18,24 @@ Every documented number is backed by a command transcript under raw/. Covers the
 | Repo | <https://github.com/JoshRob297/rpf9-research> |
 | Created | 2026-11-21 <sub>(https://github.com/JoshRob297/rpf9-research)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
-| Last sign of activity | 2026-12-09 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 10 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `snapshot-2026-11-24` (2026-12-09)
+
+### Stars over time
+
+<img src="../assets/sparklines/rpf9-research-joshrob-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 10 | 2 | 0 |  |  |  |  |
 | 2026-12-18 | 10 | 2 | 0 |  |  |  |  |
 
 </details>

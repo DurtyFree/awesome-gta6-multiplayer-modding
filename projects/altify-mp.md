@@ -27,7 +27,7 @@ The README's status table says every live test so far ran on one PC with test bo
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 2 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 2 | 1 | 0 |  |  |  |  |
 | 2026-12-16 | 2 | 1 | 0 |  |  |  |  |
 

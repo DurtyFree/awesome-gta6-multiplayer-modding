@@ -24,9 +24,9 @@ Tab-separated lookup tables for names the game stores as 32-bit joaat hashes (st
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 28 stars · 🍴 8 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
+- GitHub: ⭐ 29 stars · 🍴 9 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
 
 ### Stars over time
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 29 | 9 | 0 |  |  |  |  |
 | 2026-12-17 | 28 | 8 | 0 |  |  |  |  |
 | 2026-12-16 | 26 | 6 | 0 |  |  |  |  |
 

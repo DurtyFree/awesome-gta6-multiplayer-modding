@@ -22,20 +22,25 @@ Not related to VI:MP (VI-MP organisation), VI:MP by SuccessorFX or other "VIMP" 
 | Forum | <https://github.com/ROCLIC/VIMP/discussions> |
 | Created | 2026-12-06 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "vimp"))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 - Website: `up` (HTTP 200)
+
+### Stars over time
+
+<img src="../assets/sparklines/vimp-roclic-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |
 | 2026-12-18 | 1 | 0 | 0 |  |  |  |  |
 
 </details>

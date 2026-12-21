@@ -34,10 +34,10 @@ Not related to the VI-MP organisation (vimp.app).
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 13 open issues · state `ok`
-- Discord: 1021 members, 172 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
+- GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 12 open issues · state `ok`
+- Discord: 1024 members, 136 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
 - Fluxer: 62 members, 9 online (server “SFX - VI:MP”)
 - Website: `up` (HTTP 200)
 
@@ -49,6 +49,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 | 0 | 0 | 1024 | 136 | 62 | 9 |
 | 2026-12-17 | 1 | 0 | 0 | 1021 | 172 | 62 | 9 |
 | 2026-12-16 | 1 | 0 | 0 | 1008 | 183 | 62 | 14 |
 

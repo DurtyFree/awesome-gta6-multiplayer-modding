@@ -25,10 +25,10 @@ Joins the VISE catalog (MIT), the ScriptHook VI NativeDB (CC BY 4.0) and ragetoo
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
-- Discord: 11 members, 8 online (server “Vanta - GTA VI”, server created 2026-12-03)
+- Discord: 11 members, 6 online (server “Vanta - GTA VI”, server created 2026-12-03)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -39,6 +39,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 0 | 0 | 0 | 11 | 6 |  |  |
 | 2026-12-17 | 0 | 0 | 0 | 11 | 8 |  |  |
 | 2026-12-16 | 0 | 0 | 0 | 11 | 8 |  |  |
 

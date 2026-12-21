@@ -18,19 +18,24 @@ WinUI 3 app with a Rust model backend, a C++ mod loader that also runs Lua scrip
 | Repo | <https://github.com/DVS-code/Vice-City-Studio> |
 | Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 modding"))</sub> |
-| Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-18.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.5.1` (2026-12-15)
+- GitHub: ⭐ 6 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.1` (2026-12-20)
+
+### Stars over time
+
+<img src="../assets/sparklines/vice-city-studio-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 6 | 0 | 0 |  |  |  |  |
 | 2026-12-18 | 3 | 0 | 0 |  |  |  |  |
 
 </details>

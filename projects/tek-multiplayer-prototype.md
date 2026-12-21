@@ -25,7 +25,7 @@ No public build exists; any download claiming to be this prototype is fake.
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 
 ## Capabilities

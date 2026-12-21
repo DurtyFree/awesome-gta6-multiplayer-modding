@@ -18,14 +18,14 @@ One Rust core library with a JSON-output CLI (sixng) and a desktop app (sixng-gu
 | Repo | <https://github.com/holdmysocks/SixNG> |
 | Created | 2026-11-21 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 203 stars · 🍴 34 forks · 👀 2 watchers · 0 open issues · state `ok` · latest release `v0.50.3` (2026-12-17)
+- GitHub: ⭐ 208 stars · 🍴 36 forks · 👀 2 watchers · 1 open issues · state `ok` · latest release `v0.53.2` (2026-12-20)
 
 ### Stars over time
 
@@ -35,6 +35,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 208 | 36 | 2 |  |  |  |  |
 | 2026-12-17 | 203 | 34 | 2 |  |  |  |  |
 | 2026-12-16 | 199 | 34 | 2 |  |  |  |  |
 

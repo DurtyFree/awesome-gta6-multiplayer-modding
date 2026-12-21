@@ -24,9 +24,9 @@ Public data companion to the closed OpenVI-CE explorer (see the openvi-ce entry)
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 6 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 6 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
 
 ### Stars over time
 
@@ -36,6 +36,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 6 | 1 | 0 |  |  |  |  |
 | 2026-12-17 | 6 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 6 | 0 | 0 |  |  |  |  |
 

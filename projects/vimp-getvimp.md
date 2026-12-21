@@ -27,9 +27,9 @@ Not related to VI:MP (vimp.app) or VI:MP by SuccessorFX.
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 2 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.10.1` (2026-12-13)
+- GitHub: ⭐ 3 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.10.1` (2026-12-13)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -40,6 +40,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 3 | 3 | 0 |  |  |  |  |
 | 2026-12-17 | 2 | 3 | 0 |  |  |  |  |
 | 2026-12-16 | 2 | 3 | 0 |  |  |  |  |
 

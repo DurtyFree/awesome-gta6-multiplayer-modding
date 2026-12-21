@@ -25,14 +25,19 @@ It started as a fork of Kerosene under larp. From 1.3.0 the launcher installs an
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
 - GitHub: ⭐ 15 stars · 🍴 0 forks · 👀 1 watchers · 0 open issues · state `ok` · latest release `v1.3.6` (2026-12-15)
+
+### Stars over time
+
+<img src="../assets/sparklines/friendzone-large.svg" alt="stars over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 15 | 0 | 1 |  |  |  |  |
 | 2026-12-17 | 15 | 0 | 1 |  |  |  |  |
 
 </details>

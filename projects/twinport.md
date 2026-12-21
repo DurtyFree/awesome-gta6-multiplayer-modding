@@ -20,14 +20,14 @@ It credits 4PlayersCoop by vyksav, ToxiCreep's VODKA port of it and modpapi's Sc
 | Upstream 4PlayersCoop | <https://github.com/vyksav/4PlayersCoop> |
 | Created | 2026-12-14 <sub>(GitHub repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(release)</sub> |
+| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
 | Last reviewed | 2026-12-18 |
 
 ## Latest metrics
 
-Checked 2026-12-17.
+Checked 2026-12-21.
 
-- GitHub: ⭐ 7 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 12 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.9.1` (2026-12-20)
 
 ### Stars over time
 
@@ -37,6 +37,7 @@ Checked 2026-12-17.
 
 | Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | 12 | 0 | 0 |  |  |  |  |
 | 2026-12-17 | 7 | 0 | 0 |  |  |  |  |
 | 2026-12-16 | 6 | 0 | 0 |  |  |  |  |
 
