@@ -42,4 +42,4 @@ red_flags:
   - README calls itself an "unofficial community build" of Altify-Developing/altify-mp although it is that repo, so provenance is confusing.
   - Depends on a trainer fork whose upstream (worldsmithh/WorldSmithTrainerVI) no longer exists on GitHub.
   - The same account also hosts a PC port fork (not linked).
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

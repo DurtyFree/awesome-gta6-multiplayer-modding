@@ -1,0 +1,34 @@
+id: sixm-diegocarvalho
+name: "SixM (diegocarvalhofariareis-gif)"
+category: multiplayer
+summary: "Portuguese-language C++23 multiplayer framework design with Lua and TypeScript scripting, state bags and asset streaming."
+source: open
+languages: ["C++", "CMake", "Lua"]
+links:
+  repo: https://github.com/diegocarvalhofariareis-gif/SIX-M
+maturity: concept
+maturity_note: "Eight commits on 2026-12-02 and 2026-12-03; the README lists 128+ players and OneSync v2 as features, but there is no build or footage."
+capabilities:
+  player_sync: planned
+  dedicated_server: planned
+  server_scripting: planned
+  custom_assets: planned
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-02
+  created_source: repository creation date
+events:
+  - date: 2026-12-03
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/diegocarvalhofariareis-gif/SIX-M
+  - date: 2026-12-02
+    type: created
+    note: "Repository created."
+    url: https://github.com/diegocarvalhofariareis-gif/SIX-M
+red_flags:
+  - "Describes planned features as existing ones."
+  - "Same name as several unrelated 'SixM' projects."
+last_reviewed: 2026-12-24

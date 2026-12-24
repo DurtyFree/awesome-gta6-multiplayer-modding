@@ -1,0 +1,29 @@
+id: gta6-menu-base-ps5
+name: "GTA VI Menu Base (PS5)"
+category: framework
+summary: "Engine side of a story-mode menu for jailbroken PS5 consoles, without a user interface, for authors to build on."
+source: open
+languages: ["C", "C++", "Shell"]
+links:
+  repo: https://github.com/OnlyMoisties/gta6-menu-base
+maturity: early-alpha
+maturity_note: "The README marks each feature as working, buggy or untested; no releases."
+capabilities:
+  native_invocation: done
+  plugin_api: partial
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-03
+  created_source: repository creation date
+events:
+  - date: 2026-12-03
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/OnlyMoisties/gta6-menu-base
+red_flags:
+  - "Needs a jailbroken PS5."
+  - "No license file."
+last_reviewed: 2026-12-24

@@ -29,6 +29,10 @@ dates:
   created: 2026-12-01
   created_source: https://github.com/0x000NULL/vicerpf-modloader/commit/8542da66b4b867b4576b2e9e9826c64d2b4a40ad
 events:
+  - date: 2026-12-23
+    type: release
+    note: "v0.2.6."
+    url: https://github.com/0x000NULL/vicerpf-modloader/releases
   - date: 2026-12-17
     type: release
     note: v0.1.1 leaves the archive signature check on when every rebuilt archive keeps its signature and logs other loaders.
@@ -49,4 +53,4 @@ red_flags:
   - Turns off the game's archive signature check in memory unless all rebuilt archives keep their signatures.
   - Prebuilt unsigned DLL (with SHA-256 file and GitHub build attestation).
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

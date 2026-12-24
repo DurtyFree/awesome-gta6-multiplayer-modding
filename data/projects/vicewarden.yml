@@ -1,0 +1,27 @@
+id: vicewarden
+name: "ViceWarden"
+category: tooling
+summary: "txAdmin-style web panel for SixM (sixm.win) servers on Linux and Windows: setup, console, restarts, players and logs."
+source: open
+languages: ["JavaScript", "CSS", "Shell"]
+links:
+  repo: https://github.com/Diabloxx/vicewarden
+maturity: alpha
+maturity_note: "Five releases on 2026-12-22 (v1.3.0)."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-22
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: release
+    note: "v1.3.0 released."
+    url: https://github.com/Diabloxx/vicewarden/releases
+red_flags:
+  - "No license file."
+  - "Community project, not made by the PlaySixM (sixm.win) team."
+last_reviewed: 2026-12-24

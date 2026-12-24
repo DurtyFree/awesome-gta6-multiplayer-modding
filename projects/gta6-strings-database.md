@@ -17,16 +17,16 @@ Public data companion to the closed OpenVI-CE explorer (see the openvi-ce entry)
 | Languages | Python |
 | Repo | <https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase> |
 | OpenVI-CE (Vice Labs) project page | <https://vice.se7ensins.com/openvice> |
-| Created | 2026-11-28 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-28 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 6 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 8 stars · 🍴 2 forks · 👀 0 watchers · 2 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,11 +34,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 6 | 1 | 0 |  |  |  |  |
-| 2026-12-17 | 6 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 6 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 8 | 2 | 0 |  |  |  |  |  |
+| 2026-12-21 | 6 | 1 | 0 |  |  |  |  |  |
+| 2026-12-17 | 6 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 6 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

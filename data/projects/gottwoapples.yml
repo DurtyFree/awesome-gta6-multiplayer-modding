@@ -1,0 +1,39 @@
+id: gottwoapples
+name: "GotTwoApples"
+category: coop
+summary: "DirectX 12 trainer with an experimental free-roam co-op server; its code was partly reused by SixM/FasterMP. The original repository is gone."
+source: open
+license: GPL-3.0
+languages: ["Rust"]
+links:
+  repo: https://github.com/TideOPL/GotTwoApples
+  other:
+    - label: "Linux fork (K-ovac)"
+      url: https://github.com/K-ovac/GotTwoApples-linux
+maturity: prototype
+maturity_note: "v1.1.0 is known from a Linux fork (2026-12-10), whose README describes an experimental UDP co-op server; the original repository returns 404."
+capabilities:
+  player_sync: partial
+  dedicated_server: partial
+  server_browser: partial
+  public_test: partial
+status: removed
+status_note: "TideOPL/GotTwoApples returns 404 (checked 2026-12-24); no website or community link found. Only third-party copies such as the Linux fork remain."
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (VILauncher project survey)"
+  created: 2026-12-10
+  created_source: creation date of the Linux fork (the original is older)
+events:
+  - date: 2026-12-24
+    type: removed
+    note: "Original repository returns 404."
+    url: https://github.com/TideOPL/GotTwoApples
+  - date: 2026-12-10
+    type: release
+    note: "Linux fork releases v1.1.0-linux.1."
+    url: https://github.com/K-ovac/GotTwoApples-linux/releases
+red_flags:
+  - "Original repository deleted without a notice found."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

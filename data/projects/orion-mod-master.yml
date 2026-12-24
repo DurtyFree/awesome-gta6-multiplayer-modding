@@ -1,0 +1,26 @@
+id: orion-mod-master
+name: "Orion: GTA 6 Mod Master"
+category: tooling
+summary: "Windows mod manager that tracks installed GTA VI mods across several mod sites and alerts on updates."
+source: open
+languages: ["Python", "HTML", "Batchfile"]
+links:
+  repo: https://github.com/tunersix/orion-gta6-mod-master
+maturity: early-alpha
+maturity_note: "One release (v1.0.0) on 2026-12-20."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-20
+  created_source: repository creation date
+events:
+  - date: 2026-12-20
+    type: release
+    note: "v1.0.0 released."
+    url: https://github.com/tunersix/orion-gta6-mod-master/releases
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

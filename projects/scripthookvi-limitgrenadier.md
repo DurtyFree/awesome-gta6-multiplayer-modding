@@ -2,7 +2,7 @@
 
 > C++ ScriptHookV-style hook and SDK for GTA VI (formerly "Sunward Script Hook") loaded inside a launcher runtime; its own README says the gameplay ABI is still unverified.
 
-[← Back to the list](../README.md#script-hooks--mod-loaders) · Category: **Script hooks & mod loaders**
+[← Back to the list](../README.md#-graveyard) · Category: **Script hooks & mod loaders**
 
 A Windows x64 C++17 hook host with an SDK, plugins, examples and a CTest suite. It is loaded by the "Sunward" launcher runtime inside the game process rather than by a remote injector, and logs the game executable's version metadata.
 The README is a long series of development notes; up to v0.5.7 the native gameplay ABI is marked unverified and live sessions ended in a GPU device hang.
@@ -11,23 +11,23 @@ The README is a long series of development notes; up to v0.5.7 the native gamepl
 
 | | |
 |---|---|
-| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Status | ⚫ **Removed** — Repository, website or invite no longer exists. Repository returns 404 (checked 2026-12-24); no notice, website or new location was found. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | One pre-release (0.4.12-ALPHA); the README at 0.5.7 reports that the hook initializes in a live session but native gameplay calls are unverified. |
 | Source | 🔓 Open source |
 | Languages | C++ |
 | Also known as | Sunward Script Hook |
 | Repo | <https://github.com/LimitGrenadierEsteem/ScriptHookVI> |
-| Created | 2026-12-05 <sub>(GitHub repository creation)</sub> |
+| Created | unknown |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-10 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-10 <sub>(commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: repository state `missing` (HTTP 404)
 
 ### Stars over time
 
@@ -35,11 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -62,6 +62,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · removed · Repository returns 404; no notice or new location found. ([source](https://github.com/LimitGrenadierEsteem/ScriptHookVI))
 - **2026-12-10** · commit · README updated for development version 0.5.7 (live initialization confirmed, gameplay ABI unverified). ([source](https://github.com/LimitGrenadierEsteem/ScriptHookVI))
 - **2026-12-05** · release · 0.4.12-ALPHA pre-release. ([source](https://github.com/LimitGrenadierEsteem/ScriptHookVI/releases/tag/0.4.12-ALPHA))
 

@@ -16,16 +16,16 @@ One Rust core library with a JSON-output CLI (sixng) and a desktop app (sixng-gu
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | Rust |
 | Repo | <https://github.com/holdmysocks/SixNG> |
-| Created | 2026-11-21 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-21 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 208 stars · 🍴 36 forks · 👀 2 watchers · 1 open issues · state `ok` · latest release `v0.53.2` (2026-12-20)
+- GitHub: ⭐ 218 stars · 🍴 35 forks · 👀 2 watchers · 1 open issues · state `ok` · latest release `v0.55.0` (2026-12-24)
 
 ### Stars over time
 
@@ -33,11 +33,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 208 | 36 | 2 |  |  |  |  |
-| 2026-12-17 | 203 | 34 | 2 |  |  |  |  |
-| 2026-12-16 | 199 | 34 | 2 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 218 | 35 | 2 |  |  |  |  |  |
+| 2026-12-21 | 208 | 36 | 2 |  |  |  |  |  |
+| 2026-12-17 | 203 | 34 | 2 |  |  |  |  |  |
+| 2026-12-16 | 199 | 34 | 2 |  |  |  |  |  |
 
 </details>
 
@@ -56,6 +57,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · release · v0.55.0. ([source](https://github.com/holdmysocks/SixNG/releases))
 - **2026-12-17** · release · v0.50.3: fixes multi-minute export stalls and adds outfit export progress stages. ([source](https://github.com/holdmysocks/SixNG/releases/tag/v0.50.3))
 - **2026-12-17** · release · v0.50.2: fixes skin-overlay normal-map tile seams and tangent rotation. ([source](https://github.com/holdmysocks/SixNG/releases/tag/v0.50.2))
 

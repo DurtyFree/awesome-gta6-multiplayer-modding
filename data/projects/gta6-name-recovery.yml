@@ -1,0 +1,34 @@
+id: gta6-name-recovery
+name: "GTA VI name recovery"
+category: research
+summary: "Recovers the original struct, field and enum names behind the hashes in GTA VI's metadata, with a searchable list and method notes."
+source: open
+license: MIT
+languages: ["Python", "JavaScript", "HTML"]
+links:
+  repo: https://github.com/asm512/gta6-name-recovery
+  other:
+    - label: "Progress site"
+      url: https://asm512.github.io/gta6-name-recovery/
+maturity: beta
+maturity_note: "55,294 of 124,575 names (44.4%) recovered as of 2026-11-24, per the project."
+capabilities:
+  documentation: done
+  browser_ui: done
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-22
+  created_source: repository creation date
+events:
+  - date: 2026-11-24
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/asm512/gta6-name-recovery
+  - date: 2026-11-22
+    type: created
+    note: "Repository created."
+    url: https://github.com/asm512/gta6-name-recovery
+last_reviewed: 2026-12-24

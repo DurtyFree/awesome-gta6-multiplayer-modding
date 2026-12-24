@@ -1,0 +1,34 @@
+id: gta6-mod-sdk-killiang
+name: "GTA 6 Mod SDK (KillianG)"
+category: framework
+summary: "C ABI SDK for native DLL mods in the Darner/VIctory PC port: per-frame callbacks, overlay, input, function hooks and a game API."
+source: open
+license: MIT
+languages: ["C++", "Python", "Go"]
+links:
+  repo: https://github.com/KillianG/gta6-mod-sdk
+maturity: early-alpha
+maturity_note: "Working SDK with an example menu built on it; no releases and no commits after 2026-12-09."
+capabilities:
+  native_invocation: unknown
+  plugin_api: done
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-29
+  created_source: repository creation date
+events:
+  - date: 2026-12-09
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/KillianG/gta6-mod-sdk
+  - date: 2026-11-29
+    type: created
+    note: "Repository created."
+    url: https://github.com/KillianG/gta6-mod-sdk
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

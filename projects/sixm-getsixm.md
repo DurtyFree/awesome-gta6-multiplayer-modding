@@ -1,6 +1,6 @@
 # SixM (getsixm.com)
 
-> Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build as of 2026-12-18.
+> Announced closed-source multiplayer platform for GTA VI roleplay servers (launcher, dedicated server, Lua scripting); no public build found as of 2026-12-24.
 
 [← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
@@ -25,14 +25,14 @@ It is a separate project from sixm.win (different registrar, hosting, Discord se
 | 1LLUSIONS on X | <https://x.com/nomore1llusions> |
 | Created | 2026-12-10 <sub>(First entries in the getsixm.com changelog (10-11 Dec 2026); domain registered 2026-12-11)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-17 <sub>(website)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(release)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- Discord: 5416 members, 2140 online (server “SixM Community”, server created 2024-02-13)
+- Discord: 8726 members, 3080 online (server “SixM Community”, server created 2024-02-13)
 - Website: `up` (HTTP 200)
 
 ### Discord members over time
@@ -41,11 +41,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 |  |  |  | 5416 | 2140 |  |  |
-| 2026-12-17 |  |  |  | 2939 | 1435 |  |  |
-| 2026-12-16 |  |  |  | 2247 | 1163 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 |  |  |  | 8726 | 3080 |  |  |  |
+| 2026-12-21 |  |  |  | 5416 | 2140 |  |  |  |
+| 2026-12-17 |  |  |  | 2939 | 1435 |  |  |  |
+| 2026-12-16 |  |  |  | 2247 | 1163 |  |  |  |
 
 </details>
 
@@ -69,6 +70,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-23** · release · ZEX, the project's MIT-licensed Lua roleplay framework, published on GitHub; the website now has install, hosting and scripting docs. ([source](https://github.com/getsixm/zex))
 - **2026-12-17** · website · Changelog: SixM accounts and a resource marketplace open; launcher and server still not public. ([source](https://getsixm.com/changelog/))
 - **2026-12-16** · website · Changelog: script notifications. ([source](https://getsixm.com/changelog/))
 - **2026-12-15** · website · Changelog: sign-in with a SixM account in the launcher. ([source](https://getsixm.com/changelog/))

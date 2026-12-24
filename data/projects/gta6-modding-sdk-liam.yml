@@ -46,4 +46,4 @@ red_flags:
   - Generated data comes from a private database and tooling that are not published.
   - Includes an injector tool that loads the runtime DLL into a running host process.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,39 @@
+id: senchmp
+name: "Sench MP"
+category: coop
+summary: "Russian-language co-op for two or three players on GTA VI PC ports with a private server, launcher and shared story checkpoints."
+source: open
+license: GPL-3.0
+languages: ["Rust", "PowerShell", "Python"]
+aliases: ["SenchMP"]
+links:
+  repo: https://github.com/senchsus/SenchMP
+maturity: prototype
+maturity_note: "The project reports 12 of 20 plan items covered by automated checks; play between different PCs, vehicles and story sync still need testing in the game."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  world_sync: partial
+  dedicated_server: done
+  launcher: done
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-14
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: release
+    note: "launcher-4.3.4 released."
+    url: https://github.com/senchsus/SenchMP/releases
+  - date: 2026-12-14
+    type: created
+    note: "Repository created."
+    url: https://github.com/senchsus/SenchMP
+red_flags:
+  - "Repository layout and description come from ReVIvedMP."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

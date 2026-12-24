@@ -17,13 +17,18 @@ capabilities:
   dedicated_server: partial
   server_scripting: planned
   text_chat: partial
-status: auto
+status: removed
+status_note: Repository returns 404 (checked 2026-12-24); no notice, website or new location was found.
 dates:
   first_seen: 2026-12-18
   first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 multiplayer")
   created: 2026-11-27
   created_source: GitHub repository creation date
 events:
+  - date: 2026-12-24
+    type: removed
+    note: "Repository returns 404; no notice or new location found."
+    url: https://github.com/eNesPL/gta6-online
   - date: 2026-11-28
     type: commit
     note: Last push (bridge SDK and docs).
@@ -32,7 +37,8 @@ events:
     type: created
     note: Initial G6MP framework commit.
     url: https://github.com/eNesPL/gta6-online
+notes: An apparent copy, rrealbaconepro-byte/gta6-online, is listed separately.
 red_flags:
   - No license file.
   - Repository includes large dumps of game-derived native and asset name data (docs/).
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

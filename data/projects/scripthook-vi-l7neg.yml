@@ -1,0 +1,40 @@
+id: scripthook-vi-l7neg
+name: "ScriptHook VI (L7NEG copy)"
+category: scripthook
+summary: "Continued copy of the removed ScriptHook VI by modpapi: C ABI plugins, typed native database, fiber scripts and D3D12 overlay."
+source: open
+license: GPL-3.0
+languages: ["C++", "C#", "Python"]
+links:
+  repo: https://github.com/L7NEG/scripthook-vi
+  other:
+    - label: "Second copy (lucienlmy)"
+      url: https://github.com/lucienlmy/scripthook-vi
+maturity: prototype
+maturity_note: "v0.8.1 (2026-12-16) came out after the original repository disappeared; the README is still the original one. A second copy, lucienlmy/scripthook-vi, stopped at v0.7.0 on 2026-12-14."
+capabilities:
+  native_invocation: done
+  script_threads: done
+  plugin_api: done
+  native_db: done
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-27
+  created_source: repository creation date
+events:
+  - date: 2026-12-16
+    type: release
+    note: "v0.8.1 released."
+    url: https://github.com/L7NEG/scripthook-vi/releases
+  - date: 2026-11-27
+    type: created
+    note: "Repository created."
+    url: https://github.com/L7NEG/scripthook-vi
+red_flags:
+  - "Copy of a deleted project; who maintains it is not stated."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

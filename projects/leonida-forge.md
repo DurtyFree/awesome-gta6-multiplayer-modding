@@ -18,16 +18,16 @@ Community project building a GPUI desktop app (Windows, Direct3D 12 viewport) an
 | Repo | <https://github.com/leonidaforge/leonida-forge> |
 | Discord | <https://discord.gg/PJgVZCuWGf> |
 | Format research repository | <https://github.com/leonidaforge/research> |
-| Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-23 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 5 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 7 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
 - Discord: 12 members, 3 online (server “Leonida Forge”, server created 2026-11-24)
 
 ### Stars over time
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 5 | 1 | 0 | 12 | 3 |  |  |
-| 2026-12-17 | 5 | 1 | 0 | 10 | 4 |  |  |
-| 2026-12-16 | 5 | 1 | 0 | 10 | 5 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 7 | 1 | 0 | 12 | 3 |  |  |  |
+| 2026-12-21 | 5 | 1 | 0 | 12 | 3 |  |  |  |
+| 2026-12-17 | 5 | 1 | 0 | 10 | 4 |  |  |  |
+| 2026-12-16 | 5 | 1 | 0 | 10 | 5 |  |  |  |
 
 </details>
 
@@ -59,6 +60,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-20** · release · beta-21-1. ([source](https://github.com/leonidaforge/leonida-forge/releases))
 - **2026-12-17** · commit · Name-table work (LUT versions 7 and 8, built-in sharded name artifact) and resource parser fixes. ([source](https://github.com/leonidaforge/leonida-forge/commits/main))
 
 ---

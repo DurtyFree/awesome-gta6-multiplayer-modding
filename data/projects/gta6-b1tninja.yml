@@ -1,0 +1,31 @@
+id: gta6-b1tninja
+name: "gta6 (b1tninja)"
+category: research
+summary: "Reverse-engineering notes and an RPF9 reader in Rust with Python bindings for the Xbox Series install layout."
+source: open
+languages: ["Rust", "Python"]
+links:
+  repo: https://github.com/b1tninja/gta6
+maturity: prototype
+maturity_note: "Two days of commits (2026-11-23 and 2026-11-24), no release."
+capabilities:
+  documentation: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-23
+  created_source: repository creation date
+events:
+  - date: 2026-11-24
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/b1tninja/gta6
+  - date: 2026-11-23
+    type: created
+    note: "Repository created."
+    url: https://github.com/b1tninja/gta6
+red_flags:
+  - "No license file."
+  - "Includes tooling to recover archive keys from the user's own files."
+last_reviewed: 2026-12-24

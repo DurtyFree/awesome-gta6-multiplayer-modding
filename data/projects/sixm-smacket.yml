@@ -1,0 +1,38 @@
+id: sixm-smacket
+name: "SixM (smacket-dev)"
+category: multiplayer
+summary: "Open-source FiveM-style multiplayer framework for GTA VI PC ports based on ReVIvedMP 0.0.91, with Lua, JavaScript and C# server scripts."
+source: open
+license: GPL-3.0
+languages: ["Rust", "Lua", "Python"]
+links:
+  repo: https://github.com/smacket-dev/SixM
+maturity: prototype
+maturity_note: "Two test releases on 2026-12-22 and a self-reported 26.4% to v1.0; the README says most features were tested only with automated clients and not yet in the game."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  combat_sync: partial
+  world_sync: partial
+  dedicated_server: done
+  server_scripting: partial
+  voice_chat: partial
+  launcher: done
+  server_browser: partial
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-22
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: release
+    note: "v0.0.92-sixm.6 released."
+    url: https://github.com/smacket-dev/SixM/releases
+red_flags:
+  - "Same name as several unrelated 'SixM' projects."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

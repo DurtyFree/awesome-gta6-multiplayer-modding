@@ -1,0 +1,29 @@
+id: rpf9-extract-offs
+name: "rpf9-extract"
+category: tooling
+summary: "Minimal Rust command-line extractor for RPF9 archives."
+source: open
+languages: ["Rust"]
+links:
+  repo: https://github.com/offs/rpf9-extract
+maturity: prototype
+maturity_note: "Single day of commits on 2026-11-20."
+capabilities:
+  archive_read: done
+  asset_view: "no"
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-20
+  created_source: repository creation date
+events:
+  - date: 2026-11-20
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/offs/rpf9-extract
+red_flags:
+  - "No license file."
+last_reviewed: 2026-12-24

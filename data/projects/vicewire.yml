@@ -1,0 +1,33 @@
+id: vicewire
+name: "Vicewire"
+category: multiplayer
+summary: "Community multiplayer in private development; the public code is a Solana devnet companion and its tests, not the multiplayer client."
+source: open
+license: Apache-2.0
+languages: ["Python", "JavaScript", "C++"]
+links:
+  repo: https://github.com/VicewireLabs/vicewire
+maturity: concept
+maturity_note: "Published notes describe Windows tests with two native test clients exchanging simulated movement; no in-game session, client source or build is public."
+capabilities:
+  player_sync: unknown
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-27
+  created_source: repository creation date
+events:
+  - date: 2026-12-20
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/VicewireLabs/vicewire
+  - date: 2026-11-27
+    type: created
+    note: "Repository created."
+    url: https://github.com/VicewireLabs/vicewire
+red_flags:
+  - "Public repository contains cryptocurrency (Solana) companion code, not a playable client."
+  - "Test access by invitation through a social media account."
+last_reviewed: 2026-12-24

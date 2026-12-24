@@ -11,7 +11,7 @@ languages: [C++, Lua]
 aliases: [ViceMenu]
 links:
   repo: https://github.com/0x000NULL/vicehook
-  website: https://projects.ethanaldrich.net/vicehook/
+  website: https://vicehook.com/
   discord: https://discord.gg/JMUHz5CDF3
   other:
     - label: Lua mod template
@@ -33,6 +33,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-23
+    type: release
+    note: "v0.31.0; new website vicehook.com with wiki, API and natives reference."
+    url: https://github.com/0x000NULL/vicehook/releases
   - date: 2026-12-17
     type: release
     note: v0.14.2 fixes stutter with ViceMenu loaded.
@@ -64,4 +68,4 @@ events:
 red_flags:
   - Unsigned DLL that hooks game code; the README explains antivirus warnings and publishes SHA-256 files for each release.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,29 @@
+id: rageops
+name: "rageops"
+category: tooling
+summary: "Rust monitoring agent and release tracker for FiveM, RedM and planned GTA VI multiplayer servers."
+source: open
+license: MIT
+languages: ["Rust", "TypeScript", "CSS"]
+links:
+  repo: https://github.com/soydex/rageops
+maturity: prototype
+maturity_note: "Published 2026-12-21 without a release; GTA VI support is announced as \"ready\", but no working integration is shown."
+capabilities:
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-21
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/soydex/rageops
+  - date: 2026-12-21
+    type: created
+    note: "Repository created."
+    url: https://github.com/soydex/rageops
+last_reviewed: 2026-12-24

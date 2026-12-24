@@ -14,16 +14,16 @@
 | Source | 🔓 Open source (Apache-2.0) |
 | Languages | Rust |
 | Repo | <https://github.com/dhannyell/chomp> |
-| Created | 2026-11-27 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-27 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.6.5` (2026-12-18)
+- GitHub: ⭐ 5 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.6.5` (2026-12-18)
 
 ### Stars over time
 
@@ -31,11 +31,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 5 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

@@ -18,16 +18,16 @@ It optionally bundles the shadcn-vi design system; an example puts the VI Menu m
 | Languages | JavaScript, CSS, Luau |
 | Repo | <https://github.com/dazacode/phone-kit> |
 | Website | <https://dazacode.github.io/phone-kit/> |
-| Created | 2026-12-14 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-14 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 3 stars · 🍴 2 forks · 👀 0 watchers · 5 open issues · state `ok` · latest release `v0.3.0` (2026-12-14)
+- GitHub: ⭐ 4 stars · 🍴 3 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v0.3.0` (2026-12-14)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 3 | 2 | 0 |  |  |  |  |
-| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 4 | 3 | 0 |  |  |  |  |  |
+| 2026-12-21 | 3 | 2 | 0 |  |  |  |  |  |
+| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

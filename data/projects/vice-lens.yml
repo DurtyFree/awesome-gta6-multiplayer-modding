@@ -1,0 +1,29 @@
+id: vice-lens
+name: Vice Lens
+category: tooling
+summary: "Desktop explorer for GTA VI's game files on Linux and Windows: full map with placements, posed 3D models, textures, movies, sound and text."
+source: open
+license: MIT
+languages: ["Rust", "JavaScript"]
+links:
+  repo: https://github.com/Librett0/vice-lens
+maturity: alpha
+maturity_note: "Three releases (v0.1.2 on 2026-11-22) with a broad documented feature set; no commits since the day of publication."
+capabilities:
+  archive_read: done
+  asset_view: done
+  asset_export: done
+  archive_write: "no"
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (read-only copy on git.gtahub.st)"
+  created: 2026-11-22
+  created_source: repository creation date
+events:
+  - date: 2026-11-22
+    type: release
+    note: "v0.1.2 released."
+    url: https://github.com/Librett0/vice-lens/releases
+last_reviewed: 2026-12-24

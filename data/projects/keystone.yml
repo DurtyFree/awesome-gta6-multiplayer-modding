@@ -26,6 +26,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search / web search)
 events:
+  - date: 2026-12-21
+    type: release
+    note: "v0.3.0."
+    url: https://github.com/dazacode/keystone/releases
   - date: 2026-12-14
     type: release
     note: v0.2.0 released.
@@ -38,4 +42,4 @@ red_flags:
   - Prebuilt unsigned Windows binaries.
   - Requires an unofficial PC port of a leaked console build.
 notes: Same author publishes phone-kit and shadcn-vi (listed separately) and a port launcher (not listed).
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

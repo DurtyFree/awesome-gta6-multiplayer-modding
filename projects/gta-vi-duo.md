@@ -19,14 +19,14 @@ GTA VI DUO adds a second local player (using Lucia's model when available) with 
 | Repo | <https://github.com/ToxiCreep/My-only-vice> |
 | Upstream 4PlayersCoop | <https://github.com/vyksav/4PlayersCoop> |
 | 4PlayersCoopVodka0.6.0 (GitHub fork by the same author) | <https://github.com/ToxiCreep/4PlayersCoopVodka0.6.0> |
-| Created | 2026-12-14 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-14 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

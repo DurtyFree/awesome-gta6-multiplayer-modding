@@ -33,6 +33,10 @@ dates:
   created: 2026-12-07
   created_source: GitHub repository creation date
 events:
+  - date: 2026-12-20
+    type: release
+    note: "1.4.0 with chat and optional voice."
+    url: https://github.com/Satanas1275/Kerosene-multiplayer/releases
   - date: 2026-12-17
     type: commit
     note: Street replication fixes (removed faulting vehicle queries, deferred deletion checks).
@@ -58,4 +62,4 @@ red_flags:
   - Release zips ship a prebuilt ASI binary.
   - Requires an unofficial PC port of a leaked console build.
 notes: GitHub reports the license as NOASSERTION; the LICENSE file and README state CC BY-NC-SA 4.0.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

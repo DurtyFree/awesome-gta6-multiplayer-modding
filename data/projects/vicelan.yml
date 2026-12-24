@@ -37,4 +37,4 @@ events:
 red_flags:
   - Requires an unofficial PC port of a leaked console build.
 notes: Category follows its upstream Kerosene Multi, which calls itself co-op; ViceLAN itself allows up to 16 players per lobby. GitHub reports the license as NOASSERTION; LICENSE states CC BY-NC-SA 4.0.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -23,14 +23,14 @@ The docs also describe FiveM-style "OneSync" multiplayer server scripting; the n
 | Documentation repository | <https://github.com/Audacity6io/Audacity-6-Docs> |
 | Created | 2026-12-06 <sub>(Discord server creation date (guild id snowflake of discord.gg/USJFxrpCM4))</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 natives"))</sub> |
-| Last sign of activity | 2026-12-15 <sub>(commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.0.0` (2026-12-11)
+- GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.0.1` (2026-12-23)
 - Discord: 5 members, 0 online (server “Audacity 6”, server created 2026-12-06)
 - Website: `up` (HTTP 200)
 
@@ -40,10 +40,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2 | 0 | 0 | 5 | 0 |  |  |
-| 2026-12-18 | 2 | 0 | 0 | 4 | 0 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 0 | 5 | 0 |  |  |  |
+| 2026-12-21 | 2 | 0 | 0 | 5 | 0 |  |  |  |
+| 2026-12-18 | 2 | 0 | 0 | 4 | 0 |  |  |  |
 
 </details>
 
@@ -70,6 +71,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-23** · release · v1.0.1; also mirrored on git.gtahub.st. ([source](https://github.com/Audacity6L/Audacity-6-Modloader/releases))
 - **2026-12-15** · commit · Docs add about 96,000 carved hashes and RPF name-carving tools. ([source](https://github.com/Audacity6io/Audacity-6-Docs/commit/68880b2f62e783f628c095730ebdcd3f84ce67c2))
 - **2026-12-14** · website · Documentation site published (v1.0.0 of the docs repository). ([source](https://github.com/Audacity6io/Audacity-6-Docs/releases/tag/v1.0.0))
 - **2026-12-11** · release · a6modloader v1.0.0 with a hello_mod example package. ([source](https://github.com/Audacity6L/Audacity-6-Modloader/releases/tag/v1.0.0))

@@ -20,13 +20,13 @@ Clean-room decoder for BCPack, the entropy codec of the Xbox Series X|S Media De
 | Created | 2026-11-21 <sub>(https://github.com/Ahmet-Dedeler/bcpack-rs)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-12-05 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 28 stars · 🍴 7 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 29 stars · 🍴 7 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,10 +34,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 28 | 7 | 0 |  |  |  |  |
-| 2026-12-18 | 28 | 7 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 29 | 7 | 0 |  |  |  |  |  |
+| 2026-12-21 | 28 | 7 | 0 |  |  |  |  |  |
+| 2026-12-18 | 28 | 7 | 0 |  |  |  |  |  |
 
 </details>
 

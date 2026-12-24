@@ -1,0 +1,31 @@
+id: sixm-mauri9911
+name: "SixM (mauri9911)"
+category: multiplayer
+summary: "Spanish-language Rust multiplayer with OneSync-style entity ownership: UDP protocol, dedicated server and a VIper client mod."
+source: open
+languages: ["Rust", "Shell"]
+links:
+  repo: https://github.com/mauri9911/SixM
+maturity: prototype
+maturity_note: "Ten commits on 2026-12-07 with protocol, server and client mod source; no release or test reports."
+capabilities:
+  player_sync: unknown
+  world_sync: partial
+  dedicated_server: partial
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-07
+  created_source: repository creation date
+events:
+  - date: 2026-12-07
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/mauri9911/SixM
+red_flags:
+  - "Same name as several unrelated 'SixM' projects."
+  - "No license file."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

@@ -41,4 +41,4 @@ red_flags:
   - Mods Folder Loader installs as a winhttp.dll proxy.
   - The author is labelled "6mods team" on GTA6-Mods.io, the site that hosts the downloads and promotes its own installer app (Overshee).
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

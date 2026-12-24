@@ -20,11 +20,11 @@ No source repository or project page was found; the only public information is t
 | Created | 2026-12-07 <sub>(https://allgta6mods.com/mod/mods-folder-loader-maf/)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search, AllGTA6Mods tools category))</sub> |
 | Last sign of activity | 2026-12-17 <sub>(release)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - Website: `up` (HTTP 200)
 

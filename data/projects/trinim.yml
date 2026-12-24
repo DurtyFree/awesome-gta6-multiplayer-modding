@@ -1,0 +1,31 @@
+id: trinim
+name: "TriniM"
+category: multiplayer
+summary: "SixM/FiveM-style multiplayer platform written from scratch: native launcher, client, in-game extension and Lua-scripted dedicated server."
+source: open
+license: MIT
+languages: ["C++", "TypeScript", "Rust"]
+links:
+  repo: https://github.com/pitchlakestudiostt/TriniM
+maturity: prototype
+maturity_note: "Ten commits on 2026-12-19, no release; the in-game UI host is marked as coming later and no test in the game is described."
+capabilities:
+  player_sync: unknown
+  dedicated_server: partial
+  server_scripting: partial
+  launcher: partial
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-19
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/pitchlakestudiostt/TriniM
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

@@ -1,0 +1,34 @@
+id: percy6stars
+name: "Percy6Stars"
+category: tooling
+summary: "macOS-focused RPF9/TTPF archive explorer based on PercyStar, with video, audio and 3D model previews."
+description: |
+  Fork of rpatty-dev/PercyStar (listed separately) with its own development.
+source: open
+languages: ["Rust", "Python", "Shell"]
+links:
+  repo: https://github.com/Ahmet-Dedeler/Percy6Stars
+maturity: alpha
+maturity_note: "53 stars; no packaged release and no commits after 2026-12-02."
+capabilities:
+  archive_read: done
+  asset_view: done
+  asset_export: partial
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-20
+  created_source: repository creation date
+events:
+  - date: 2026-12-02
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/Ahmet-Dedeler/Percy6Stars
+  - date: 2026-11-20
+    type: created
+    note: "Repository created."
+    url: https://github.com/Ahmet-Dedeler/Percy6Stars
+last_reviewed: 2026-12-24

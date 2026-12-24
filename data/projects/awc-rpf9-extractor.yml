@@ -40,4 +40,4 @@ events:
     url: https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/tag/v1.0.0
 red_flags:
   - Release assets are prebuilt Windows executables and an Android APK; the APK can download and install its own updates.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,30 @@
+id: gta6-video-reader
+name: "gta6-video-reader"
+category: tooling
+summary: "Python and C pipeline that converts Bink 2 video streams stored in GTA VI's RPF9 archives, with notes on the format."
+source: open
+license: MIT
+languages: ["Python", "C"]
+links:
+  repo: https://github.com/hoshino-114514/gta6-video-reader
+maturity: early-alpha
+maturity_note: "Single publication on 2026-11-23; the author reports a check over 520 video files, no release."
+capabilities:
+  archive_read: partial
+  asset_export: partial
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-23
+  created_source: repository creation date
+events:
+  - date: 2026-11-23
+    type: created
+    note: "Repository created."
+    url: https://github.com/hoshino-114514/gta6-video-reader
+red_flags:
+  - "Needs a proprietary Bink 2 decoder that is not included."
+last_reviewed: 2026-12-24

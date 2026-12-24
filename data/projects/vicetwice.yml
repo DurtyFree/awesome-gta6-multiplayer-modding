@@ -1,0 +1,40 @@
+id: vicetwice
+name: "ViceTwice"
+category: coop
+summary: "Two-player story co-op as a VISE plugin: the host plays Jason, the guest Lucia, each in their own full copy of the game."
+source: open
+license: AGPL-3.0
+languages: ["Rust"]
+links:
+  repo: https://gitlab.com/vicetwice/vicetwice
+  fluxer: https://fluxer.gg/0vAU1aiU
+  other:
+    - label: "Mirror on git.gtahub.st"
+      url: https://git.gtahub.st/EmberReD/vicetwice
+maturity: alpha
+maturity_note: "v0.6.0 (2026-12-18) syncs poses, vehicles, weapons, clock and weather; missions run in the host's game and are not fully shared yet."
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  combat_sync: done
+  world_sync: partial
+  dedicated_server: "no"
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (Forgejo search on git.gtahub.st)"
+  created: 2026-12-07
+  created_source: git.gtahub.st mirror repository creation date
+events:
+  - date: 2026-12-18
+    type: release
+    note: "v0.6.0 released."
+    url: https://git.gtahub.st/EmberReD/vicetwice/releases
+  - date: 2026-12-07
+    type: created
+    note: "Repository created (see creation source)."
+    url: https://gitlab.com/vicetwice/vicetwice
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

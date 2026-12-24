@@ -21,11 +21,11 @@ Not related by any evidence found to TeamViceM/ViceM-Project, the RK-Osss "ViceM
 | Created | 2026-12-07 <sub>(vicem.gg domain registration date (WHOIS))</sub> |
 | First seen by this list | 2026-12-18 <sub>(maintainer request (x.com/vicem_gg))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(website)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - Website: `up` (HTTP 200)
 

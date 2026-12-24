@@ -43,4 +43,5 @@ events:
 red_flags:
   - Installer was a remote script piped into the shell (curl | bash / irm | iex).
   - Repository and account deleted without notice; mirrors or re-uploads are unverified.
-last_reviewed: 2026-12-18
+notes: "Continued copies exist: L7NEG/scripthook-vi (listed separately) and lucienlmy/scripthook-vi."
+last_reviewed: 2026-12-24

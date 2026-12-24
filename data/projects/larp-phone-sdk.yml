@@ -1,0 +1,32 @@
+id: larp-phone-sdk
+name: "larp-phone-sdk"
+category: framework
+summary: "SDK for native in-game phone apps on the LarpCity PC port that needs neither VISE nor VIper."
+source: open
+languages: ["Rust", "C", "Shell"]
+links:
+  repo: https://github.com/rhymingobituary-lab/larp-phone-sdk
+maturity: early-alpha
+maturity_note: "First alpha (v0.1.0-alpha.1) on 2026-12-23 with example apps and in-game pictures."
+capabilities:
+  plugin_api: done
+  docs: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-22
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: release
+    note: "v0.1.0-alpha.1 released."
+    url: https://github.com/rhymingobituary-lab/larp-phone-sdk/releases
+  - date: 2026-12-22
+    type: created
+    note: "Repository created."
+    url: https://github.com/rhymingobituary-lab/larp-phone-sdk
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

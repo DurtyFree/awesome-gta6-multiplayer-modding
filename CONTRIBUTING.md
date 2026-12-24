@@ -33,7 +33,7 @@ source: open                 # open | closed | mixed | unknown
 license: MIT                 # optional
 languages: [C++, Lua]        # optional
 aliases: [ExMP]              # optional, other names
-links:                       # at least one; repo must be https://github.com/OWNER/REPO for automatic metrics
+links:                       # at least one; repos on GitHub, gitlab.com and Forgejo/Gitea hosts (https://HOST/OWNER/REPO) get automatic metrics
   repo: https://github.com/example/example-mp
   website: https://example.com
   discord: https://discord.gg/abcdef   # project's own permanent invite → automatic member count
@@ -87,7 +87,7 @@ Judge from **evidence** (code, builds, unedited footage), not from roadmaps. Whe
 
 ### Status
 
-Leave `status: auto`. The status is computed from the most recent of: last commit, latest release, and the newest entry in `events`. Use `removed` or `discontinued` only with evidence in `status_note`. Archived GitHub repositories are detected automatically.
+Leave `status: auto`. The status is computed from the most recent of: last commit, latest release, and the newest entry in `events`. Use `removed` or `discontinued` only with evidence in `status_note`. Archived repositories are detected automatically.
 
 ## Local checks
 

@@ -1,0 +1,35 @@
+id: openvhook
+name: "OpenVHook"
+category: scripthook
+summary: "Open-source Script Hook V replacement with its own ASI loader that now supports both GTA V and GTA VI."
+source: open
+license: GPL-2.0
+languages: ["C++", "C", "Python"]
+links:
+  repo: https://github.com/CamxxCore/OpenVHook
+maturity: alpha
+maturity_note: "GTA VI support is in the public releases (v1.0.2 on 2026-12-22); it continues an older GTA V project. No GTA VI compatibility list was found."
+capabilities:
+  native_invocation: done
+  script_threads: done
+  asi_loading: done
+  plugin_api: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-27
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: release
+    note: "v1.0.2 released."
+    url: https://github.com/CamxxCore/OpenVHook/releases
+  - date: 2026-11-27
+    type: created
+    note: "Repository created."
+    url: https://github.com/CamxxCore/OpenVHook
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

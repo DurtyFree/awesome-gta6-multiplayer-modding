@@ -35,4 +35,4 @@ events:
   type: release
   note: 'v1.0.0-beta: first Windows x64 release.'
   url: https://github.com/cayetanobp/ViceModVI-XBOX/releases/tag/v1.0.0-beta
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -18,17 +18,17 @@ Joins the VISE catalog (MIT), the ScriptHook VI NativeDB (CC BY 4.0) and ragetoo
 | Repo | <https://github.com/VantaGTA6/natives> |
 | Website | <https://vantagta6.github.io/natives/> |
 | Discord | <https://discord.gg/kn4qXazS9N> |
-| Created | 2026-12-12 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-12 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
-- Discord: 11 members, 6 online (server “Vanta - GTA VI”, server created 2026-12-03)
+- Discord: 13 members, 7 online (server “Vanta - GTA VI”, server created 2026-12-03)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 | 11 | 6 |  |  |
-| 2026-12-17 | 0 | 0 | 0 | 11 | 8 |  |  |
-| 2026-12-16 | 0 | 0 | 0 | 11 | 8 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 | 13 | 7 |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 | 11 | 6 |  |  |  |
+| 2026-12-17 | 0 | 0 | 0 | 11 | 8 |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 | 11 | 8 |  |  |  |
 
 </details>
 

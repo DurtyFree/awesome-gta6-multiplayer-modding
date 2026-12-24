@@ -1,0 +1,35 @@
+id: 6stars
+name: "6stars"
+category: tooling
+summary: "Native macOS viewer in Swift and Metal that streams the GTA VI map from the user's own archives, with lighting and weather."
+source: open
+languages: ["C++", "Swift", "C"]
+links:
+  repo: https://github.com/meetox80/6stars
+  website: https://6stars.ox80.cc
+maturity: alpha
+maturity_note: "49 stars; renders map, vegetation, sky and ocean according to the README, no packaged release."
+capabilities:
+  archive_read: done
+  asset_view: done
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-21
+  created_source: repository creation date
+events:
+  - date: 2026-11-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/meetox80/6stars
+  - date: 2026-11-21
+    type: created
+    note: "Repository created."
+    url: https://github.com/meetox80/6stars
+red_flags:
+  - "No license file."
+  - "Described as an independent engine; it views the map and does not run the game."
+last_reviewed: 2026-12-24

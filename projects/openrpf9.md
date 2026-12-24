@@ -10,7 +10,7 @@ Bypasses the encrypted RPF9 table of contents: checks the header magic, scans al
 
 | | |
 |---|---|
-| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Status | 🟡 **Slowing** — Last sign of activity 31-90 days ago. |
 | Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
 | Maturity notes | Two releases (ORPF-v0.1 on 2026-11-21, ORPF-v1.1 on 2026-11-23) with a Windows build; works without file names since the TOC is not decrypted. 7 commits, no push since 2026-11-23. |
 | Source | 🔓 Open source (MIT) |
@@ -19,11 +19,11 @@ Bypasses the encrypted RPF9 table of contents: checks the header magic, scans al
 | Created | 2026-11-21 <sub>(https://github.com/shrewbrewsh/OpenRPF9)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (credited in 6to5m README))</sub> |
 | Last sign of activity | 2026-11-23 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 18 stars · 🍴 2 forks · 👀 1 watchers · 1 open issues · state `ok`
 
@@ -33,10 +33,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 18 | 2 | 1 |  |  |  |  |
-| 2026-12-18 | 18 | 2 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 18 | 2 | 1 |  |  |  |  |  |
+| 2026-12-21 | 18 | 2 | 1 |  |  |  |  |  |
+| 2026-12-18 | 18 | 2 | 1 |  |  |  |  |  |
 
 </details>
 

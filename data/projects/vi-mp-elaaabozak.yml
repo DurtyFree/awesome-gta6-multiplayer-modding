@@ -1,21 +1,17 @@
 id: vi-mp-elaaabozak
 name: VI-MP (elaaabozak)
 category: multiplayer
-summary: Archived C++/Lua multiplayer source (server, client menus, ASI plugin) built for the VI-AIO runner bundle; continued as VIMP (vimp.fr), unrelated to the VI-MP organisation.
+summary: Archived C++/Lua multiplayer source (server, client menus, ASI plugin) built for the VI-AIO runner bundle, unrelated to the VI-MP organisation.
 description: |
   Server with Lua resources, bans and a public server list, client menus with server browser and Discord sign-in, and a VI-MP.asi plugin using a ScriptHookVI build. Releases were published only inside the author's VI-AIO runner bundle.
   The README describes multiplayer as in testing and integration into the runner as undecided.
-  The repository was archived on 2026-12-14 when the author created elaaabozak/VIMP (README with concept images only) and the website vimp.fr, which says VIMP 1.0.0 is due "this week" while multiplayer is not available yet.
+  The repository was archived on 2026-12-14 when the author created elaaabozak/VIMP (README with concept images only) and a website for it.
 source: open
 license: GPL-3.0
 languages: [C++, Lua]
-aliases: [VIMP (vimp.fr)]
+aliases: [VIMP (elaaabozak)]
 links:
   repo: https://github.com/elaaabozak/VI-MP
-  website: https://vimp.fr
-  other:
-    - label: Successor repository (README only)
-      url: https://github.com/elaaabozak/VIMP
 maturity: prototype
 maturity_note: Source only, marked 'in testing'; no standalone release and no footage found.
 capabilities:
@@ -23,15 +19,23 @@ capabilities:
   dedicated_server: partial
   server_scripting: partial
   server_browser: partial
-status: auto
+status: removed
+status_note: The repository returns 404 and its successor elaaabozak/VIMP was blocked by GitHub on 2026-12-22 after a Take-Two DMCA notice (checked 2026-12-24).
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+  - date: 2026-12-24
+    type: removed
+    note: "elaaabozak/VI-MP returns 404; the successor's website now offers a PC port installer and is no longer linked here. A copy of the source is at TeamViceM/VI-MP."
+    url: https://github.com/elaaabozak/VI-MP
+  - date: 2026-12-22
+    type: removed
+    note: "GitHub blocked the successor repository elaaabozak/VIMP after a Take-Two DMCA notice (HTTP 451)."
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md
   - date: 2026-12-18
     type: website
-    note: "vimp.fr announces VIMP 1.0.0 for this week; the site says multiplayer is not available yet."
-    url: https://vimp.fr
+    note: "The successor's website announces VIMP 1.0.0 for this week and says multiplayer is not available yet."
   - date: 2026-12-14
     type: removed
     note: "Repository archived without a stated reason, minutes after the author created elaaabozak/VIMP (README only, \"private testing\")."
@@ -44,5 +48,5 @@ red_flags:
   - Builds were distributed only inside a PC port bundle (VI-AIO).
   - Name collision with VI:MP (VI-MP organisation).
   - Discord invite in the README had expired on 2026-12-16.
-  - Successor README shows only AI-generated concept images; vimp.fr also hosts a PC port installer (VI-Engine).
-last_reviewed: 2026-12-18
+  - Successor README shows only AI-generated concept images; its website also hosts a PC port installer (VI-Engine).
+last_reviewed: 2026-12-24

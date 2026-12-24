@@ -1,0 +1,31 @@
+id: xmp-package
+name: "XMP"
+category: framework
+summary: "Proposed common package format for GTA VI mods across PC ports, with a specification, ABI headers, JSON schemas and a Rust library."
+source: open
+license: MIT
+languages: ["Rust", "C", "Shell"]
+links:
+  repo: https://github.com/CaullenOmdahl/xmp
+maturity: concept
+maturity_note: "Specification v1.0 and reference code, no release; no port or mod manager that adopted it was found."
+capabilities:
+  plugin_api: partial
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-09
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/CaullenOmdahl/xmp
+  - date: 2026-12-09
+    type: created
+    note: "Repository created."
+    url: https://github.com/CaullenOmdahl/xmp
+last_reviewed: 2026-12-24

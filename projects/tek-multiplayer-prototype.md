@@ -21,11 +21,11 @@ No public build exists; any download claiming to be this prototype is fake.
 | Created | 2026-11-26 <sub>(https://dexerto.com/gta/gta-6-multiplayer-shown-running-on-unofficial-pc-port-3431644)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (press))</sub> |
 | Last sign of activity | 2026-11-27 <sub>(news)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 
 ## Capabilities

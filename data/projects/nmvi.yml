@@ -40,4 +40,4 @@ red_flags:
   - 'No open-source license: the LICENSE file reserves all rights to the original code (third-party parts keep their licenses).'
   - Replaces VISE's stream provider (plugins/vise-vfs.asi); a VISE update can restore the stock one.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

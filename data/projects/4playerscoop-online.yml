@@ -1,0 +1,34 @@
+id: 4playerscoop-online
+name: "4PlayersCoop Online"
+category: coop
+summary: "Experimental online variant of the 4PlayersCoop idea for two to four PCs, joined by link through a Cloudflare tunnel."
+source: open
+license: GPL-3.0
+languages: ["HTML", "Python", "C++"]
+links:
+  repo: https://github.com/kentos-1/4PlayersCoop-Online
+maturity: prototype
+maturity_note: "Alpha 1 (2026-12-15) sends only position and direction of players on foot; the README says joining from different PCs is not confirmed."
+capabilities:
+  player_sync: partial
+  vehicle_sync: "no"
+  npc_sync: "no"
+  world_sync: "no"
+  dedicated_server: "no"
+  launcher: done
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-15
+  created_source: repository creation date
+events:
+  - date: 2026-12-15
+    type: release
+    note: "v0.1.0-online-alpha.1 released."
+    url: https://github.com/kentos-1/4PlayersCoop-Online/releases
+red_flags:
+  - "The build downloads VISE, the mod and cloudflared by itself."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

@@ -17,16 +17,16 @@ Tab-separated lookup tables for names the game stores as 32-bit joaat hashes (st
 | Languages | Python |
 | Repo | <https://github.com/NotHGM/gta6-hash-database> |
 | Save Garage (PS5 story save editor by the same author) | <https://github.com/NotHGM/save-garage> |
-| Created | 2026-11-25 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-25 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-16 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 29 stars · 🍴 9 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
+- GitHub: ⭐ 35 stars · 🍴 10 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v1.0.0` (2026-11-25)
 
 ### Stars over time
 
@@ -34,11 +34,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 29 | 9 | 0 |  |  |  |  |
-| 2026-12-17 | 28 | 8 | 0 |  |  |  |  |
-| 2026-12-16 | 26 | 6 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 35 | 10 | 0 |  |  |  |  |  |
+| 2026-12-21 | 29 | 9 | 0 |  |  |  |  |  |
+| 2026-12-17 | 28 | 8 | 0 |  |  |  |  |  |
+| 2026-12-16 | 26 | 6 | 0 |  |  |  |  |  |
 
 </details>
 

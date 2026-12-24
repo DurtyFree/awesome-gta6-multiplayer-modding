@@ -1,0 +1,36 @@
+id: vinco
+name: "VINCØ"
+category: scripthook
+summary: "Mod menu and Lua mod loader for GTA VI story mode, developed from ViceHook, with 19 built-in Lua mods and a native console."
+source: open
+languages: ["C++", "NASL", "Python"]
+aliases: ["VINCO"]
+links:
+  repo: https://github.com/BattleOnTheRock/VINCO
+maturity: alpha
+maturity_note: "Twelve releases in one week (v0.10.0 on 2026-12-20) with a long documented menu; story mode only."
+capabilities:
+  native_invocation: done
+  plugin_api: done
+  native_db: partial
+  docs: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-14
+  created_source: repository creation date
+events:
+  - date: 2026-12-20
+    type: release
+    note: "v0.10.0 released."
+    url: https://github.com/BattleOnTheRock/VINCO/releases
+  - date: 2026-12-14
+    type: created
+    note: "Repository created."
+    url: https://github.com/BattleOnTheRock/VINCO
+red_flags:
+  - "Mainly a mod menu; the Lua loader is one part of it."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

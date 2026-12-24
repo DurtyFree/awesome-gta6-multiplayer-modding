@@ -1,0 +1,37 @@
+id: larp-coop-d1ll3x3
+name: "larp-coop"
+category: coop
+summary: "Cross-platform co-op for the larp PC port on Windows and Linux: shared cars, traffic, police pursuits, weather and revives."
+source: open
+license: GPL-3.0
+languages: ["Rust", "Python", "Shell"]
+links:
+  repo: https://github.com/d1ll3x3/larp-coop
+maturity: alpha
+maturity_note: "111 commits and 33 releases (v2.0.0-beta.4.8 on 2026-12-20); the README lists open problems such as traffic stutter and passenger poses, and calls extra players and story missions experimental."
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  npc_sync: partial
+  world_sync: done
+  dedicated_server: done
+  launcher: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (aVIary mod registry)"
+  created: 2026-12-06
+  created_source: repository creation date
+events:
+  - date: 2026-12-20
+    type: release
+    note: "v2.0.0-beta.4.8 released."
+    url: https://github.com/d1ll3x3/larp-coop/releases
+  - date: 2026-12-06
+    type: created
+    note: "Repository created."
+    url: https://github.com/d1ll3x3/larp-coop
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

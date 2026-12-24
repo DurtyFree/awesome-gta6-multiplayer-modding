@@ -1,0 +1,29 @@
+id: bcpack-gpu
+name: "bcpack-gpu"
+category: tooling
+summary: "GPU decoder for the Xbox BCPack texture compression used by GTA VI, for DirectX 12 and Vulkan, with a benchmark and an SDK."
+source: open
+languages: ["Rust", "HLSL", "Batchfile"]
+links:
+  repo: https://github.com/POMXARK/bcpack-gpu-hlsl
+  other:
+    - label: "SDK repository"
+      url: https://github.com/POMXARK/bcpack-gpu-sdk
+maturity: alpha
+maturity_note: "Nine releases (v0.10.0 on 2026-11-25); speed figures are the author's own benchmarks."
+capabilities:
+  asset_export: partial
+  archive_write: "no"
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-25
+  created_source: repository creation date
+events:
+  - date: 2026-11-25
+    type: release
+    note: "v0.10.0 released."
+    url: https://github.com/POMXARK/bcpack-gpu-hlsl/releases
+last_reviewed: 2026-12-24

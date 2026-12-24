@@ -1,0 +1,34 @@
+id: projectvi-tronkster
+name: "ProjectVI"
+category: multiplayer
+summary: "Launcher, C#-scripted game server, master list and mod registry for a GTA VI multiplayer; the in-game client is still to be ported."
+source: open
+license: MIT
+languages: ["JavaScript", "C#", "CSS"]
+links:
+  repo: https://github.com/Tronkster/ProjectVI
+maturity: prototype
+maturity_note: "v0.4.1 (2026-11-24) runs with bots, a live map and a reference client in Node; the README offers example packets for porting the client to C++, so players cannot meet in the game yet."
+capabilities:
+  player_sync: planned
+  vehicle_sync: planned
+  dedicated_server: done
+  server_scripting: done
+  text_chat: partial
+  launcher: done
+  server_browser: done
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-24
+  created_source: repository creation date
+events:
+  - date: 2026-11-24
+    type: release
+    note: "v0.4.1 released."
+    url: https://github.com/Tronkster/ProjectVI/releases
+red_flags:
+  - "Launcher and servers were published before a working in-game client."
+last_reviewed: 2026-12-24

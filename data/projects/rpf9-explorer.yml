@@ -25,4 +25,4 @@ dates:
 red_flags:
 - No license file.
 - macOS build only ad-hoc signed, not notarized.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,46 @@
+id: smp
+name: "SMP"
+category: multiplayer
+summary: "Multiplayer platform for GTA VI PC ports with a public launcher and two official servers, a Russian roleplay city and a freeroam server."
+source: mixed
+languages: ["Rust", "JavaScript", "C#"]
+links:
+  repo: https://github.com/SMP-Development/SMP-Launcher
+  website: https://6mp.pro
+  discord: https://discord.gg/v9sHa3mcqn
+  other:
+    - label: "Telegram"
+      url: https://t.me/smp_gta6
+maturity: alpha
+maturity_note: "Public installer (0.5.4 on 2026-12-19) and two listed servers with 150 and 64 slots; the site lists synced movement, vehicles, damage, swimming and minigames. The sync list is the project's own; not independently confirmed."
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  combat_sync: done
+  dedicated_server: done
+  launcher: done
+  server_browser: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-16
+  created_source: repository creation date
+events:
+  - date: 2026-12-19
+    type: release
+    note: "Launcher 0.5.4."
+    url: https://github.com/SMP-Development/SMP-Launcher
+  - date: 2026-12-17
+    type: release
+    note: "v0.5.3 released."
+    url: https://github.com/SMP-Development/SMP-Launcher/releases
+  - date: 2026-12-16
+    type: created
+    note: "Repository created."
+    url: https://github.com/SMP-Development/SMP-Launcher
+red_flags:
+  - "Client and server are closed source; only the launcher source is published, without a license."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

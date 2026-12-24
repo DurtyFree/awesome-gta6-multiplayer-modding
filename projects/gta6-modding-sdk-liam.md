@@ -18,16 +18,16 @@ Per the README, the runtime DLL was loaded in game under a VIctory fork and read
 | Languages | C++, Python, Luau |
 | Repo | <https://github.com/liam-mcelhaney122/gta6-modding-sdk> |
 | Docs | <https://github.com/liam-mcelhaney122/gta6-modding-sdk/blob/main/docs/api/index.md> |
-| Created | 2026-11-25 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-25 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 sdk"))</sub> |
 | Last sign of activity | 2026-12-13 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 9 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 11 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok`
 
 ### Stars over time
 
@@ -35,10 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 9 | 1 | 0 |  |  |  |  |
-| 2026-12-18 | 8 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 11 | 1 | 0 |  |  |  |  |  |
+| 2026-12-21 | 9 | 1 | 0 |  |  |  |  |  |
+| 2026-12-18 | 8 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

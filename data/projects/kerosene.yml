@@ -27,6 +27,10 @@ dates:
   created: 2026-12-02
   created_source: Discord server creation date (guild id snowflake of discord.gg/sDN7XhsYy7)
 events:
+  - date: 2026-12-22
+    type: release
+    note: "v0.14.5-alpha; the source is now also mirrored on git.kerosene.gg."
+    url: https://github.com/ACDevkit/Kerosene/releases
   - date: 2026-12-17
     type: release
     note: v0.13.1-alpha with character restore fixes, more supported runners and ViceHook 0.13.0.
@@ -47,4 +51,4 @@ red_flags:
   - Unsigned DLL/ASI binaries; main download page is on kerosene.gg.
   - Requires an unofficial PC port of a leaked console build.
 notes: Borderline for this list, since it is mainly a trainer; included for its addon API.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,9 +1,9 @@
 id: twinport
 name: TwinPort
 category: coop
-summary: Local couch co-op for up to four players on one screen (players 2-4 press START) for the VODKA PC port, derived from 4PlayersCoop.
+summary: "Couch co-op for the VODKA PC port: up to four players on a shared camera, two in split screen, or one friend streaming in from a second PC."
 description: |
-  TwinPort is a launcher plus co-op plugin that lets players 2 to 4 join a story-mode session on the same PC with their own controllers. It adds an in-game menu for players, cameras, co-op rules (friendly fire, ammo, revive) and three aim-assist modes. The 0.8.0 betas (2026-12-17) add two-player split screen and an experimental "TwinPort Remote" mode for player 2 on another PC (ports 8776/8777), tested only on one PC so far.
+  TwinPort is a launcher plus co-op plugin that lets players 2 to 4 join a story-mode session on the same PC with their own controllers. It adds an in-game menu for players, cameras, co-op rules (friendly fire, ammo, revive) and three aim-assist modes. Version 1.0.0 (2026-12-22) also offers two-player split screen and an experimental Remote Play mode, which streams the host's game to player 2 on another PC in the same local network.
   It credits 4PlayersCoop by vyksav, ToxiCreep's VODKA port of it and modpapi's ScriptHook VI. Launcher MIT; co-op plugin, patches and scripts GPL-3.0-or-later.
 source: open
 license: MIT
@@ -14,7 +14,7 @@ links:
     - label: Upstream 4PlayersCoop
       url: https://github.com/vyksav/4PlayersCoop
 maturity: alpha
-maturity_note: Versioned releases with a detailed status table; most features tested in automated runs with virtual controllers, 2-player play with physical controllers confirmed by the author; four physical controllers, Parsec and Remote between two PCs untested. Local only, no network sync.
+maturity_note: Versioned releases with a detailed status table; most features tested in automated runs with virtual controllers, 2-player play with physical controllers confirmed by the author; four physical controllers, Parsec and Remote Play between two PCs untested. One PC runs the game, so there is no network sync.
 capabilities:
   player_sync: "no"
   combat_sync: done
@@ -26,6 +26,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search)
 events:
+  - date: 2026-12-22
+    type: release
+    note: "v1.0.0, first release marked stable: up to four players on one screen, two in split screen, experimental Remote Play on a local network."
+    url: https://github.com/tadikwa/twinport/releases
   - date: 2026-12-17
     type: release
     note: v0.8.0-beta3 pre-release for VODKA 0.7.7 (split-screen detail fix, Remote client fixes); 0.7.0 stays the recommended version.
@@ -46,4 +50,4 @@ red_flags:
   - Launcher executable is not code-signed (README tells users to bypass SmartScreen).
   - Ships patches against a PC port (VODKA) and a patched co-op launch host.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

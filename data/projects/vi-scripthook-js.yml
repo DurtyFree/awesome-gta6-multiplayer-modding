@@ -34,4 +34,4 @@ red_flags:
   - Runs a local MCP server that can execute code in the game process.
   - Requires an unofficial PC port of a leaked console build.
   - Its target runtime (larp) was taken down on GitHub by a Take-Two DMCA notice dated 2026-12-15.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

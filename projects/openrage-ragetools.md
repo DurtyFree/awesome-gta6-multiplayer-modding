@@ -18,16 +18,16 @@ One editor, one command line and one Rust library for Rockstar RAGE games. Reads
 | Also known as | openragee/openrage |
 | Repo | <https://github.com/ragetools/openrage> |
 | rage.tools (same team) | <https://rage.tools/> |
-| Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-23 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-08 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 57 stars · 🍴 8 forks · 👀 1 watchers · 2 open issues · state `ok` · latest release `v0.2.0` (2026-11-30)
+- GitHub: ⭐ 60 stars · 🍴 8 forks · 👀 1 watchers · 2 open issues · state `ok` · latest release `v0.2.0` (2026-11-30)
 
 ### Stars over time
 
@@ -35,11 +35,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 57 | 8 | 1 |  |  |  |  |
-| 2026-12-17 | 54 | 8 | 1 |  |  |  |  |
-| 2026-12-16 | 54 | 8 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 60 | 8 | 1 |  |  |  |  |  |
+| 2026-12-21 | 57 | 8 | 1 |  |  |  |  |  |
+| 2026-12-17 | 54 | 8 | 1 |  |  |  |  |  |
+| 2026-12-16 | 54 | 8 | 1 |  |  |  |  |  |
 
 </details>
 

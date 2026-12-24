@@ -32,8 +32,12 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+- date: 2026-12-24
+  type: release
+  note: "v0.11.0 moves GTA V assets into GTA VI archives."
+  url: https://github.com/0x000NULL/vicerpf/releases
 - date: 2026-12-17
   type: release
   note: 'v0.4.0: mod install from zip, mod loader split into its own repository (vicerpf-modloader), build attestations for release files.'
   url: https://github.com/0x000NULL/vicerpf/releases/tag/v0.4.0
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,29 @@
+id: gta6-asset-info
+name: "GTA6-Asset-Info"
+category: research
+summary: "Documentation of the Xbox Series build: RPF9 archives, textures, drawables, map data, audio, packaging and executable structure."
+source: open
+license: GPL-3.0
+links:
+  repo: https://github.com/jaylikesbunda/GTA6-Asset-Info
+maturity: alpha
+maturity_note: "Documentation only; last commit 2026-11-30."
+capabilities:
+  documentation: done
+  machine_readable: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-21
+  created_source: repository creation date
+events:
+  - date: 2026-11-30
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/jaylikesbunda/GTA6-Asset-Info
+  - date: 2026-11-21
+    type: created
+    note: "Repository created."
+    url: https://github.com/jaylikesbunda/GTA6-Asset-Info
+last_reviewed: 2026-12-24

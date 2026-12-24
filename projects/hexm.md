@@ -23,9 +23,9 @@ Website combining a GTA VI secrets wiki and interactive map with developer catal
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- Website: `up` (HTTP 200)
+- Website: `blocked` (HTTP 403)
 
 ## Capabilities
 

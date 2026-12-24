@@ -1,0 +1,27 @@
+id: rpf9-rs-appdoze
+name: "rpf9-rs"
+category: tooling
+summary: "RPF9 reader library and command-line tool in Rust without dependencies."
+source: open
+license: MIT
+languages: ["Rust"]
+links:
+  repo: https://github.com/appdoze/rpf9-rs
+maturity: prototype
+maturity_note: "Single day of commits on 2026-12-05."
+capabilities:
+  archive_read: done
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-05
+  created_source: repository creation date
+events:
+  - date: 2026-12-05
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/appdoze/rpf9-rs
+last_reviewed: 2026-12-24

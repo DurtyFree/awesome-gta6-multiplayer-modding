@@ -1,0 +1,37 @@
+id: gta6-mp-defne
+name: "GTA 6MP"
+category: multiplayer
+summary: "Closed-source French multiplayer client for the VODKA PC port that connects only to the project's single official server."
+source: closed
+links:
+  repo: https://github.com/defne781/GTA6-MP
+maturity: early-alpha
+maturity_note: "Seven releases (v1.0.6 on 2026-12-17); the README describes shared players, cars, pedestrians, traffic, robberies and voice. No footage or test reports found."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  npc_sync: partial
+  voice_chat: partial
+  text_chat: partial
+  launcher: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-16
+  created_source: repository creation date
+events:
+  - date: 2026-12-17
+    type: release
+    note: "v1.0.6 released."
+    url: https://github.com/defne781/GTA6-MP/releases
+  - date: 2026-12-16
+    type: created
+    note: "Repository created."
+    url: https://github.com/defne781/GTA6-MP
+red_flags:
+  - "Closed source; only binaries are published."
+  - "Launcher updates itself; the client talks only to the author's server."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

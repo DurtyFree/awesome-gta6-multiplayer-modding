@@ -1,0 +1,36 @@
+id: spofy
+name: "Spofy"
+category: coop
+summary: "Trainer with private co-op sessions for two to five players over invite codes, direct connection or relay, on GTA VI PC ports."
+source: open
+license: MIT
+languages: ["Rust", "PowerShell", "C++"]
+links:
+  repo: https://github.com/Makedonskiyy/Spofy
+maturity: early-alpha
+maturity_note: "Five releases in the first three days (v4.7.0 on 2026-12-22); story co-op is called experimental and no test reports were found."
+capabilities:
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: "no"
+  server_browser: partial
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-20
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: release
+    note: "v4.7.0 released."
+    url: https://github.com/Makedonskiyy/Spofy/releases
+  - date: 2026-12-20
+    type: created
+    note: "Repository created."
+    url: https://github.com/Makedonskiyy/Spofy
+red_flags:
+  - "Bundled with a trainer menu."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

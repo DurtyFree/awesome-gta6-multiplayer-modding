@@ -18,14 +18,14 @@ Not related to the other "ViceMP" repositories on GitHub.
 | Languages | Rust |
 | Repo | <https://github.com/Zmirzz/vicemp> |
 | Website | <https://zmirzz.github.io/vicemp/> |
-| Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-13 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 - Website: `up` (HTTP 200)
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

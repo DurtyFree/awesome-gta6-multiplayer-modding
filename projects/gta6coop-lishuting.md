@@ -21,11 +21,11 @@ Missions, story and save sync are explicitly out of scope. The plugin refuses to
 | Created | 2026-12-10 <sub>(GitHub repository creation date; changelog 1.0.0 dated 2026-12-10)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 coop" --sort stars))</sub> |
 | Last sign of activity | 2026-12-13 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -35,10 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

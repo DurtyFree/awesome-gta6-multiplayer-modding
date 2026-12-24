@@ -29,6 +29,10 @@ dates:
   first_seen: 2026-12-18
   first_seen_via: discovery sweep 2026-12-18 (gh search "gta6 modding")
 events:
+- date: 2026-12-24
+  type: release
+  note: "v0.6.9."
+  url: https://github.com/DVS-code/Vice-City-Studio/releases
 - date: 2026-12-15
   type: release
   note: 'v0.5.1: menu and folder migration hotfix.'
@@ -42,4 +46,4 @@ red_flags:
 - PS5 save editing sends the save file and PSN account ID to a third-party online service (GarlicSaves).
 - Mod loader disables the game's archive signature check in memory; README says story mode only.
 - Mods can include scripts and buttons that start external programs.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

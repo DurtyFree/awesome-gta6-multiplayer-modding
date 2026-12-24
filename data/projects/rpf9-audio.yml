@@ -1,0 +1,28 @@
+id: rpf9-audio
+name: "rpf9-audio"
+category: tooling
+summary: "Read-only Python command-line tool that inspects RPF9 and AWC audio containers and converts their Opus streams to WAV or Ogg."
+source: open
+license: MIT
+languages: ["Python"]
+links:
+  repo: https://github.com/jaylikesbunda/rpf9-audio
+maturity: early-alpha
+maturity_note: "Published on 2026-11-20 without a release or later commits."
+capabilities:
+  archive_read: partial
+  asset_export: partial
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-20
+  created_source: repository creation date
+events:
+  - date: 2026-11-20
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/jaylikesbunda/rpf9-audio
+last_reviewed: 2026-12-24

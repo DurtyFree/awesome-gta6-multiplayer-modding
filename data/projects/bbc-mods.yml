@@ -1,0 +1,36 @@
+id: bbc-mods
+name: "BBC Mods"
+category: scripthook
+summary: "Universal DLL mod loader with an in-game Mod Settings menu, bundled gameplay mods and a mod manager for LarpCity and VODKA."
+source: open
+license: GPL-3.0
+languages: ["Rust", "JavaScript", "PowerShell"]
+links:
+  repo: https://github.com/fxceless/bbc-mods
+  other:
+    - label: BBCViHook (experimental script compatibility)
+      url: https://github.com/fxceless/BBCViHook
+maturity: alpha
+maturity_note: "91 releases since 2026-12-06 (v0.7.84 on 2026-12-23) and an active issue tracker."
+capabilities:
+  asi_loading: done
+  plugin_api: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-06
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: release
+    note: "v0.7.84 released."
+    url: https://github.com/fxceless/bbc-mods/releases
+  - date: 2026-12-06
+    type: created
+    note: "Repository created."
+    url: https://github.com/fxceless/bbc-mods
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

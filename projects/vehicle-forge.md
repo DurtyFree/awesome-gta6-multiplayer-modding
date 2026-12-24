@@ -17,16 +17,16 @@ PySide6 editor with a Rust/C++ native helper and an integrated SixNG-derived res
 | Languages | Python, Rust, C++ |
 | Repo | <https://github.com/zexrox/vehicle-forge> |
 | Vise Forge (companion VISE fork with the in-game add-on menu) | <https://github.com/zexrox/vise-forge> |
-| Created | 2026-12-17 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-17 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 sdk"))</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 40 stars · 🍴 6 forks · 👀 2 watchers · 16 open issues · state `ok`
+- GitHub: ⭐ 44 stars · 🍴 8 forks · 👀 3 watchers · 20 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,10 +34,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 40 | 6 | 2 |  |  |  |  |
-| 2026-12-18 | 11 | 2 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 44 | 8 | 3 |  |  |  |  |  |
+| 2026-12-21 | 40 | 6 | 2 |  |  |  |  |  |
+| 2026-12-18 | 11 | 2 | 0 |  |  |  |  |  |
 
 </details>
 

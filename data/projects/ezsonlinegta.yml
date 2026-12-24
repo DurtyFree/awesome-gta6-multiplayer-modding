@@ -36,4 +36,4 @@ events:
 red_flags:
   - Distributed as a prebuilt dxgi.dll proxy; host must open UDP port 7788.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

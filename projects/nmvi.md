@@ -19,14 +19,14 @@ The first client is the same author's Brian's Boatworks & Marina mod. It targets
 | Also known as | Native Menus VI |
 | Repo | <https://github.com/sjackp/nmvi> |
 | Docs | <https://github.com/sjackp/nmvi/blob/main/sdk/nmvi.h> |
-| Created | 2026-12-17 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-17 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta vi"))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.2.0` (2026-12-17)
 
@@ -36,10 +36,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |
-| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

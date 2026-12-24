@@ -29,6 +29,10 @@ dates:
   created: 2026-12-05
   created_source: YouTube showcase upload date (repository created 2026-12-10)
 events:
+  - date: 2026-12-22
+    type: removed
+    note: "Named in Take-Two's DMCA notice of 2026-12-22, which describes it as a multiplayer launcher."
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md
   - date: 2026-12-10
     type: commit
     note: Frontend first push, showcase link and Ko-fi funding link.
@@ -40,4 +44,4 @@ events:
 red_flags:
   - Ko-fi funding link before any working backend.
   - Same name as the unrelated VICEM (vicem.gg), RK-Osss's ViceM and several ViceMP projects.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

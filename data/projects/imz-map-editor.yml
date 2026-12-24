@@ -1,0 +1,27 @@
+id: imz-map-editor
+name: "IMZ Map Editor"
+category: tooling
+summary: "In-game map editor as a ViceHook plugin: place props, vehicles and peds with a free camera and save maps that load at start."
+source: open
+license: MIT
+languages: ["C++", "C#", "Python"]
+links:
+  repo: https://github.com/TheImZguy/IMZMapEditor
+maturity: early-alpha
+maturity_note: "v1.0.2 (2026-12-10), tested by the author with ViceHook 0.3.2; no later commits."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-10
+  created_source: repository creation date
+events:
+  - date: 2026-12-10
+    type: release
+    note: "v1.0.2 released."
+    url: https://github.com/TheImZguy/IMZMapEditor/releases
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

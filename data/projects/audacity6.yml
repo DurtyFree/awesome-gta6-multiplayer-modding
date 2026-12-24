@@ -33,6 +33,10 @@ dates:
   created: 2026-12-06
   created_source: Discord server creation date (guild id snowflake of discord.gg/USJFxrpCM4)
 events:
+  - date: 2026-12-23
+    type: release
+    note: "v1.0.1; also mirrored on git.gtahub.st."
+    url: https://github.com/Audacity6L/Audacity-6-Modloader/releases
   - date: 2026-12-15
     type: commit
     note: Docs add about 96,000 carved hashes and RPF name-carving tools.
@@ -54,4 +58,4 @@ red_flags:
   - Documented multiplayer server crates are not in the public repositories.
   - Prebuilt unsigned loader DLL in the mod loader release.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

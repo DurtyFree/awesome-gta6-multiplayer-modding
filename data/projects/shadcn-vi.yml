@@ -28,4 +28,4 @@ events:
     url: https://github.com/dazacode/shadcn-vi/releases/tag/v1.0.0
 red_flags:
   - Depends on ScriptHook VI (modpapi), which is no longer available.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

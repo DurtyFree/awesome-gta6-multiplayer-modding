@@ -17,16 +17,16 @@ The SDK includes headers, RAGE 9 databases, Python CLI tools and 16 plugin sourc
 | Source | 🔓 Open source (MIT AND GPL-3.0-only) |
 | Languages | C, Python |
 | Repo | <https://github.com/ClumsyPandal1/ML6> |
-| Created | 2026-12-03 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-03 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-04 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 8 stars · 🍴 0 forks · 👀 1 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 9 stars · 🍴 0 forks · 👀 1 watchers · 2 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,11 +34,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 8 | 0 | 1 |  |  |  |  |
-| 2026-12-17 | 8 | 0 | 1 |  |  |  |  |
-| 2026-12-16 | 8 | 0 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 9 | 0 | 1 |  |  |  |  |  |
+| 2026-12-21 | 8 | 0 | 1 |  |  |  |  |  |
+| 2026-12-17 | 8 | 0 | 1 |  |  |  |  |  |
+| 2026-12-16 | 8 | 0 | 1 |  |  |  |  |  |
 
 </details>
 

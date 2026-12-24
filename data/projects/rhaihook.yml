@@ -1,0 +1,31 @@
+id: rhaihook
+name: "RhaiHook"
+category: scripthook
+summary: "Script hook for the larp PC port that runs hot-reloaded scripts in the Rhai language, with a trainer written as a script."
+source: open
+license: GPL-3.0
+languages: ["Rust", "Rhai", "PowerShell"]
+links:
+  repo: https://github.com/itimoreo/rhaihook
+maturity: early-alpha
+maturity_note: "One release (v0.1.0) on 2026-12-09 with a script API reference; no later commits."
+capabilities:
+  native_invocation: done
+  hot_reload: done
+  native_db: partial
+  docs: done
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-09
+  created_source: repository creation date
+events:
+  - date: 2026-12-09
+    type: release
+    note: "v0.1.0 released."
+    url: https://github.com/itimoreo/rhaihook/releases
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

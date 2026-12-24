@@ -1,0 +1,30 @@
+id: rpf9-studio
+name: "RPF9 Studio"
+category: tooling
+summary: "Windows application for browsing RPF archives, previewing assets and saving edits of supported archives as separate copies."
+source: open
+languages: ["Rust", "JavaScript", "HTML"]
+links:
+  repo: https://github.com/y4n115/RPF9-Studio
+maturity: early-alpha
+maturity_note: "One release on 2026-12-06; unsupported archives stay read-only."
+capabilities:
+  archive_read: done
+  asset_view: done
+  archive_write: partial
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-06
+  created_source: repository creation date
+events:
+  - date: 2026-12-06
+    type: release
+    note: "stable_release released."
+    url: https://github.com/y4n115/RPF9-Studio/releases
+red_flags:
+  - "No license file."
+last_reviewed: 2026-12-24

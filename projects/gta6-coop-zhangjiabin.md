@@ -19,11 +19,11 @@ Two plugins: coop.asi (session, encryption, pose, chat, kick, rally point, F5 pa
 | Created | 2026-12-06 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 coop"))</sub> |
 | Last sign of activity | 2026-12-09 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -33,10 +33,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |
-| 2026-12-18 | 1 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-18 | 1 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

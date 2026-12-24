@@ -1,0 +1,35 @@
+id: pengvin-mod-sdk
+name: "PengVIn SDK"
+category: framework
+summary: "SDK for native Linux mods on the PengVIn runner: C and Rust ABI, a VISE bridge and a command to port Windows script hook mods."
+source: open
+languages: ["C++", "Rust"]
+links:
+  repo: https://git.gtahub.st/pengvin-sdk/pengvin-sdk
+  other:
+    - label: "Earlier Rust SDK repository"
+      url: https://git.gtahub.st/Spelo/pengvin-mod-sdk
+maturity: early-alpha
+maturity_note: "Published on 2026-12-24 as a copy of the SDK developed inside PengVIn; each commit is a release. An earlier Rust-only copy is Spelo/pengvin-mod-sdk."
+capabilities:
+  plugin_api: done
+  docs: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (Forgejo search on git.gtahub.st)"
+  created: 2026-12-19
+  created_source: creation date of the earlier Spelo/pengvin-mod-sdk repository
+events:
+  - date: 2026-12-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://git.gtahub.st/pengvin-sdk/pengvin-sdk
+  - date: 2026-12-19
+    type: created
+    note: "Repository created (see creation source)."
+    url: https://git.gtahub.st/pengvin-sdk/pengvin-sdk
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

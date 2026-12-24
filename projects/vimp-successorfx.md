@@ -14,7 +14,7 @@ Not related to the VI-MP organisation (vimp.app).
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
-| Maturity notes | VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1016 offered on 2026-12-18), which still lists visible movement between two real players as needing testing. |
+| Maturity notes | VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1026 and FXServer build 10 on 2026-12-22), which still lists visible movement between two real players as needing testing. |
 | Source | 🔓/🔒 Partly open |
 | Languages | C++, Lua, TypeScript |
 | Also known as | SFX, SuccessorFX |
@@ -29,16 +29,16 @@ Not related to the VI-MP organisation (vimp.app).
 | TeamViceM/ViceM-Project (credited on sfx.re) | <https://github.com/TeamViceM/ViceM-Project> |
 | Created | 2026-11-26 <sub>(Discord server 'VI:MP • SuccessorFX' created (snowflake date); sfx.re registered 2026-12-10)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(website)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(website)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 12 open issues · state `ok`
-- Discord: 1024 members, 136 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
-- Fluxer: 62 members, 9 online (server “SFX - VI:MP”)
+- Discord: 1015 members, 161 online (server “VI:MP • SuccessorFX”, server created 2026-11-26)
+- Fluxer: 63 members, 10 online (server “SFX - VI:MP”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -47,11 +47,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2 | 0 | 0 | 1024 | 136 | 62 | 9 |
-| 2026-12-17 | 1 | 0 | 0 | 1021 | 172 | 62 | 9 |
-| 2026-12-16 | 1 | 0 | 0 | 1008 | 183 | 62 | 14 |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 0 | 1015 | 161 | 63 | 10 |  |
+| 2026-12-21 | 2 | 0 | 0 | 1024 | 136 | 62 | 9 |  |
+| 2026-12-17 | 1 | 0 | 0 | 1021 | 172 | 62 | 9 |  |
+| 2026-12-16 | 1 | 0 | 0 | 1008 | 183 | 62 | 14 |  |
 
 </details>
 
@@ -77,6 +78,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-22** · website · sfx.re offers VI:MP 0.1.0 build 1026 as a pre-alpha download, with server artifacts and native reference. ([source](https://sfx.re/))
 - **2026-12-18** · website · Website download shows VI:MP 0.1.0 client build 1016. ([source](https://sfx.re/))
 - **2026-12-15** · website · Journal: VI:MP 0.1.0 pre-alpha with client build 1012, FXServer build 5 and SFX Admin 0.1.0. ([source](https://sfx.re/))
 

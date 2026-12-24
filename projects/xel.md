@@ -19,16 +19,16 @@ XEL provides core roleplay systems and one XEL object for scripts, with English 
 | Repo | <https://github.com/xel-framework/xel> |
 | Website | <https://xel-framework.github.io/xel/> |
 | FasterMP (target platform) | <https://github.com/traidy2222/FasterMP> |
-| Created | 2026-12-15 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-15 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 9 stars · 🍴 6 forks · 👀 1 watchers · 10 open issues · state `ok` · latest release `v1.0.1` (2026-12-20)
+- GitHub: ⭐ 11 stars · 🍴 10 forks · 👀 1 watchers · 6 open issues · state `ok` · latest release `v1.1.2` (2026-12-22)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 9 | 6 | 1 |  |  |  |  |
-| 2026-12-17 | 4 | 1 | 0 |  |  |  |  |
-| 2026-12-16 | 1 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 11 | 10 | 1 |  |  |  |  |  |
+| 2026-12-21 | 9 | 6 | 1 |  |  |  |  |  |
+| 2026-12-17 | 4 | 1 | 0 |  |  |  |  |  |
+| 2026-12-16 | 1 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -61,6 +62,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-22** · release · v1.1.2. ([source](https://github.com/xel-framework/xel/releases))
 - **2026-12-17** · commit · Speedometer, walkable menus, map blip colours and emote clean-up; first pull requests merged. ([source](https://github.com/xel-framework/xel/commits/main))
 - **2026-12-16** · release · v0.4.1 released. ([source](https://github.com/xel-framework/xel/releases/tag/v0.4.1))
 - **2026-12-15** · release · v0.1.0, first release. ([source](https://github.com/xel-framework/xel/releases/tag/v0.1.0))

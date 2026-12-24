@@ -26,6 +26,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-19
+    type: release
+    note: "v2.1.0: gameplay, driving and stability update for VODKA 0.7.3."
+    url: https://github.com/vyksav/4PlayersCoop/releases
   - date: 2026-12-17
     type: release
     note: v2.0.1 hotfix for VODKA v0.7.3 (overlay FPS drop, dynamic camera, P2-P4 driving).
@@ -45,4 +49,4 @@ events:
 red_flags:
   - Ships a patched port executable (vodka-coop.exe), port patches and corresponding source.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

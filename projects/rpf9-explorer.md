@@ -14,16 +14,16 @@
 | Source | 🔓 Open source |
 | Languages | C# |
 | Repo | <https://github.com/breadbbbb/rpf9-explorer> |
-| Created | 2026-11-20 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-20 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-24 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 128 stars · 🍴 31 forks · 👀 4 watchers · 3 open issues · state `ok` · latest release `v1.4` (2026-11-24)
+- GitHub: ⭐ 129 stars · 🍴 32 forks · 👀 4 watchers · 3 open issues · state `ok` · latest release `v1.4` (2026-11-24)
 
 ### Stars over time
 
@@ -31,11 +31,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 128 | 31 | 4 |  |  |  |  |
-| 2026-12-17 | 126 | 30 | 4 |  |  |  |  |
-| 2026-12-16 | 126 | 30 | 4 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 129 | 32 | 4 |  |  |  |  |  |
+| 2026-12-21 | 128 | 31 | 4 |  |  |  |  |  |
+| 2026-12-17 | 126 | 30 | 4 |  |  |  |  |  |
+| 2026-12-16 | 126 | 30 | 4 |  |  |  |  |  |
 
 </details>
 

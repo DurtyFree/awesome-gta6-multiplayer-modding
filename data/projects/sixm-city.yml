@@ -1,15 +1,14 @@
 id: sixm-city
 name: 6M (sixmcity.com)
 category: multiplayer
-summary: Closed-source multiplayer and roleplay add-on for GTA VI ports on Windows and macOS, with official RP, Deathmatch and Dev servers in private testing.
+summary: "Closed-source multiplayer and roleplay add-on for GTA VI ports; on pause since December 2026, when its website was replaced by a pause notice."
 description: |
   6M (sixmcity.com, developer 0xInflux) is built as an add-on for each player's own emulator setup and aims at FiveM-style free-roam roleplay; game modes run as swappable server resources.
-  The site keeps a public progress log with screenshots and dated checkpoints, and development is streamed on Kick. A launcher is available for macOS testers; Windows is in testing.
+  Until mid-December 2026 the site kept a public progress log and development was streamed on Kick. On 2026-12-24 it showed only the notice that 6M is "taking a pause" and will wait for Leonida; no return date is given.
 source: closed
 aliases: [6M Multiplayer, SixM City]
 links:
   website: https://sixmcity.com/
-  discord: https://discord.gg/ye4WER4gWU
   docs: https://docs.sixmcity.com/
   other:
     - label: Server status
@@ -17,7 +16,7 @@ links:
     - label: Development streams on Kick
       url: https://kick.com/0xinflux
 maturity: early-alpha
-maturity_note: Private testing on official RP, Deathmatch and Dev servers (Official 0.41.1, Dev 0.42.21, launcher 0.3.11 on 2026-12-17); progress page counts 66 working, 22 in progress and 8 next items. Evidence is the project's own screenshots, changelog and streams; no public build.
+maturity_note: On pause (seen 2026-12-24). Before that, private testing on official RP, Deathmatch and Dev servers (Official 0.41.1, Dev 0.42.21, launcher 0.3.11 on 2026-12-17); the progress page counted 66 working, 22 in progress and 8 next items. Evidence is the project's own screenshots, changelog and streams; no public build.
 capabilities:
   player_sync: partial
   vehicle_sync: partial
@@ -34,6 +33,10 @@ dates:
   created: 2026-12-06
   created_source: Discord server '6M Community' created (snowflake date); sixmcity.com registered 2026-12-07
 events:
+  - date: 2026-12-24
+    type: removed
+    note: "Website shows only a pause notice in four languages; Discord invite invalid."
+    url: https://sixmcity.com/
   - date: 2026-12-17
     type: website
     note: "Checkpoint on the website (65 changelog updates); four official RP servers, Dev 0.42.21, client update in testing."
@@ -46,4 +49,4 @@ red_flags:
   - Closed source; builds only for private testers.
   - Another project using the SixM/6M name.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

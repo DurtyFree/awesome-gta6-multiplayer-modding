@@ -43,6 +43,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: maintainer starter list
 events:
+  - date: 2026-12-24
+    type: release
+    note: "v0.3.9-beta.1 (stable v0.3.8 on 2026-12-23); the sync status page gives an average score of 70% over 162 situations, 50 of them marked done."
+    url: https://vimp.app/status
   - date: 2026-12-17
     type: release
     note: "v0.3.5-beta.2 to beta.6 published (beta channel): custom map files and streamed files for resources."
@@ -59,4 +63,4 @@ red_flags:
   - Unsigned installer exe (the README explains antivirus warnings).
   - Requires an unofficial PC port of a leaked console build.
 notes: README credits a community of contributors (led by bcortezf, launcher and website by Atomik0) and says VI:MP builds on ViceHook, CfxLua, the GTA VI NativeDB, FiveM, SixM, gecko-vimp, ReVIved-MP, viper and Kerosene. Earlier releases were MIT, current code is GPL-3.0. bcortezf/VI-MP redirects here.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

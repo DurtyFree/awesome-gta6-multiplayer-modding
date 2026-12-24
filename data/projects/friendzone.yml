@@ -48,4 +48,4 @@ events:
 red_flags:
   - Closed-source, unsigned launcher EXE that installs and updates a modified port runtime (VODKA).
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -19,17 +19,17 @@ The whole Rust workspace is MIT-licensed. It reuses the name of the classic GTA 
 | Also known as | Menyoo Online |
 | Repo | <https://github.com/joeplenty/menyoo-dx12> |
 | Discord | <https://discord.gg/P5yrCNCDFT> |
-| Created | 2026-11-28 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-28 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 557 stars · 🍴 54 forks · 👀 8 watchers · 150 open issues · state `ok` · latest release `v4.3.2` (2026-12-18)
-- Discord: 1050 members, 216 online (server “Menyoo DX12”, server created 2026-11-29)
+- GitHub: ⭐ 594 stars · 🍴 53 forks · 👀 9 watchers · 160 open issues · state `ok` · latest release `v4.3.2` (2026-12-18)
+- Discord: 1133 members, 230 online (server “Menyoo DX12”, server created 2026-11-29)
 
 ### Stars over time
 
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 557 | 54 | 8 | 1050 | 216 |  |  |
-| 2026-12-17 | 515 | 48 | 7 | 953 | 284 |  |  |
-| 2026-12-16 | 490 | 41 | 7 | 909 | 287 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 594 | 53 | 9 | 1133 | 230 |  |  |  |
+| 2026-12-21 | 557 | 54 | 8 | 1050 | 216 |  |  |  |
+| 2026-12-17 | 515 | 48 | 7 | 953 | 284 |  |  |  |
+| 2026-12-16 | 490 | 41 | 7 | 909 | 287 |  |  |  |
 
 </details>
 
@@ -69,6 +70,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-18** · release · v4.3.2. ([source](https://github.com/joeplenty/menyoo-dx12/releases))
 - **2026-12-15** · release · v4.3.1. ([source](https://github.com/joeplenty/menyoo-dx12/releases/tag/v4.3.1))
 - **2026-11-29** · release · v2.0.0, earliest release still listed. ([source](https://github.com/joeplenty/menyoo-dx12/releases/tag/v2.0.0))
 

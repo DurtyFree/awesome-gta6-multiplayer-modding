@@ -21,16 +21,16 @@ The VIper Mod Manager (separate repository) adds a desktop app, in-game overlay,
 | VIper Mod Manager | <https://github.com/viper-community/viper-mod-manager> |
 | Mod template | <https://github.com/viper-mods/mod-template> |
 | Discord (temporary invite, expires 2026-12-27) | <https://discord.gg/4hbkVNgXy> |
-| Created | 2026-11-25 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-25 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
 | Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 64 stars · 🍴 16 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.3.12` (2026-12-15)
+- GitHub: ⭐ 68 stars · 🍴 16 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.3.12` (2026-12-15)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -39,11 +39,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 64 | 16 | 1 |  |  |  |  |
-| 2026-12-17 | 61 | 16 | 1 |  |  |  |  |
-| 2026-12-16 | 60 | 16 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 68 | 16 | 1 |  |  |  |  |  |
+| 2026-12-21 | 64 | 16 | 1 |  |  |  |  |  |
+| 2026-12-17 | 61 | 16 | 1 |  |  |  |  |  |
+| 2026-12-16 | 60 | 16 | 1 |  |  |  |  |  |
 
 </details>
 

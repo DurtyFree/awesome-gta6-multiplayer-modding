@@ -17,16 +17,16 @@ Command-line toolkit with full TOC re-encryption, a PSIN binary-XML decoder, sch
 | Languages | Rust |
 | Repo | <https://github.com/nineforge0/forge9> |
 | forge9-mods (patch mods) | <https://github.com/nineforge0/forge9-mods> |
-| Created | 2026-11-24 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-24 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 19 stars · 🍴 9 forks · 👀 0 watchers · 18 open issues · state `ok` · latest release `v0.2.0` (2026-11-28)
+- GitHub: ⭐ 20 stars · 🍴 9 forks · 👀 0 watchers · 19 open issues · state `ok` · latest release `v0.2.0` (2026-11-28)
 
 ### Stars over time
 
@@ -34,11 +34,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 19 | 9 | 0 |  |  |  |  |
-| 2026-12-17 | 18 | 9 | 0 |  |  |  |  |
-| 2026-12-16 | 18 | 9 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 20 | 9 | 0 |  |  |  |  |  |
+| 2026-12-21 | 19 | 9 | 0 |  |  |  |  |  |
+| 2026-12-17 | 18 | 9 | 0 |  |  |  |  |  |
+| 2026-12-16 | 18 | 9 | 0 |  |  |  |  |  |
 
 </details>
 

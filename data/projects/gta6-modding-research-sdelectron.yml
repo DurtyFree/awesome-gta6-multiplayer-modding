@@ -1,0 +1,25 @@
+id: gta6-modding-research-sdelectron
+name: "GTA 6 modding research (sdelectron)"
+category: research
+summary: "Audit of how the game and one PC runtime fit together, with graded findings and tools that work on the user's own files."
+source: open
+license: Apache-2.0
+languages: ["Python", "Rust", "Java"]
+links:
+  repo: https://github.com/sdelectron/gta6-modding-research
+maturity: prototype
+maturity_note: "Written in two days by one person with AI agents, as the README says; findings carry evidence grades."
+capabilities:
+  documentation: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-18
+  created_source: repository creation date
+events:
+  - date: 2026-12-18
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/sdelectron/gta6-modding-research
+last_reviewed: 2026-12-24

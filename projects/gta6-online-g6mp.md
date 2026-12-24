@@ -1,0 +1,56 @@
+# gta6-online
+
+> Apparent copy of the removed G6MP project: Rust server, UDP protocol, client and C-ABI bridge SDK.
+
+[← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
+
+## At a glance
+
+| | |
+|---|---|
+| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
+| Maturity notes | Two commits on 2026-11-28, the first titled as the initial G6MP framework; no README, release, footage or later work. |
+| Source | 🔓 Open source |
+| Languages | Rust, C, Batchfile |
+| Repo | <https://github.com/rrealbaconepro-byte/gta6-online> |
+| Created | 2026-11-28 <sub>(repository creation date)</sub> |
+| First seen by this list | 2026-12-24 <sub>(discovery sweep 2026-12-24 (GitHub search))</sub> |
+| Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
+
+## Latest metrics
+
+Checked 2026-12-24.
+
+- GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+
+<details><summary>Recorded history</summary>
+
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+
+</details>
+
+## Capabilities
+
+Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no · ❔ unknown
+
+| Capability | State |
+|---|---|
+| Player sync | ❔ |
+| Dedicated server | 🟨 |
+
+## ⚠️ Things to be careful about
+
+- No license file.
+- Apparent copy of eNesPL/gta6-online (listed as G6MP) without credit.
+
+## Timeline
+
+- **2026-11-28** · commit · Latest commit at the time of listing. ([source](https://github.com/rrealbaconepro-byte/gta6-online))
+
+---
+
+<sub>Listed for tracking purposes only. Not tested, verified or endorsed. Not affiliated with Rockstar Games or Take-Two Interactive. See the [disclaimer](../README.md#disclaimer). Data: [`data/projects/gta6-online-g6mp.yml`](../data/projects/gta6-online-g6mp.yml) · [`data/history/gta6-online-g6mp.csv`](../data/history/gta6-online-g6mp.csv). Something wrong? [Report an update](https://github.com/DurtyFree/awesome-gta6-multiplayer-modding/issues/new?template=update-project.yml&title=%5BUpdate%5D+gta6-online-g6mp&project=gta6-online-g6mp).</sub>

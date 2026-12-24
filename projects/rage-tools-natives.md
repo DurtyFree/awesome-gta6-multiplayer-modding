@@ -19,14 +19,14 @@ vi-natives stores one Markdown file per native (hash, name, aliases, confidence,
 | Website | <https://rage.tools/> |
 | rage.tools site source | <https://github.com/ragetools/rage.tools> |
 | vi-data (game data tables used by the site) | <https://github.com/ragetools/vi-data> |
-| Created | 2026-11-29 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-29 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-12-08 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 10 stars · 🍴 1 forks · 👀 0 watchers · 6 open issues · state `ok`
 - Website: `up` (HTTP 200)
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 10 | 1 | 0 |  |  |  |  |
-| 2026-12-17 | 10 | 1 | 0 |  |  |  |  |
-| 2026-12-16 | 10 | 1 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 10 | 1 | 0 |  |  |  |  |  |
+| 2026-12-21 | 10 | 1 | 0 |  |  |  |  |  |
+| 2026-12-17 | 10 | 1 | 0 |  |  |  |  |  |
+| 2026-12-16 | 10 | 1 | 0 |  |  |  |  |  |
 
 </details>
 

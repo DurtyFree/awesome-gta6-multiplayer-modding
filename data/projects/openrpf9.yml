@@ -35,4 +35,4 @@ events:
     url: https://github.com/shrewbrewsh/OpenRPF9/releases/tag/ORPF-v0.1
 red_flags:
   - Release asset is a prebuilt Windows executable.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

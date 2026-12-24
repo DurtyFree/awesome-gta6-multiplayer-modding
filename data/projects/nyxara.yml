@@ -1,0 +1,32 @@
+id: nyxara
+name: "Nyxara"
+category: tooling
+summary: "Portable Windows app that combines a GTA VI mod manager with an archive explorer and mod packaging."
+source: open
+languages: ["Python"]
+links:
+  repo: https://github.com/Aciseus/Nyxara
+maturity: alpha
+maturity_note: "v1.0.1 (2026-12-22); the executable is not signed."
+capabilities:
+  archive_read: done
+  asset_view: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-16
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: release
+    note: "v1.0.1 released."
+    url: https://github.com/Aciseus/Nyxara/releases
+  - date: 2026-12-16
+    type: created
+    note: "Repository created."
+    url: https://github.com/Aciseus/Nyxara
+red_flags:
+  - "Unsigned executable; the README tells users to bypass SmartScreen."
+last_reviewed: 2026-12-24

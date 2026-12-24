@@ -1,0 +1,28 @@
+id: sixm-nyro5
+name: "SixM (Nyro5)"
+category: multiplayer
+summary: "Planned multiplayer platform that waits for an official PC release of GTA VI; planning and early research stage."
+source: open
+links:
+  repo: https://github.com/Nyro5/SixM
+maturity: concept
+maturity_note: "The README says full game integration cannot begin before an official PC version; only a project skeleton from 2026-08-06 is public."
+capabilities:
+  player_sync: planned
+  dedicated_server: planned
+  server_scripting: planned
+  launcher: planned
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-08-06
+  created_source: repository creation date
+events:
+  - date: 2026-08-06
+    type: release
+    note: "SexM released."
+    url: https://github.com/Nyro5/SixM/releases
+red_flags:
+  - "Same name as several unrelated 'SixM' projects."
+last_reviewed: 2026-12-24

@@ -1,0 +1,28 @@
+id: gta6-online-g6mp
+name: "gta6-online"
+category: multiplayer
+summary: "Apparent copy of the removed G6MP project: Rust server, UDP protocol, client and C-ABI bridge SDK."
+source: open
+languages: ["Rust", "C", "Batchfile"]
+links:
+  repo: https://github.com/rrealbaconepro-byte/gta6-online
+maturity: prototype
+maturity_note: "Two commits on 2026-11-28, the first titled as the initial G6MP framework; no README, release, footage or later work."
+capabilities:
+  player_sync: unknown
+  dedicated_server: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-28
+  created_source: repository creation date
+events:
+  - date: 2026-11-28
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/rrealbaconepro-byte/gta6-online
+red_flags:
+  - "No license file."
+  - "Apparent copy of eNesPL/gta6-online (listed as G6MP) without credit."
+last_reviewed: 2026-12-24

@@ -38,4 +38,4 @@ events:
 red_flags:
 - No binary releases; native components must be built locally with external inputs.
 - Only validated on the Xbox build run on PC through a compatibility layer.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

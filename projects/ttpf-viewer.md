@@ -19,13 +19,13 @@ egui app plus CLI (extract, extract-folder, panorama, list). Detects Xbox RDS5 a
 | Created | 2026-11-20 <sub>(https://github.com/paryzius/ttpf-viewer)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-11-27 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 26 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.0` (2026-11-27)
+- GitHub: ⭐ 27 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.0` (2026-11-27)
 
 ### Stars over time
 
@@ -33,10 +33,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 26 | 3 | 0 |  |  |  |  |
-| 2026-12-18 | 26 | 3 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 27 | 3 | 0 |  |  |  |  |  |
+| 2026-12-21 | 26 | 3 | 0 |  |  |  |  |  |
+| 2026-12-18 | 26 | 3 | 0 |  |  |  |  |  |
 
 </details>
 

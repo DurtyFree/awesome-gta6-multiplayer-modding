@@ -1,0 +1,35 @@
+id: scarlett-server
+name: "Scarlett Server"
+category: multiplayer
+summary: "Dedicated server host for the Scarlett Launcher with a UDP peer relay, player registry, required-mod checks and a headless Linux build."
+source: open
+languages: ["C#", "C++", "Lua"]
+links:
+  repo: https://github.com/JAlquezar/ScarlettServer
+maturity: early-alpha
+maturity_note: "45 releases since 2026-12-08 (v2.5.26 on 2026-12-24); the relay forwards data between players, but the README does not show what is synced in the game."
+capabilities:
+  player_sync: unknown
+  dedicated_server: done
+  server_scripting: partial
+  launcher: done
+  anti_cheat: unknown
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-08
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: release
+    note: "v2.5.26 released."
+    url: https://github.com/JAlquezar/ScarlettServer/releases
+  - date: 2026-12-08
+    type: created
+    note: "Repository created."
+    url: https://github.com/JAlquezar/ScarlettServer
+red_flags:
+  - "The README says Apache 2.0, but GitHub does not recognise the license file."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

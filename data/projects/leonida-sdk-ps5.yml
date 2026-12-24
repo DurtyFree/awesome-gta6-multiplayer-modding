@@ -1,0 +1,29 @@
+id: leonida-sdk-ps5
+name: "Leonida SDK (PS5)"
+category: framework
+summary: "Lua and Luau SDK for story-mode mods on jailbroken PS5 consoles, with an offline simulator, typed API and plugin exporter."
+source: open
+languages: ["HTML", "Python", "Lua"]
+links:
+  repo: https://github.com/xS3Cx/Leonida-SDK-PS5
+maturity: beta
+maturity_note: "Public beta 0.1.0 with handbook, API reference and examples; plugins run through the Lua loader of the separate Leonida Menu."
+capabilities:
+  native_invocation: partial
+  plugin_api: done
+  docs: done
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-19
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/xS3Cx/Leonida-SDK-PS5
+red_flags:
+  - "Needs a jailbroken PS5 and the closed-source Leonida Menu."
+last_reviewed: 2026-12-24

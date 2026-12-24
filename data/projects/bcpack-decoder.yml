@@ -1,0 +1,27 @@
+id: bcpack-decoder
+name: "bcpack-decoder"
+category: tooling
+summary: "Rust library and command-line decoder for Xbox BCPack texture streams with documentation of the format."
+source: open
+license: MIT
+languages: ["Rust"]
+links:
+  repo: https://github.com/Tim0219800/bcpack-decoder
+maturity: early-alpha
+maturity_note: "v0.2.0 (2026-11-22) decodes BC1; other formats are only partly solved."
+capabilities:
+  asset_export: partial
+  archive_write: "no"
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-22
+  created_source: repository creation date
+events:
+  - date: 2026-11-22
+    type: release
+    note: "v0.2.0 released."
+    url: https://github.com/Tim0219800/bcpack-decoder/releases
+last_reviewed: 2026-12-24

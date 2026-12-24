@@ -1,0 +1,36 @@
+id: alt-vi
+name: "alt:VI"
+category: multiplayer
+summary: "Rust dedicated server split out of an alt:VI launcher, speaking the VI:MP protocol and hosting Lua, JavaScript and C# scripts."
+source: open
+license: GPL-3.0
+languages: ["Rust", "Lua", "JavaScript"]
+aliases: ["alt-VI"]
+links:
+  repo: https://github.com/alt-VI/server
+maturity: prototype
+maturity_note: "Server source only, five commits since 2026-12-19 and no releases; compatibility with VI:MP protocol 2 is stated, no public test found."
+capabilities:
+  player_sync: unknown
+  dedicated_server: partial
+  server_scripting: partial
+  public_test: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/alt-VI/server
+  - date: 2026-12-19
+    type: created
+    note: "Repository created."
+    url: https://github.com/alt-VI/server
+red_flags:
+  - "Name close to alt:V; no relation to that project is stated."
+  - "Derived from VI:MP's server (GPL-3.0)."
+last_reviewed: 2026-12-24

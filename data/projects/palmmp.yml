@@ -1,0 +1,34 @@
+id: palmmp
+name: "PalmMP"
+category: multiplayer
+summary: "Rust roleplay sandbox for GTA VI PC ports with an in-game phone, jobs, police and courts, Luau resources and voice; open alpha seeking testers."
+source: open
+languages: ["Rust"]
+links:
+  repo: https://git.gtahub.st/lettuce/PalmMP
+maturity: early-alpha
+maturity_note: "The README calls it an open alpha and shows in-game pictures; no release was found through the repository's release list and no independent reports were found."
+capabilities:
+  player_sync: unknown
+  server_scripting: partial
+  voice_chat: partial
+  public_test: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (Forgejo search on git.gtahub.st)"
+  created: 2026-12-14
+  created_source: repository creation date
+events:
+  - date: 2026-12-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://git.gtahub.st/lettuce/PalmMP
+  - date: 2026-12-14
+    type: created
+    note: "Repository created."
+    url: https://git.gtahub.st/lettuce/PalmMP
+red_flags:
+  - "Player packages are offered on the project's own download page, not as repository releases."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

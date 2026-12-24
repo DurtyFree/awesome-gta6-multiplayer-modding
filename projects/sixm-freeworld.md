@@ -16,16 +16,16 @@ Unrelated to the other SixM projects.
 | Maturity notes | Self-reported: two players joined a lobby and reached the RP flow in game; driving and seats are partial, larger sessions, voice and a resource SDK are unfinished. |
 | Source | 🔓 Open source |
 | Languages | C++, Go |
-| Repo | <https://github.com/01010011011000010111011001101001/SixM> |
+| Repo | <https://github.com/01010011011000010111011001101001/SixM-Archive-> |
 | Relay server repository | <https://github.com/01010011011000010111011001101001/vi-buddy-group-relay> |
-| Created | 2026-12-11 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-11 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(other)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -35,11 +35,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -59,6 +60,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 - Source is shipped as a zip inside the repository.
 - No project-wide license.
 - Includes a modified runner overlay for a PC port of a leaked console build.
+
+## Timeline
+
+- **2026-12-24** · other · Repository renamed to SixM-Archive-, which suggests development has moved or stopped; no statement found. ([source](https://github.com/01010011011000010111011001101001/SixM-Archive-))
 
 ## Notes
 

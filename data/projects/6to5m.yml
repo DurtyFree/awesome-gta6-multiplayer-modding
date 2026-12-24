@@ -38,4 +38,4 @@ red_flags:
   - Converts Rockstar game assets for use in another game; redistributing converted assets may raise IP issues.
   - Commit history of 2026-11-23 briefly contained a launcher for running a dumped Xbox executable on Windows (since moved to a separate repository, not linked here).
   - The GTA V part reads GTA V decryption keys from the user's own GTA5.exe at run time.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

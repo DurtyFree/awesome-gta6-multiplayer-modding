@@ -14,14 +14,14 @@
 | Source | 🔓 Open source (MIT) |
 | Languages | Rust, Lua |
 | Repo | <https://github.com/shiwng/SixM> |
-| Created | 2026-11-26 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-26 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-25 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 10 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -31,11 +31,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 10 | 0 |  |  |  |  |
-| 2026-12-17 | 0 | 9 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 9 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 10 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 10 | 0 |  |  |  |  |  |
+| 2026-12-17 | 0 | 9 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 9 | 0 |  |  |  |  |  |
 
 </details>
 

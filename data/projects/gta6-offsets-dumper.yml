@@ -1,0 +1,26 @@
+id: gta6-offsets-dumper
+name: "gtavi-offsets-dumper"
+category: research
+summary: "Rust tool that finds functions, globals and natives in the game executable or a running process."
+source: open
+license: GPL-3.0
+languages: ["Rust"]
+links:
+  repo: https://github.com/DSwave/gta6-offsets-dumper
+maturity: prototype
+maturity_note: "Published on 2026-11-30 without a release or later commits."
+capabilities:
+  native_names: partial
+  machine_readable: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-30
+  created_source: repository creation date
+events:
+  - date: 2026-11-30
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/DSwave/gta6-offsets-dumper
+last_reviewed: 2026-12-24

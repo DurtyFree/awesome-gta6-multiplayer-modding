@@ -8,7 +8,7 @@ description: |
 source: open
 languages: [C++, Go]
 links:
-  repo: https://github.com/01010011011000010111011001101001/SixM
+  repo: https://github.com/01010011011000010111011001101001/SixM-Archive-
   other:
     - label: Relay server repository
       url: https://github.com/01010011011000010111011001101001/vi-buddy-group-relay
@@ -23,9 +23,14 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
+events:
+  - date: 2026-12-24
+    type: other
+    note: "Repository renamed to SixM-Archive-, which suggests development has moved or stopped; no statement found."
+    url: https://github.com/01010011011000010111011001101001/SixM-Archive-
 red_flags:
   - Source is shipped as a zip inside the repository.
   - No project-wide license.
   - Includes a modified runner overlay for a PC port of a leaked console build.
 notes: Single upload on 2026-12-11; the relay repository was last updated 2026-12-14.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

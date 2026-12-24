@@ -1,0 +1,34 @@
+id: leonida-asset-pipeline
+name: "Leonida Asset Pipeline"
+category: tooling
+summary: "Browser-based 3D model viewer, glTF converter and BCPack texture decoder for GTA VI assets."
+source: open
+license: MIT
+languages: ["Python", "CSS", "JavaScript"]
+links:
+  repo: https://github.com/wxrrry/leonida-asset-pipeline
+maturity: prototype
+maturity_note: "Two days of commits (2026-11-22 and 2026-11-23), no release."
+capabilities:
+  asset_view: done
+  asset_export: done
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-22
+  created_source: repository creation date
+events:
+  - date: 2026-11-23
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/wxrrry/leonida-asset-pipeline
+  - date: 2026-11-22
+    type: created
+    note: "Repository created."
+    url: https://github.com/wxrrry/leonida-asset-pipeline
+red_flags:
+  - "Made for a recompilation (PC port) project."
+last_reviewed: 2026-12-24

@@ -1,0 +1,30 @@
+id: vxconsole
+name: "VxConsole"
+category: tooling
+summary: "Windows web panel and in-game staff tools for VI:MP servers."
+source: open
+languages: ["HTML", "C#", "JavaScript"]
+links:
+  repo: https://github.com/BIGxMIGS/VxConsole
+maturity: alpha
+maturity_note: "17 releases in two days (v0.2.12 on 2026-12-24)."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-23
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: release
+    note: "v0.2.12 released."
+    url: https://github.com/BIGxMIGS/VxConsole/releases
+  - date: 2026-12-23
+    type: created
+    note: "Repository created."
+    url: https://github.com/BIGxMIGS/VxConsole
+red_flags:
+  - "No license file."
+last_reviewed: 2026-12-24

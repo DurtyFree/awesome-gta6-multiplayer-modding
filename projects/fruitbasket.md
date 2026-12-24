@@ -18,16 +18,16 @@ Published apps include a frame-generation fork with a phone menu, a music player
 | Languages | C, JavaScript |
 | Repo | <https://github.com/hadobedo/FruitBasket> |
 | FruitBasket app repository | <https://github.com/hadobedo/FruitBasket-repo> |
-| Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-09 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 103 stars · 🍴 5 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.3.7` (2026-12-20)
+- GitHub: ⭐ 106 stars · 🍴 5 forks · 👀 0 watchers · 3 open issues · state `ok` · latest release `v0.3.7` (2026-12-20)
 
 ### Stars over time
 
@@ -35,11 +35,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 103 | 5 | 0 |  |  |  |  |
-| 2026-12-17 | 94 | 5 | 0 |  |  |  |  |
-| 2026-12-16 | 93 | 3 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 106 | 5 | 0 |  |  |  |  |  |
+| 2026-12-21 | 103 | 5 | 0 |  |  |  |  |  |
+| 2026-12-17 | 94 | 5 | 0 |  |  |  |  |  |
+| 2026-12-16 | 93 | 3 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -60,6 +61,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-20** · release · 0.3.7. ([source](https://github.com/hadobedo/FruitBasket/releases))
 - **2026-12-17** · release · v0.3.3 fixes a save-load crash with app radio stations and a home-screen hang. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.3))
 - **2026-12-17** · release · v0.3.2 lets apps add radio stations and start without opening the phone. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.2))
 - **2026-12-16** · release · v0.3.1 released. ([source](https://github.com/hadobedo/FruitBasket/releases/tag/v0.3.1))

@@ -21,14 +21,14 @@ It was split out of vicerpf (listed separately, same author as ViceHook) on 2026
 | vicerpf (archive tool that builds the archives it loads) | <https://github.com/0x000NULL/vicerpf> |
 | Created | 2026-12-01 <sub>(https://github.com/0x000NULL/vicerpf-modloader/commit/8542da66b4b867b4576b2e9e9826c64d2b4a40ad)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (owner siblings of 0x000NULL))</sub> |
-| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 0 stars · 🍴 1 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.2.4` (2026-12-20)
+- GitHub: ⭐ 1 stars · 🍴 2 forks · 👀 0 watchers · 3 open issues · state `ok` · latest release `v0.2.6` (2026-12-23)
 
 ### Stars over time
 
@@ -36,10 +36,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 1 | 0 |  |  |  |  |
-| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 1 | 2 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 1 | 0 |  |  |  |  |  |
+| 2026-12-18 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -63,6 +64,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-23** · release · v0.2.6. ([source](https://github.com/0x000NULL/vicerpf-modloader/releases))
 - **2026-12-17** · release · v0.1.1 leaves the archive signature check on when every rebuilt archive keeps its signature and logs other loaders. ([source](https://github.com/0x000NULL/vicerpf-modloader/releases/tag/v0.1.1))
 - **2026-12-16** · release · v0.1.0, first release as a separate repository. ([source](https://github.com/0x000NULL/vicerpf-modloader/releases/tag/v0.1.0))
 - **2026-12-16** · created · Split out of vicerpf into its own repository, with history. ([source](https://github.com/0x000NULL/vicerpf-modloader))

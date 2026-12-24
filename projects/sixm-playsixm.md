@@ -31,16 +31,16 @@ It needs the LarpCity or VODKA compatibility layers and a SixM account. It is a 
 | X / Twitter | <https://x.com/PlaySixM> |
 | Created | 2026-12-08 <sub>(sixm.win domain registration (RDAP); Discord server created 2026-12-09)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 352 stars · 🍴 2 forks · 👀 1 watchers · 3 open issues · state `ok` · latest release `v0.2.44` (2026-12-20)
-- Discord: 1914 members, 651 online (server “SixM Community”, server created 2026-12-09)
-- Fluxer: 89 members, 9 online (server “SixM”)
+- GitHub: ⭐ 358 stars · 🍴 2 forks · 👀 2 watchers · 5 open issues · state `ok` · latest release `v0.2.46.1` (2026-12-24)
+- Discord: 2483 members, 734 online (server “SixM Community”, server created 2026-12-09)
+- Fluxer: 119 members, 16 online (server “SixM”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -49,11 +49,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 352 | 2 | 1 | 1914 | 651 | 89 | 9 |
-| 2026-12-17 | 330 | 3 | 1 | 508 | 190 | 50 | 11 |
-| 2026-12-16 | 195 | 1 | 1 | 273 | 105 | 43 | 12 |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 358 | 2 | 2 | 2483 | 734 | 119 | 16 |  |
+| 2026-12-21 | 352 | 2 | 1 | 1914 | 651 | 89 | 9 |  |
+| 2026-12-17 | 330 | 3 | 1 | 508 | 190 | 50 | 11 |  |
+| 2026-12-16 | 195 | 1 | 1 | 273 | 105 | 43 | 12 |  |
 
 </details>
 
@@ -84,6 +85,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · release · v0.2.46.1. ([source](https://github.com/PlaySixM/launcher/releases))
 - **2026-12-17** · other · Launcher, SDK and server repositories opened to community contributions. ([source](https://github.com/PlaySixM/launcher))
 - **2026-12-16** · website · Changelog lists launcher v0.2.42. ([source](https://sixm.win/changelog/))
 - **2026-12-09** · discord · Discord server 'SixM Community' created. ([source](https://discord.gg/playsixm))

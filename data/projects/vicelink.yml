@@ -1,0 +1,37 @@
+id: vicelink
+name: "Vice Link"
+category: multiplayer
+summary: "Open-source multiplayer mod for the LarpCity and VODKA PC ports with own servers or private links, voice, PvP, races and experimental story co-op."
+source: open
+languages: ["Rust"]
+links:
+  repo: https://git.gtahub.st/NextMP/ViceLink
+maturity: alpha
+maturity_note: "Versioned releases (v0.25.1 on 2026-12-18); the README says both supported ports were used in real sessions and marks Team Deathmatch, duels, races and co-op as experimental."
+capabilities:
+  player_sync: done
+  vehicle_sync: done
+  combat_sync: done
+  dedicated_server: done
+  voice_chat: done
+  text_chat: done
+  server_scripting: partial
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (Forgejo search on git.gtahub.st)"
+  created: 2026-12-12
+  created_source: repository creation date
+events:
+  - date: 2026-12-18
+    type: release
+    note: "v0.25.1 released."
+    url: https://git.gtahub.st/NextMP/ViceLink/releases
+  - date: 2026-12-12
+    type: created
+    note: "Repository created."
+    url: https://git.gtahub.st/NextMP/ViceLink
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

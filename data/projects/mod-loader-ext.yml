@@ -32,4 +32,4 @@ events:
 red_flags:
   - Patches the game's archive signature check in memory.
   - Requires an unofficial PC port (VIctory/Darner) of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

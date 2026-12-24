@@ -28,4 +28,4 @@ events:
   type: commit
   note: 'New exe tier: 4,129 names from SixNG''s executable name list kept in exe.json (PR #6); confirmed layer refreshed.'
   url: https://github.com/tarekmania/gta6-namehash/pull/6
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

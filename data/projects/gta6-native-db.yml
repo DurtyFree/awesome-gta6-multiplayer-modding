@@ -30,4 +30,4 @@ dates:
 red_flags:
 - No license file (README states copyright XeMo; all rights reserved by default).
 notes: The README asks AI agents and automated tools not to process the repository; the maintainer decided to track it like every other entry.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

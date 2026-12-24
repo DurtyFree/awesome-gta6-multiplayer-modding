@@ -1,18 +1,21 @@
 id: leonidamp
 name: LeonidaMP
 category: multiplayer
-summary: Closed-source fan multiplayer for GTA VI ports; leonidamp.org offers a v0.10.2 Windows preview, while leonidamp.com describes a closed beta with a waitlist.
+summary: "Open-source multiplayer for GTA VI PC ports with launcher, dedicated \"Praetor\" server, Lua/JavaScript/C++ addons and a server registry, on its own Git site."
 description: |
-  Two websites use the LeonidaMP name and disagree. leonidamp.org offers launcher, adapter, devkit and "Praetor" dedicated server v0.10.2 for LARP or VODKA, with one official server and server accounts. leonidamp.com describes an open framework in development with a closed beta targeted for Q4 2026 and an early-access waitlist.
+  Two websites use the LeonidaMP name and disagree. leonidamp.org offers launcher, game adapter, devkit and "Praetor" dedicated server for PC ports and publishes the source on its own Git site, with one official server. leonidamp.com describes an open framework in development with a closed beta targeted for Q4 2026 and an early-access waitlist.
   It is unclear whether both belong to the same team.
-source: closed
+source: open
+license: AGPL-3.0
 links:
   website: https://leonidamp.org/
   other:
+    - label: Source code (own Git site)
+      url: https://leonidamp.org/git/app/#/r/LeonidaMP/LeonidaMP
     - label: Second website (conflicting claims)
       url: https://leonidamp.com/
-maturity: prototype
-maturity_note: leonidamp.org lists player damage checked by the server, Lua and JavaScript resources, wardrobe sync, proximity voice and vehicle seats for v0.10.0 (v0.10.2 on 2026-12-18); none of it could be verified and no source or independent footage was found.
+maturity: early-alpha
+maturity_note: "Public source with 226 commits and 36 releases (0.12.0 on 2026-12-24) and one official server; the README calls it a private technical preview, not a finished platform. Synced players, cars, pedestrians and voice are the project's own claims; no independent footage was found."
 capabilities:
   player_sync: partial
   vehicle_sync: partial
@@ -29,6 +32,14 @@ dates:
   created: 2026-11-26
   created_source: leonidamp.com domain registration (RDAP); leonidamp.org registered 2026-12-09
 events:
+  - date: 2026-12-24
+    type: commit
+    note: "Source for launcher, server and game adapter 0.12.0 is public on the project's own Git site."
+    url: https://leonidamp.org/git/app/#/r/LeonidaMP/LeonidaMP
+  - date: 2026-12-24
+    type: website
+    note: "leonidamp.org offers launcher 0.12.0, a server registry and Lua, JavaScript and C++ addons."
+    url: https://leonidamp.org/
   - date: 2026-12-18
     type: website
     note: "leonidamp.org shows release v0.10.2 (launcher, adapter, Praetor server and devkit) with one official server."
@@ -39,7 +50,7 @@ events:
     url: https://leonidamp.org/
 red_flags:
   - Two domains use the name with conflicting claims; no link between them was found.
-  - Closed-source exe downloads signed with a self-signed certificate.
+  - Downloads are signed with a self-signed certificate.
   - Discord invite on leonidamp.com is invalid.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -21,11 +21,11 @@ It was licensed GPL-3.0-or-later and several co-op mods (TwinPort, 4PlayersCoop)
 | Created | unknown |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
 | Last sign of activity | 2026-12-14 <sub>(other)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: repository state `missing` (HTTP 404)
 
@@ -51,6 +51,10 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 - **2026-12-18** · removed · Still 404 (2nd check), account included; HTTP 404 rather than DMCA 451, no matching Take-Two notice in github/dmca. GTA6-Mods.io still lists it with a link to the dead account. ([source](https://gta6-mods.io/mods/scripthook-vi))
 - **2026-12-16** · removed · Repository and account return 404 (last Wayback capture alive 2026-12-14). ([source](https://github.com/modpapi/scripthook-vi))
 - **2026-12-14** · other · Last Wayback snapshot of the live repository (about 85 stars). ([source](https://web.archive.org/web/20261214041100/https://github.com/modpapi/scripthook-vi))
+
+## Notes
+
+Continued copies exist: L7NEG/scripthook-vi (listed separately) and lucienlmy/scripthook-vi.
 
 ---
 

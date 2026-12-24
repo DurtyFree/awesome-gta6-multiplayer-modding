@@ -32,4 +32,4 @@ red_flags:
   - Default config points to a hard-coded third-party relay IP address.
   - README asks users to paste an install prompt into an AI coding agent that downloads and installs DLLs.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

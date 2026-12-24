@@ -22,10 +22,14 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+- date: 2026-12-23
+  type: release
+  note: "v0.4.0-beta.1; the notes mention SixM's rename to FasterMP and its blocked GitHub repository."
+  url: https://github.com/sixM-mod/SixAdmin/releases
 - date: 2026-12-15
   type: release
   note: 'v0.3.0-beta.5: operators can claim their server on SixM.cc; beta.4 added server controls, updates and player sessions.'
   url: https://github.com/sixM-mod/SixAdmin/releases/tag/v0.3.0-beta.5
 red_flags:
 - Preview binaries are unsigned.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

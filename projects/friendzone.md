@@ -21,13 +21,13 @@ It started as a fork of Kerosene under larp. From 1.3.0 the launcher installs an
 | Created | 2026-12-08 <sub>(https://github.com/Galacticlink/Friendzone)</sub> |
 | First seen by this list | 2026-12-18 <sub>(issue)</sub> |
 | Last sign of activity | 2026-12-15 <sub>(release v1.3.6)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 15 stars · 🍴 0 forks · 👀 1 watchers · 0 open issues · state `ok` · latest release `v1.3.6` (2026-12-15)
+- GitHub: ⭐ 17 stars · 🍴 0 forks · 👀 1 watchers · 0 open issues · state `ok` · latest release `v1.3.6` (2026-12-15)
 
 ### Stars over time
 
@@ -35,10 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 15 | 0 | 1 |  |  |  |  |
-| 2026-12-17 | 15 | 0 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 17 | 0 | 1 |  |  |  |  |  |
+| 2026-12-21 | 15 | 0 | 1 |  |  |  |  |  |
+| 2026-12-17 | 15 | 0 | 1 |  |  |  |  |  |
 
 </details>
 

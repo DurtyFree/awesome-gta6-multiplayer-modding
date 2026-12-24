@@ -26,18 +26,18 @@ It is a different project from "VI:MP by SuccessorFX" (sfx.re), VIMP (getvimp.co
 | Server master list | <https://masterlist.vimp.app> |
 | Example server data | <https://github.com/VI-MP/server-data> |
 | ViceHook fork used by the client | <https://github.com/VI-MP/hook> |
-| Created | 2026-12-10 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-10 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
-| Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(release)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 55 stars · 🍴 26 forks · 👀 1 watchers · 42 open issues · state `ok` · latest release `v0.3.5` (2026-12-19)
-- Discord: 325 members, 99 online (server “VI:MP • Multiplayer”, server created 2026-12-12)
-- Fluxer: 76 members, 7 online (server “VI:MP - VI Multiplayer”)
+- GitHub: ⭐ 71 stars · 🍴 38 forks · 👀 1 watchers · 55 open issues · state `ok` · latest release `v0.3.8` (2026-12-23)
+- Discord: 538 members, 163 online (server “VI:MP • Multiplayer”, server created 2026-12-12)
+- Fluxer: 95 members, 19 online (server “VI:MP - VI Multiplayer”)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -46,11 +46,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 55 | 26 | 1 | 325 | 99 | 76 | 7 |
-| 2026-12-17 | 49 | 21 | 0 | 217 | 82 | 64 | 10 |
-| 2026-12-16 | 44 | 18 | 0 | 179 | 69 | 56 | 11 |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 71 | 38 | 1 | 538 | 163 | 95 | 19 |  |
+| 2026-12-21 | 55 | 26 | 1 | 325 | 99 | 76 | 7 |  |
+| 2026-12-17 | 49 | 21 | 0 | 217 | 82 | 64 | 10 |  |
+| 2026-12-16 | 44 | 18 | 0 | 179 | 69 | 56 | 11 |  |
 
 </details>
 
@@ -79,6 +80,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · release · v0.3.9-beta.1 (stable v0.3.8 on 2026-12-23); the sync status page gives an average score of 70% over 162 situations, 50 of them marked done. ([source](https://vimp.app/status))
 - **2026-12-17** · release · v0.3.5-beta.2 to beta.6 published (beta channel): custom map files and streamed files for resources. ([source](https://github.com/VI-MP/VI-MP/releases/tag/v0.3.5-beta.6))
 - **2026-12-16** · release · v0.3.4 stable and v0.3.5-beta.1 published the same day. ([source](https://github.com/VI-MP/VI-MP/releases))
 - **2026-12-12** · discord · Discord server 'VI:MP Multiplayer Mod' created. ([source](https://discord.gg/PAAVfqVw6M))

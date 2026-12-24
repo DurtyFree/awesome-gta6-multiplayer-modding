@@ -10,7 +10,7 @@ G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol
 
 | | |
 |---|---|
-| Status | ⚫ **Removed** — Repository, website or invite no longer exists. |
+| Status | ⚫ **Removed** — Repository, website or invite no longer exists. Repository returns 404 (checked 2026-12-24); no notice, website or new location was found. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | Server, protocol and test client code with integration tests, but no game integration; inactive since 2026-11-28. |
 | Source | 🔓 Open source |
@@ -20,19 +20,19 @@ G6MP (repository eNesPL/gta6-online, README in Polish) has a binary UDP protocol
 | Created | 2026-11-27 <sub>(GitHub repository creation date)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 multiplayer"))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: repository state `missing` (HTTP 404)
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-18 | 2 | 1 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | 2 | 1 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -55,8 +55,13 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · removed · Repository returns 404; no notice or new location found. ([source](https://github.com/eNesPL/gta6-online))
 - **2026-11-28** · commit · Last push (bridge SDK and docs). ([source](https://github.com/eNesPL/gta6-online/commits/main))
 - **2026-11-27** · created · Initial G6MP framework commit. ([source](https://github.com/eNesPL/gta6-online))
+
+## Notes
+
+An apparent copy, rrealbaconepro-byte/gta6-online, is listed separately.
 
 ---
 

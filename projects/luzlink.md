@@ -19,16 +19,16 @@ The README marks each feature as seen working in game or only passing offline te
 | Repo | <https://github.com/acuteflower/luzlink> |
 | Website | <https://acuteflower.github.io/luz/luzlink.html> |
 | Luz mod manager and LuzHook SDK | <https://github.com/acuteflower/luz> |
-| Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-13 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-14 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 3 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.19.2` (2026-12-14)
+- GitHub: ⭐ 3 stars · 🍴 2 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.19.2` (2026-12-14)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 3 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 3 | 2 | 0 |  |  |  |  |  |
+| 2026-12-21 | 3 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

@@ -14,16 +14,16 @@
 | Source | 🔓 Open source |
 | Languages | JavaScript |
 | Repo | <https://github.com/cyberpulse2077/OpenSix> |
-| Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-23 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-04 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 15 stars · 🍴 4 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.7.2` (2026-12-04)
+- GitHub: ⭐ 16 stars · 🍴 4 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.7.2` (2026-12-04)
 
 ### Stars over time
 
@@ -31,11 +31,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 15 | 4 | 0 |  |  |  |  |
-| 2026-12-17 | 13 | 4 | 0 |  |  |  |  |
-| 2026-12-16 | 12 | 4 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 16 | 4 | 0 |  |  |  |  |  |
+| 2026-12-21 | 15 | 4 | 0 |  |  |  |  |  |
+| 2026-12-17 | 13 | 4 | 0 |  |  |  |  |  |
+| 2026-12-16 | 12 | 4 | 0 |  |  |  |  |  |
 
 </details>
 

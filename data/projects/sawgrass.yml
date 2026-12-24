@@ -11,14 +11,15 @@ languages: [Python, Rust, Luau]
 links:
   repo: https://github.com/grass-mp/sawgrass
   website: https://sawgrass.online
-  discord: https://discord.gg/gvYN6hWGsa
+  discord: https://discord.gg/tWzf239B7R
+  fluxer: https://fluxer.gg/m15UjtO6
   other:
     - label: X / Twitter
       url: https://x.com/sawgrass_mp
     - label: Telegram
       url: https://t.me/sawgrass_mp
 maturity: prototype
-maturity_note: "Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.3.27 is offered on the website (0.3.25 on GitHub); server and client are closed and limited to testers."
+maturity_note: "Self-reported: server load-tested with thousands of bots; in game, players and bots walk, share a car, shoot and see car damage, but most of this is 'built, not yet confirmed by a person in the game'. Launcher 0.4.6 is public (2026-12-23); the website documents self-hosting for account holders and lists public servers, but server and client source stay closed."
 capabilities:
   player_sync: partial
   vehicle_sync: partial
@@ -28,7 +29,7 @@ capabilities:
   voice_chat: planned
   launcher: done
   server_browser: done
-  public_test: "no"
+  public_test: partial
 status: auto
 dates:
   first_seen: 2026-12-16
@@ -36,6 +37,10 @@ dates:
   created: 2026-11-26
   created_source: Discord server 'Sawgrass' created (snowflake date); repository created 2026-12-10
 events:
+  - date: 2026-12-23
+    type: release
+    note: "Launcher 0.4.6; the website now has a docs section and a feature comparison with other platforms."
+    url: https://github.com/grass-mp/sawgrass/releases
   - date: 2026-12-18
     type: website
     note: "Website offers launcher v0.3.27; the latest GitHub release is still 0.3.25."
@@ -45,4 +50,4 @@ red_flags:
   - 4,096-player claim is backed only by bot load tests.
   - Requires an unofficial PC port of a leaked console build.
 notes: GitHub does not detect the license file; the README states the launcher is AGPL-3.0.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

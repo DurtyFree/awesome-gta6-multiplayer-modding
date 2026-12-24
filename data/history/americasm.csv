@@ -1,4 +1,5 @@
-date,stars,forks,watchers,discord_members,discord_online,fluxer_members,fluxer_online
-2026-12-16,201,9,0,59,33,,
-2026-12-17,209,9,0,73,32,,
-2026-12-21,216,11,0,111,42,,
+date,stars,forks,watchers,discord_members,discord_online,fluxer_members,fluxer_online,repo_host
+2026-12-16,201,9,0,59,33,,,
+2026-12-17,209,9,0,73,32,,,
+2026-12-21,216,11,0,111,42,,,
+2026-12-24,4,2,1,132,56,,,git.gtahub.st

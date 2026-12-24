@@ -19,16 +19,16 @@ By the author of ViceHook. Also available as a Rust crate, Python module and MCP
 | Website | <https://projects.ethanaldrich.net/vicerpf/> |
 | ViceHook Discord (author's server) | <https://discord.gg/JMUHz5CDF3> |
 | vicerpf-modloader (mod loader split out of vicerpf) | <https://github.com/0x000NULL/vicerpf-modloader> |
-| Created | 2026-12-01 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-01 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 34 stars · 🍴 7 forks · 👀 0 watchers · 6 open issues · state `ok` · latest release `v0.9.0` (2026-12-21)
+- GitHub: ⭐ 40 stars · 🍴 8 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v0.11.0` (2026-12-24)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 34 | 7 | 0 |  |  |  |  |
-| 2026-12-17 | 22 | 5 | 0 |  |  |  |  |
-| 2026-12-16 | 16 | 5 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 40 | 8 | 0 |  |  |  |  |  |
+| 2026-12-21 | 34 | 7 | 0 |  |  |  |  |  |
+| 2026-12-17 | 22 | 5 | 0 |  |  |  |  |  |
+| 2026-12-16 | 16 | 5 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -60,6 +61,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · release · v0.11.0 moves GTA V assets into GTA VI archives. ([source](https://github.com/0x000NULL/vicerpf/releases))
 - **2026-12-17** · release · v0.4.0: mod install from zip, mod loader split into its own repository (vicerpf-modloader), build attestations for release files. ([source](https://github.com/0x000NULL/vicerpf/releases/tag/v0.4.0))
 
 ---

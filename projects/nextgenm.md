@@ -18,14 +18,14 @@ Xbox and PC clients are prepared but not available.
 | Languages | C++, Rust, Lua |
 | Repo | <https://github.com/skbenni/NextGenM> |
 | Website | <https://skbenni.github.io/NextGenM/> |
-| Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-13 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 7 stars · 🍴 1 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v2.1.0` (2026-12-15)
 - Website: `up` (HTTP 200)
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 7 | 1 | 0 |  |  |  |  |
-| 2026-12-17 | 3 | 1 | 0 |  |  |  |  |
-| 2026-12-16 | 3 | 1 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 7 | 1 | 0 |  |  |  |  |  |
+| 2026-12-21 | 7 | 1 | 0 |  |  |  |  |  |
+| 2026-12-17 | 3 | 1 | 0 |  |  |  |  |  |
+| 2026-12-16 | 3 | 1 | 0 |  |  |  |  |  |
 
 </details>
 

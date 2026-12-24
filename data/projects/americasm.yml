@@ -9,15 +9,16 @@ description: |
 source: open
 license: AGPL-3.0
 languages: [Rust, Lua, C#]
+aliases: [Vonsek/AmericasM (GitHub)]
 links:
-  repo: https://github.com/Vonsek/AmericasM
+  repo: https://git.gtahub.st/Vonsek/AmericasM
   website: https://americasm.tech/
   discord: https://discord.gg/8CRqESWxuS
   other:
     - label: Server list
       url: https://americasm.tech/servers
 maturity: alpha
-maturity_note: Public releases (v3.6.0 on 2026-12-17, plus experimental builds), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified.
+maturity_note: Frequent public releases (v5.5.4 on 2026-12-24), server browser and hosting guides. README describes synced players, vehicles, damage, nearby pedestrians and voice; gameplay screenshots are from an earlier build. Proton/Wine play is not verified.
 capabilities:
   player_sync: done
   vehicle_sync: done
@@ -35,7 +36,17 @@ status: auto
 dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
+  created: 2026-12-08
+  created_source: creation date of the original GitHub repository
 events:
+  - date: 2026-12-24
+    type: release
+    note: "v5.5.4 on the project's new home, git.gtahub.st; servers script in Lua, Luau, JavaScript, WASM, C# and Node."
+    url: https://git.gtahub.st/Vonsek/AmericasM/releases
+  - date: 2026-12-22
+    type: removed
+    note: "GitHub blocked Vonsek/AmericasM after a Take-Two DMCA notice (HTTP 451); the project moved the same day."
+    url: https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md
   - date: 2026-12-17
     type: release
     note: "v3.6.0 released (after v3.5.0 and v3.5.1 the same day): character creator, shared car lights and steering, car radio, vehicle fires, entity-delete natives for client scripts."
@@ -43,4 +54,4 @@ events:
 red_flags:
   - Prebuilt installer that downloads and installs client files.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

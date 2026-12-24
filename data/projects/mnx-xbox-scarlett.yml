@@ -1,0 +1,35 @@
+id: mnx-xbox-scarlett
+name: "Xbox Scarlett format plugin for MNXArchiver"
+category: tooling
+summary: "Archive plugin that lets MNXArchiver list and extract RPF9, XVD and XVC files."
+source: open
+license: GPL-3.0
+languages: ["C#", "Shell", "C"]
+links:
+  repo: https://github.com/Mashrien/ext.format.xbox-scarlett
+  other:
+    - label: game-archive-stream (Rust reader library)
+      url: https://github.com/Mashrien/game-archive-stream
+maturity: early-alpha
+maturity_note: "Two releases up to v2.1.0.2 (2026-12-14)."
+capabilities:
+  archive_read: done
+  asset_view: "no"
+  archive_write: "no"
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-29
+  created_source: repository creation date
+events:
+  - date: 2026-12-14
+    type: release
+    note: "v2.1.0.2 released."
+    url: https://github.com/Mashrien/ext.format.xbox-scarlett/releases
+  - date: 2026-11-29
+    type: created
+    note: "Repository created."
+    url: https://github.com/Mashrien/ext.format.xbox-scarlett
+last_reviewed: 2026-12-24

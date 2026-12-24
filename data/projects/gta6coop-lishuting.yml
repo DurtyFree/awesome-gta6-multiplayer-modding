@@ -45,4 +45,4 @@ red_flags:
   - Repository contains prebuilt ViceHook.dll and ViceMenu.asi binaries (vendored from ViceHook, MIT).
   - No GitHub releases; the client zip is passed around by server hosts.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

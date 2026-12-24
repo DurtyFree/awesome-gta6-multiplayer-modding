@@ -11,20 +11,20 @@ Users must build their own natives database from their own executable. The READM
 
 | | |
 |---|---|
-| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Status | 🟡 **Slowing** — Last sign of activity 31-90 days ago. |
 | Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
 | Maturity notes | One pre-release (v0.1.0) published on the day the repository was created (2026-11-23); no evidence of it running in the game. No activity since. |
 | Source | 🔓 Open source (MIT OR Apache-2.0) |
 | Languages | Rust, C, C++ |
 | Repo | <https://github.com/larpingvibecoder/gta-vi-scripthook> |
-| Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-23 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
 | Last sign of activity | 2026-11-23 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -34,11 +34,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

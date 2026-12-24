@@ -16,16 +16,16 @@ Rust and TypeScript server supervisor for the SixM multiplayer project by traidy
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | Rust, TypeScript |
 | Repo | <https://github.com/sixM-mod/SixAdmin> |
-| Created | 2026-12-14 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-14 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-15 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 5 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 7 stars · 🍴 1 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -33,11 +33,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 5 | 1 | 0 |  |  |  |  |
-| 2026-12-17 | 4 | 1 | 0 |  |  |  |  |
-| 2026-12-16 | 4 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 7 | 1 | 0 |  |  |  |  |  |
+| 2026-12-21 | 5 | 1 | 0 |  |  |  |  |  |
+| 2026-12-17 | 4 | 1 | 0 |  |  |  |  |  |
+| 2026-12-16 | 4 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -55,6 +56,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-23** · release · v0.4.0-beta.1; the notes mention SixM's rename to FasterMP and its blocked GitHub repository. ([source](https://github.com/sixM-mod/SixAdmin/releases))
 - **2026-12-15** · release · v0.3.0-beta.5: operators can claim their server on SixM.cc; beta.4 added server controls, updates and player sessions. ([source](https://github.com/sixM-mod/SixAdmin/releases/tag/v0.3.0-beta.5))
 
 ---

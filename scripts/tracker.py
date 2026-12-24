@@ -8,12 +8,15 @@ data/history/<id>.csv (one row per refresh day). README.md sections between
 
 Commands:
   validate             check every project file against the schema
-  refresh [--only ID]  fetch GitHub / Discord / website facts, append history
+  refresh [--only ID]  fetch repository (GitHub, GitLab, Forgejo), Discord,
+                       Fluxer and website facts, append history
                        (GitHub no longer exposes stargazer dates, so trends
                        start with the first refresh)
   render  [--check]    regenerate README sections, project pages and sparklines
   report               list entries that need a human/AI look
   new ID               scaffold data/projects/ID.yml
+
+Finding new projects: scripts/discover.py
 
 Only dependency: PyYAML (see requirements.txt).
 """
@@ -27,10 +30,12 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import yaml
@@ -209,8 +214,11 @@ def load_snapshot() -> dict:
     return {"refreshed_at": None, "projects": {}}
 
 
-HISTORY_FIELDS = ["date", "stars", "forks", "watchers", "discord_members", "discord_online",
-                  "fluxer_members", "fluxer_online"]
+METRIC_FIELDS = ["stars", "forks", "watchers", "discord_members", "discord_online",
+                 "fluxer_members", "fluxer_online"]
+# repo_host is empty for github.com; stars are only comparable between rows of the same host
+HISTORY_FIELDS = ["date", *METRIC_FIELDS, "repo_host"]
+REPO_METRICS = {"stars", "forks", "watchers"}
 
 
 def load_history(pid: str) -> list[dict]:
@@ -220,7 +228,7 @@ def load_history(pid: str) -> list[dict]:
     with path.open(encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
     for row in rows:
-        for key in HISTORY_FIELDS[1:]:
+        for key in METRIC_FIELDS:
             row[key] = int(row[key]) if row.get(key) not in (None, "") else None
     return sorted(rows, key=lambda r: r["date"])
 
@@ -241,6 +249,23 @@ def repo_slug(project: dict) -> str | None:
     url = str((project.get("links") or {}).get("repo") or "")
     m = re.match(r"https://github\.com/([^/\s]+)/([^/\s#?]+?)(?:\.git)?/?$", url)
     return f"{m.group(1)}/{m.group(2)}" if m else None
+
+
+def forge_repo(project: dict) -> tuple[str, str] | None:
+    """(host, path) of a repository outside GitHub: gitlab.com, or any Forgejo / Gitea host."""
+    url = str((project.get("links") or {}).get("repo") or "")
+    m = re.match(r"https://([a-z0-9.-]+)/([\w.-]+(?:/[\w.-]+)+?)(?:\.git)?/?$", url)
+    if not m or m.group(1) in ("github.com", "www.github.com"):
+        return None
+    host, path = m.groups()
+    if not re.search(r"\.[a-z][a-z0-9-]+$", host) or {".", ".."} & set(path.split("/")):
+        return None  # public host names only: no localhost, IP addresses or path tricks
+    return (host, path) if host == "gitlab.com" or path.count("/") == 1 else None
+
+
+def repo_info(snap: dict) -> dict:
+    """Repository facts of a snapshot entry, whichever host they come from."""
+    return snap.get("github") or snap.get("forge") or {}
 
 
 def discord_code(project: dict) -> str | None:
@@ -348,6 +373,8 @@ def _validate_project(p: dict, today: dt.date) -> list[str]:
             errs.append(f"{name}: link '{key}' {problem}")
     if links.get("repo") and "github.com" in str(links["repo"]) and not repo_slug(p):
         errs.append(f"{name}: links.repo must look like https://github.com/OWNER/REPO")
+    elif links.get("repo") and not repo_slug(p) and not forge_repo(p):
+        errs.append(f"{name}: links.repo must look like https://HOST/OWNER/REPO")
     if links.get("discord") and not discord_code(p):
         errs.append(f"{name}: links.discord must be a discord.gg/<code> invite")
     if links.get("fluxer") and not fluxer_code(p):
@@ -528,6 +555,42 @@ def fetch_github(slug: str, token: str | None) -> dict:
     return info
 
 
+def fetch_forge(host: str, path: str) -> dict:
+    """Same facts as fetch_github for gitlab.com and Forgejo / Gitea hosts (public APIs, no token)."""
+    gitlab = host == "gitlab.com"
+    if gitlab:
+        base = f"https://{host}/api/v4/projects/{urllib.parse.quote(path, safe='')}"
+        commits_url, releases_url = f"{base}/repository/commits?per_page=1", f"{base}/releases?per_page=1"
+    else:
+        base = f"https://{host}/api/v1/repos/{path}"
+        commits_url, releases_url = f"{base}/commits?limit=1&stat=false&files=false", f"{base}/releases?limit=1"
+    status, repo, _ = http_json(base, accept="application/json")
+    if status != 200 or not isinstance(repo, dict):
+        state = {404: "missing", 451: "dmca"}.get(status, f"error-{status}")
+        return {"host": host, "state": state, "http_status": status}
+    info = {
+        "host": host,
+        "state": "archived" if repo.get("archived") else "ok",
+        "full_name": repo.get("path_with_namespace" if gitlab else "full_name"),
+        "stars": repo.get("star_count" if gitlab else "stars_count"),
+        "forks": repo.get("forks_count"),
+        "watchers": repo.get("watchers_count"),
+        "open_issues": repo.get("open_issues_count"),
+        "created_at": repo.get("created_at"),
+        "language": repo.get("language"),
+        "default_branch": repo.get("default_branch"),
+    }
+    status, commits, _ = http_json(commits_url, accept="application/json")
+    if status == 200 and isinstance(commits, list) and commits:
+        info["last_commit_at"] = (commits[0].get("committed_date") if gitlab
+                                  else ((commits[0].get("commit") or {}).get("committer") or {}).get("date"))
+    status, rels, _ = http_json(releases_url, accept="application/json")
+    if status == 200 and isinstance(rels, list) and rels:
+        info["latest_release"] = {"tag": rels[0].get("tag_name"),
+                                  "published_at": rels[0].get("released_at" if gitlab else "published_at")}
+    return info
+
+
 def snowflake_date(guild_id) -> str | None:
     try:
         ms = (int(guild_id) >> 22) + 1420070400000
@@ -536,9 +599,19 @@ def snowflake_date(guild_id) -> str | None:
     return dt.datetime.fromtimestamp(ms / 1000, dt.timezone.utc).date().isoformat()
 
 
+REFRESH_WORKERS = 8  # projects fetched in parallel; GitHub allows far more concurrent requests
+INVITE_LOCKS = {"discord": threading.Lock(), "fluxer": threading.Lock()}
+
+
+def invite_json(platform: str, url: str):
+    """One invite request at a time per platform, spaced to stay well below the rate limits."""
+    with INVITE_LOCKS[platform]:
+        time.sleep(0.5)
+        return http_json(url, accept="application/json")
+
+
 def fetch_discord(code: str) -> dict:
-    time.sleep(0.5)  # stay well below Discord's rate limit
-    status, data, _ = http_json(f"https://discord.com/api/v10/invites/{code}?with_counts=true", accept="application/json")
+    status, data, _ = invite_json("discord", f"https://discord.com/api/v10/invites/{code}?with_counts=true")
     if status == 200 and isinstance(data, dict):
         guild = data.get("guild") or {}
         return {
@@ -555,8 +628,7 @@ def fetch_discord(code: str) -> dict:
 
 
 def fetch_fluxer(code: str) -> dict:
-    time.sleep(0.5)
-    status, data, _ = http_json(f"https://api.fluxer.app/v1/invites/{code}?with_counts=true", accept="application/json")
+    status, data, _ = invite_json("fluxer", f"https://api.fluxer.app/v1/invites/{code}?with_counts=true")
     if status == 200 and isinstance(data, dict):
         return {"state": "ok", "guild": (data.get("guild") or {}).get("name"),
                 "members": data.get("member_count"), "online": data.get("presence_count")}
@@ -582,9 +654,11 @@ def fetch_website(url: str) -> dict:
 def refresh_project(p: dict, previous: dict, token: str | None, today: str) -> dict:
     links = p.get("links") or {}
     entry = {"checked_at": today}
-    slug, code, fcode = repo_slug(p), discord_code(p), fluxer_code(p)
+    slug, forge, code, fcode = repo_slug(p), forge_repo(p), discord_code(p), fluxer_code(p)
     if slug:
         entry["github"] = fetch_github(slug, token)
+    elif forge:
+        entry["forge"] = fetch_forge(*forge)
     if code:
         entry["discord"] = fetch_discord(code)
     if fcode:
@@ -592,7 +666,7 @@ def refresh_project(p: dict, previous: dict, token: str | None, today: str) -> d
     if links.get("website"):
         entry["website"] = fetch_website(links["website"])
     # a transient failure keeps the last known values and state, and records the error separately
-    for key in ("github", "discord", "fluxer"):
+    for key in ("github", "forge", "discord", "fluxer"):
         new = entry.get(key) or {}
         if str(new.get("state", "")).startswith("error") and key in previous:
             old = {k: v for k, v in previous[key].items() if k not in ("fetch_error", "http_status")}
@@ -612,26 +686,29 @@ def cmd_refresh(args) -> int:
         projects = [p for p in projects if p.get("id") in args.only]
     histories: dict[str, list[dict]] = {}
     failures = 0
-    for p in projects:
-        pid = p["id"]
+    pool = ThreadPoolExecutor(max_workers=REFRESH_WORKERS)
+    futures = [(p["id"], pool.submit(refresh_project, p, snap_projects.get(p["id"], {}), token, today))
+               for p in projects]
+    pool.shutdown(wait=False)
+    for pid, future in futures:
         try:
-            entry = refresh_project(p, snap_projects.get(pid, {}), token, today)
+            entry = future.result()
         except Exception as exc:  # keep going; one odd project must not stop the run
             failures += 1
             print(f"{pid:32} FAILED {type(exc).__name__}: {exc}", file=sys.stderr)
             continue
         snap_projects[pid] = entry
         rows = load_history(pid)
-        gh, dc, fx = entry.get("github") or {}, entry.get("discord") or {}, entry.get("fluxer") or {}
+        gh, dc, fx = repo_info(entry), entry.get("discord") or {}, entry.get("fluxer") or {}
         fresh = lambda src, key: None if src.get("fetch_error") else src.get(key)  # noqa: E731
         row = {"date": today, "stars": fresh(gh, "stars"), "forks": fresh(gh, "forks"),
                "watchers": fresh(gh, "watchers"), "discord_members": fresh(dc, "members"),
                "discord_online": fresh(dc, "online"), "fluxer_members": fresh(fx, "members"),
-               "fluxer_online": fresh(fx, "online")}
-        if any(row[k] is not None for k in HISTORY_FIELDS[1:]):
+               "fluxer_online": fresh(fx, "online"), "repo_host": gh.get("host")}
+        if any(row[k] is not None for k in METRIC_FIELDS):
             rows = [r for r in rows if r["date"] != today] + [row]
         histories[pid] = rows
-        print(f"{pid:32} github={gh.get('fetch_error') or gh.get('state', '-'):9} stars={gh.get('stars', '-')!s:6} "
+        print(f"{pid:32} repo={gh.get('fetch_error') or gh.get('state', '-'):9} stars={gh.get('stars', '-')!s:6} "
               f"discord={dc.get('fetch_error') or dc.get('state', '-')}:{dc.get('members', '-')} "
               f"fluxer={fx.get('fetch_error') or fx.get('state', '-')}:{fx.get('members', '-')} "
               f"web={(entry.get('website') or {}).get('state', '-')}")
@@ -657,7 +734,7 @@ def ref_date(snapshot: dict) -> dt.date:
 
 def last_activity(p: dict, snap: dict) -> tuple[dt.date | None, str]:
     candidates: list[tuple[dt.date, str]] = []
-    gh = snap.get("github") or {}
+    gh = repo_info(snap)
     for key, label in (("last_commit_at", "last commit"), ("pushed_at", "last push")):
         if gh.get(key):
             candidates.append((as_date(gh[key]), label))
@@ -679,7 +756,7 @@ def last_activity(p: dict, snap: dict) -> tuple[dt.date | None, str]:
 def compute_status(p: dict, snap: dict, today: dt.date) -> str:
     if p.get("status") in ("removed", "discontinued"):
         return p["status"]
-    gh = snap.get("github") or {}
+    gh = repo_info(snap)
     if gh.get("state") == "archived":
         return "archived"
     if gh.get("state") in ("missing", "dmca") and not (p.get("links") or {}).get("website") \
@@ -700,15 +777,25 @@ def compute_status(p: dict, snap: dict, today: dt.date) -> str:
 
 def created_date(p: dict, snap: dict) -> dt.date | None:
     dates = [as_date((p.get("dates") or {}).get("created"))]
-    gh = snap.get("github") or {}
+    gh = repo_info(snap)
     if gh.get("created_at"):
         dates.append(as_date(gh["created_at"]))
     dates = [d for d in dates if d]
     return min(dates) if dates else None
 
 
+def metric_rows(rows: list[dict], key: str) -> list[dict]:
+    """Rows with a value for key; repository metrics only since the last move to another host."""
+    rows = [r for r in rows if r.get(key) is not None]
+    if key not in REPO_METRICS or not rows:
+        return rows
+    host = rows[-1].get("repo_host") or ""
+    start = max((i + 1 for i, r in enumerate(rows) if (r.get("repo_host") or "") != host), default=0)
+    return rows[start:]
+
+
 def metric_delta(rows: list[dict], key: str, today: dt.date, days: int = 30) -> int | None:
-    values = [(r["date"], r[key]) for r in rows if r.get(key) is not None]
+    values = [(r["date"], r[key]) for r in metric_rows(rows, key)]
     if len(values) < 2:
         return None
     cutoff = (today - dt.timedelta(days=days)).isoformat()
@@ -744,7 +831,7 @@ def maturity_bar(key: str) -> str:
 # --------------------------------------------------------------------------- #
 def series_for(rows: list[dict]) -> tuple[str, list[tuple[dt.date, int]]]:
     for key, label in (("stars", "stars"), ("discord_members", "Discord members"), ("fluxer_members", "Fluxer members")):
-        pts = [(as_date(r["date"]), r[key]) for r in rows if r.get(key) is not None]
+        pts = [(as_date(r["date"]), r[key]) for r in metric_rows(rows, key)]
         if len(pts) >= 2:
             return label, pts
     return "", []
@@ -865,6 +952,8 @@ def table_row(c: dict) -> str:
     stars = latest(rows, "stars")
     forks = latest(rows, "forks")
     gh_cell = "—" if stars is None else f"⭐ {fmt_num(stars)}{fmt_delta(metric_delta(rows, 'stars', c['today']))}<br>🍴 {fmt_num(forks)}"
+    if stars is not None and snap.get("forge"):
+        gh_cell += f"<br><sub>{snap['forge']['host']}</sub>"
     community = []
     for key, platform in (("discord", "Discord"), ("fluxer", "Fluxer")):
         state = (snap.get(key) or {}).get("state")
@@ -887,7 +976,7 @@ def nb(date) -> str:
     return str(date).replace("-", "\u2011")
 
 
-TABLE_HEAD = ("| Project | Status | Maturity | GitHub | Community | Trend | Created / first seen | Last activity |\n"
+TABLE_HEAD = ("| Project | Status | Maturity | Repository | Community | Trend | Created / first seen | Last activity |\n"
               "|---|---|---|---|---|---|---|---|")
 
 
@@ -991,13 +1080,14 @@ def render_page(c: dict) -> str:
     for item in links.get("other") or []:
         o.append(f"| {md_escape(item['label'])} | <{md_url(item['url'])}> |")
     dates = p["dates"]
-    created_src = dates.get("created_source") or ("GitHub repository creation" if (snap.get("github") or {}).get("created_at") else "")
+    created_src = dates.get("created_source") or ("repository creation" if repo_info(snap).get("created_at") else "")
     o += [f"| Created | {c['created'] or 'unknown'}" + (f" <sub>({md_escape(created_src)})</sub>" if created_src else "") + " |",
           f"| First seen by this list | {c['first_seen']}" + (f" <sub>({md_escape(dates['first_seen_via'])})</sub>" if dates.get("first_seen_via") else "") + " |",
           f"| Last sign of activity | {c['last'] or 'unknown'}" + (f" <sub>({md_escape(c['last_src'])})</sub>" if c["last_src"] else "") + " |",
           f"| Last reviewed | {as_date(p['last_reviewed'])} |", ""]
 
-    gh = snap.get("github") or {}
+    gh = repo_info(snap)
+    host = gh.get("host") or "GitHub"
     dc = snap.get("discord") or {}
     web = snap.get("website") or {}
     if snap:
@@ -1005,11 +1095,13 @@ def render_page(c: dict) -> str:
         if gh:
             if gh.get("state") in ("ok", "archived"):
                 rel = gh.get("latest_release") or {}
-                o.append(f"- GitHub: ⭐ {gh['stars']} stars · 🍴 {gh['forks']} forks · 👀 {gh.get('watchers')} watchers · "
-                         f"{gh['open_issues']} open issues · state `{gh['state']}`"
-                         + (f" · latest release `{rel['tag']}` ({rel['published_at'][:10]})" if rel else ""))
+                o.append(f"- {host}: ⭐ {gh['stars']} stars · 🍴 {gh['forks']} forks · "
+                         + (f"👀 {gh['watchers']} watchers · " if gh.get("watchers") is not None else "")
+                         + (f"{gh['open_issues']} open issues · " if gh.get("open_issues") is not None else "")
+                         + f"state `{gh['state']}`"
+                         + (f" · latest release `{rel['tag']}` ({(rel.get('published_at') or 'undated')[:10]})" if rel else ""))
             else:
-                o.append(f"- GitHub: repository state `{gh.get('state')}` (HTTP {gh.get('http_status')})")
+                o.append(f"- {host}: repository state `{gh.get('state')}` (HTTP {gh.get('http_status')})")
         for key, label in (("discord", "Discord"), ("fluxer", "Fluxer")):
             info = snap.get(key) or {}
             if not info:
@@ -1029,8 +1121,8 @@ def render_page(c: dict) -> str:
               f'<img src="../assets/sparklines/{p["id"]}-large.svg" alt="{label_s} over time" width="480" height="120">', ""]
     if rows:
         o += ["<details><summary>Recorded history</summary>", "",
-              "| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |",
-              "|---|---|---|---|---|---|---|---|"]
+              "| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |",
+              "|---|---|---|---|---|---|---|---|---|"]
         for r in rows[-30:][::-1]:
             o.append("| " + " | ".join("" if r.get(k) is None else str(r[k]) for k in HISTORY_FIELDS) + " |")
         o += ["", "</details>", ""]
@@ -1135,13 +1227,13 @@ def cmd_report(_args) -> int:
         reviewed = as_date(p["last_reviewed"])
         if (today - reviewed).days > 30:
             issues.append(f"not reviewed for {(today - reviewed).days} days")
-        gh, dc, web = snap.get("github") or {}, snap.get("discord") or {}, snap.get("website") or {}
+        gh, dc, web = repo_info(snap), snap.get("discord") or {}, snap.get("website") or {}
         if gh and gh.get("state") not in ("ok",):
-            issues.append(f"github state {gh.get('state')}")
-        slug = repo_slug(p)
+            issues.append(f"repo state {gh.get('state')}")
+        slug = repo_slug(p) or (forge_repo(p) or ("", ""))[1]
         if gh.get("full_name") and slug and gh["full_name"].lower() != slug.lower():
             issues.append(f"repo moved to {gh['full_name']} — update links.repo")
-        for key in ("github", "discord", "fluxer"):
+        for key in ("github", "forge", "discord", "fluxer"):
             if (snap.get(key) or {}).get("fetch_error"):
                 issues.append(f"{key} fetch failed ({snap[key]['fetch_error']}), showing last known values")
         if dc.get("expires_at"):

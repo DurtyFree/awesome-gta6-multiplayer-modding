@@ -36,4 +36,4 @@ events:
   url: https://github.com/rpfexplorer/ViceViewerVI/releases/tag/v0.1.0
 red_flags:
 - Built-in name list comes from a third-party database marked "all rights reserved", outside the MIT license.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

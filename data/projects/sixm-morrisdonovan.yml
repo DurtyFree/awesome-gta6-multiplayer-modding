@@ -1,0 +1,37 @@
+id: sixm-morrisdonovan
+name: "SIX M Multiplayer (VI:MP copy)"
+category: multiplayer
+summary: "Published GPL source of the modified VI:MP client that SIX M Multiplayer ships to its players."
+source: open
+license: GPL-3.0
+languages: ["C++", "Rust", "JavaScript"]
+aliases: ["SIX M"]
+links:
+  repo: https://github.com/morrisdonovan78-star/vimp-sixm
+maturity: prototype
+maturity_note: "VI:MP v0.3.6-beta.1 plus the project's own commits (explosions, crowds, melee) and four server releases; the platform itself has no public page in the repository."
+capabilities:
+  player_sync: partial
+  combat_sync: partial
+  npc_sync: partial
+  dedicated_server: done
+  server_scripting: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-20
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: release
+    note: "sixm-server-4 released."
+    url: https://github.com/morrisdonovan78-star/vimp-sixm/releases
+  - date: 2026-12-20
+    type: created
+    note: "Repository created."
+    url: https://github.com/morrisdonovan78-star/vimp-sixm
+red_flags:
+  - "Same name as several unrelated 'SixM' projects."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

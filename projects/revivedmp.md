@@ -1,6 +1,6 @@
 # ReVIvedMP
 
-> Open-source Rust multiplayer for GTA VI on the larp PC port: drop-in mod DLL, player-hosted dedicated server and launcher; formerly DerpyLeader/SixM.
+> Open-source Rust multiplayer for GTA VI PC ports: drop-in mod DLL, launcher with server list, proximity voice and player-hosted servers for up to 48 players.
 
 [← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
@@ -13,40 +13,41 @@ The project started as DerpyLeader/SixM, whose repository and account returned 4
 | | |
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
-| Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
-| Maturity notes | Self-reported progress: other players' bodies 80%, traffic and pedestrians 70%, vehicles 50%, weapons 40%, long sessions 30%. Three players on three PCs held an 18-minute session; a stable 30-minute session is the current goal. Public server list, join codes and relay are not built yet, so players join over LAN or VPN. |
+| Maturity | ▰▰▰▰▱▱ **Alpha** — Usable by testers; many features missing or unstable. |
+| Maturity notes | Public launcher and server builds several times a week (v0.1.439-rc2 on 2026-12-24) with a public server list, relay hosting, proximity voice, Lua plugins and PvP modes described in the docs; usable by testers, long-session stability still a stated goal. No independent test reports checked. |
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | Rust |
-| Also known as | ReVIved-MP, SixM (DerpyLeader) |
-| Repo | <https://github.com/ReVIvedMP/ReVIved-MP> |
+| Also known as | ReVIved-MP, ReVIvedMP/ReVIved-MP (GitHub), SixM (DerpyLeader) |
+| Repo | <https://git.revive.mp/ReVIved/ReVIved-MP> |
 | Website | <https://revive.mp> |
 | Discord | <https://discord.gg/7S5CHNYCnN> |
-| Docs | <https://docs.revive.mp/> |
-| Roadmap | <https://github.com/ReVIvedMP/ReVIved-MP/blob/main/docs/ROADMAP.md> |
-| Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
+| Docs | <https://revive.mp/docs/> |
+| Roadmap | <https://git.revive.mp/ReVIved/ReVIved-MP/src/branch/main/docs/ROADMAP.md> |
+| Created | 2026-12-09 <sub>(creation date of the original GitHub repository)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search / GitHub search))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(release v0.1.439-rc2)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 90 stars · 🍴 20 forks · 👀 1 watchers · 13 open issues · state `ok` · latest release `v0.1.173-l4.1.22` (2026-12-16)
-- Discord: 725 members, 192 online (server “ReVIvedMP”, server created 2026-12-09)
+- git.revive.mp: ⭐ 2 stars · 🍴 0 forks · 👀 4 watchers · 0 open issues · state `ok` · latest release `v0.1.439-rc2` (2026-12-24)
+- Discord: 807 members, 234 online (server “ReVIvedMP”, server created 2026-12-09)
 - Website: `up` (HTTP 200)
 
-### Stars over time
+### Discord members over time
 
-<img src="../assets/sparklines/revivedmp-large.svg" alt="stars over time" width="480" height="120">
+<img src="../assets/sparklines/revivedmp-large.svg" alt="Discord members over time" width="480" height="120">
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 90 | 20 | 1 | 725 | 192 |  |  |
-| 2026-12-17 | 75 | 17 | 1 | 628 | 244 |  |  |
-| 2026-12-16 | 67 | 14 | 0 | 568 | 237 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 4 | 807 | 234 |  |  | git.revive.mp |
+| 2026-12-21 | 90 | 20 | 1 | 725 | 192 |  |  |  |
+| 2026-12-17 | 75 | 17 | 1 | 628 | 244 |  |  |  |
+| 2026-12-16 | 67 | 14 | 0 | 568 | 237 |  |  |  |
 
 </details>
 
@@ -63,26 +64,28 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 | World state sync (time, weather, objects) | 🟨 |
 | Dedicated server | ✅ |
 | Server-side scripting API | 🟨 |
-| Voice chat | 🟨 |
-| Text chat | 🗓️ |
+| Voice chat | ✅ |
+| Text chat | ✅ |
 | Launcher / client | ✅ |
-| Server browser | 🟨 |
+| Server browser | ✅ |
 | Publicly playable build | ✅ |
 
 ## ⚠️ Things to be careful about
 
 - Ships prebuilt binaries and a launcher that updates itself.
-- Website claims proximity voice and Lua scripting while the README progress table still lists voice as to do; figures are self-reported.
+- Feature and progress figures are self-reported; the launcher pictures on the website use made-up servers and players.
 - Requires an unofficial PC port of a leaked console build.
 
 ## Timeline
 
+- **2026-12-24** · release · v0.1.439-rc2 on the project's own Git server. ([source](https://git.revive.mp/ReVIved/ReVIved-MP/releases))
+- **2026-12-22** · removed · GitHub blocked ReVIvedMP/ReVIved-MP and its forks after a Take-Two DMCA notice (HTTP 451); the source moved to git.revive.mp the same day. ([source](https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md))
 - **2026-12-16** · release · v0.1.173-l4.1.22 released (several releases per day). ([source](https://github.com/ReVIvedMP/ReVIved-MP/releases))
 - **2026-12-16** · other · Predecessor DerpyLeader/SixM and its account return 404 (last Wayback capture 2026-12-12). ([source](https://web.archive.org/web/20261212141635/https://github.com/DerpyLeader/SixM))
 
 ## Notes
 
-senchsus/SenchMP copies ReVIvedMP's description and layout without clear attribution; it is not listed separately.
+Two derivatives are listed separately, SixM by smacket-dev (based on 0.0.91, credited) and SenchMP.
 
 ---
 

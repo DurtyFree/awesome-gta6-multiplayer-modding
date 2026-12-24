@@ -1,0 +1,31 @@
+id: palm-mod-manager
+name: "Palm"
+category: tooling
+summary: "Mod manager for GTA VI PC ports that checks mods for conflicts, hotkeys and missing hooks before installing them."
+source: open
+license: MIT
+languages: ["Rust", "TypeScript", "CSS"]
+links:
+  repo: https://github.com/signup098ezxs/Palm
+maturity: beta
+maturity_note: "v1.0.3; changes are backed up and can be undone, according to the README."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-16
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: release
+    note: "v1.0.3 released."
+    url: https://github.com/signup098ezxs/Palm/releases
+  - date: 2026-12-16
+    type: created
+    note: "Repository created."
+    url: https://github.com/signup098ezxs/Palm
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

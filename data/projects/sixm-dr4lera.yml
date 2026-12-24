@@ -1,0 +1,29 @@
+id: sixm-dr4lera
+name: "Sixm (dr4lera)"
+category: multiplayer
+summary: "Preview of a FiveM-like framework for Windows and macOS with a browser client; game work is paused until an official PC version exists."
+source: open
+languages: ["Swift", "Python", "HTML"]
+links:
+  repo: https://github.com/dr4lera/sixm
+maturity: concept
+maturity_note: "One preview release on 2026-11-27; the README says original-game work is paused pending an official PC version."
+capabilities:
+  player_sync: planned
+  dedicated_server: partial
+  launcher: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-27
+  created_source: repository creation date
+events:
+  - date: 2026-11-27
+    type: release
+    note: "v0.2.0-preview released."
+    url: https://github.com/dr4lera/sixm/releases
+red_flags:
+  - "Same name as several unrelated 'SixM' projects."
+  - "No license file."
+last_reviewed: 2026-12-24

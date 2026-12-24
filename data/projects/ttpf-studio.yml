@@ -1,0 +1,33 @@
+id: ttpf-studio
+name: "TTPF Studio"
+category: tooling
+summary: "Desktop tool to view, export and replace TTPF textures and to browse GTA VI models, map, videos and game data."
+source: open
+license: MIT
+languages: ["Python"]
+links:
+  repo: https://github.com/woreksami/ttpf-studio
+maturity: alpha
+maturity_note: "Four releases up to v1.1.2 (2026-11-23), none since."
+capabilities:
+  archive_read: done
+  asset_view: done
+  asset_export: done
+  asset_import: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-20
+  created_source: repository creation date
+events:
+  - date: 2026-11-23
+    type: release
+    note: "v1.1.2 released."
+    url: https://github.com/woreksami/ttpf-studio/releases
+  - date: 2026-11-20
+    type: created
+    note: "Repository created."
+    url: https://github.com/woreksami/ttpf-studio
+last_reviewed: 2026-12-24

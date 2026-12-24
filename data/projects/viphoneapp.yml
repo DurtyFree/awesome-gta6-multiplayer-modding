@@ -1,0 +1,29 @@
+id: viphoneapp
+name: "VIPhoneApp"
+category: framework
+summary: "Small VISE plugin and Luau example for building in-game phone apps."
+source: open
+languages: ["Luau"]
+links:
+  repo: https://github.com/grosskeks/VIPhoneApp
+maturity: prototype
+maturity_note: "One release on 2026-12-23; mainly a documented example."
+capabilities:
+  plugin_api: partial
+  docs: partial
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-23
+  created_source: repository creation date
+events:
+  - date: 2026-12-23
+    type: release
+    note: "VISE released."
+    url: https://github.com/grosskeks/VIPhoneApp/releases
+red_flags:
+  - "No license file."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

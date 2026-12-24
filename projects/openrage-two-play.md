@@ -18,16 +18,16 @@ Explorer and modding toolkit for RAGE games on Windows, Linux and macOS. For GTA
 | Repo | <https://github.com/Two-Play/openRAGE> |
 | Website | <https://openrage.dev/> |
 | Docs | <https://openrage.dev/gta-vi/> |
-| Created | 2026-11-10 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-10 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-23 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 76 stars · 🍴 24 forks · 👀 0 watchers · 8 open issues · state `ok` · latest release `v0.9.0` (2026-12-16)
+- GitHub: ⭐ 83 stars · 🍴 24 forks · 👀 0 watchers · 10 open issues · state `ok` · latest release `v0.9.0` (2026-12-16)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 76 | 24 | 0 |  |  |  |  |
-| 2026-12-17 | 70 | 21 | 0 |  |  |  |  |
-| 2026-12-16 | 70 | 21 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 83 | 24 | 0 |  |  |  |  |  |
+| 2026-12-21 | 76 | 24 | 0 |  |  |  |  |  |
+| 2026-12-17 | 70 | 21 | 0 |  |  |  |  |  |
+| 2026-12-16 | 70 | 21 | 0 |  |  |  |  |  |
 
 </details>
 

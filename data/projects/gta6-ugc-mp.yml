@@ -1,0 +1,36 @@
+id: gta6-ugc-mp
+name: "GTA VI UGC Multiplayer"
+category: multiplayer
+summary: "Closed-source multiplayer framework with player and server launchers, Lua resources and a public mod catalogue; GitHub hosts only the downloads."
+source: closed
+aliases: ["gta6-ugc-mp"]
+links:
+  repo: https://github.com/meta-hub/gta6-ugc-mp-releases
+maturity: alpha
+maturity_note: "99 releases between 2026-12-15 and 2026-12-24 (v0.1.55-beta) with stable and beta channels and separate Lua resources on GitHub; no independent test reports or footage checked."
+capabilities:
+  player_sync: unknown
+  dedicated_server: done
+  server_scripting: done
+  launcher: done
+  public_test: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-15
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: release
+    note: "v0.1.55-beta released."
+    url: https://github.com/meta-hub/gta6-ugc-mp-releases/releases
+  - date: 2026-12-15
+    type: created
+    note: "Repository created."
+    url: https://github.com/meta-hub/gta6-ugc-mp-releases
+red_flags:
+  - "Closed source; only binaries are published."
+  - "The launcher downloads and updates components by itself; the installer is not code-signed."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

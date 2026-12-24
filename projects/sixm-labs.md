@@ -15,14 +15,14 @@
 | Languages | Rust |
 | Repo | <https://github.com/SixM-labs/SixM> |
 | Rockstar Games Mod Guidelines | <https://www.rockstargames.com/community-resources/mod-guidelines> |
-| Created | 2026-11-27 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-27 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 0 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `archived` · latest release `v0.2.1` (2026-11-27)
 
@@ -32,11 +32,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 0 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 0 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

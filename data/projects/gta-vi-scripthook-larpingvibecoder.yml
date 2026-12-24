@@ -31,4 +31,4 @@ events:
 red_flags:
   - Ships a loader executable that launches or attaches to the game process and injects a DLL.
   - Screenshots show a synthetic test window, not the game.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

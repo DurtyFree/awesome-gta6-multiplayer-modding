@@ -32,4 +32,4 @@ events:
   type: release
   note: 'v0.9.0: modding workflow pass, window for installing OIV packages, audio container editing, DDS texture export.'
   url: https://github.com/Two-Play/openRAGE/releases/tag/v0.9.0
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

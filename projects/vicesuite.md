@@ -24,14 +24,14 @@ ViceSuite is the hub repository that bundles ViceASI with the author's plugins: 
 | ViceMon | <https://github.com/PEVsufferer/ViceMon> |
 | Created | 2026-12-09 <sub>(https://github.com/PEVsufferer/VImenu)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
-| Last sign of activity | 2026-12-13 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.2.0` (2026-12-13)
+- GitHub: ⭐ 4 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v1.2.1` (2026-12-22)
 
 ### Stars over time
 
@@ -39,11 +39,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 4 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 4 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 4 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 4 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 4 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 4 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -65,6 +66,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-22** · release · v1.2.1. ([source](https://github.com/PEVsufferer/ViceASI/releases))
 - **2026-12-13** · release · ViceSuite v1.0.0 all-in-one bundle and ViceASI v1.2.0 released. ([source](https://github.com/PEVsufferer/ViceSuite/releases/tag/v1.0.0))
 - **2026-12-10** · release · ViceASI v1.0.0, first release. ([source](https://github.com/PEVsufferer/ViceASI/releases/tag/v1.0.0))
 

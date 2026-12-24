@@ -1,0 +1,30 @@
+id: kaynex-mod-loader
+name: "KAYNEX MOD Loader"
+category: scripthook
+summary: "Closed-source preview of a loader for custom 3D models in GTA VI, with a separate studio application and SDK."
+source: closed
+links:
+  repo: https://github.com/HuanyeK/KAYNEX-MOD-Loader
+  other:
+    - label: KAYNEX MOD SDK (C interface and sample)
+      url: https://github.com/HuanyeK/KAYNEX-MOD-SDK
+maturity: prototype
+maturity_note: "The README says the published standalone loader was not tested in the game; its pictures come from a different, integrated runtime."
+capabilities:
+  plugin_api: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-19
+    type: release
+    note: "loader-preview-1 released."
+    url: https://github.com/HuanyeK/KAYNEX-MOD-Loader/releases
+red_flags:
+  - "Closed source; only binaries are published."
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

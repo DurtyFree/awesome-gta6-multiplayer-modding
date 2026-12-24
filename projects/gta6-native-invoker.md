@@ -18,14 +18,14 @@ The invoker looks up a native's handler in a table built offline from the eboot 
 | Repo | <https://github.com/OnlyMoisties/gta6-native-invoker> |
 | gta6-native-db (native names and parameters, same author) | <https://github.com/OnlyMoisties/gta6-native-db> |
 | Cyprus Network + XeMo Discord (general community server, not project-specific) | <https://discord.gg/J7uw733jUc> |
-| Created | 2026-11-28 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-28 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (owner siblings of OnlyMoisties))</sub> |
 | Last sign of activity | 2026-11-28 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 1 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok`
 
@@ -35,10 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1 | 2 | 0 |  |  |  |  |
-| 2026-12-18 | 1 | 2 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 1 | 2 | 0 |  |  |  |  |  |
+| 2026-12-21 | 1 | 2 | 0 |  |  |  |  |  |
+| 2026-12-18 | 1 | 2 | 0 |  |  |  |  |  |
 
 </details>
 

@@ -24,6 +24,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+  - date: 2026-12-20
+    type: release
+    note: "0.3.7."
+    url: https://github.com/hadobedo/FruitBasket/releases
   - date: 2026-12-17
     type: release
     note: v0.3.3 fixes a save-load crash with app radio stations and a home-screen hang.
@@ -43,4 +47,4 @@ events:
 red_flags:
   - Payload (ELF) for jailbroken PS5 consoles.
   - Installs apps and payloads from user-added third-party repositories.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

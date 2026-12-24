@@ -18,16 +18,16 @@ v2.0.x targets the VODKA compatibility layer (v0.7.3); v1.1.0 targets LarpCity 1
 | Languages | C++, Python |
 | Repo | <https://github.com/vyksav/4PlayersCoop> |
 | Showcase video | <https://www.youtube.com/watch?v=LuQS2LR_EJQ> |
-| Created | 2026-12-09 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-09 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(maintainer starter list)</sub> |
 | Last sign of activity | 2026-12-19 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 173 stars · 🍴 14 forks · 👀 4 watchers · 10 open issues · state `ok` · latest release `v2.1.0` (2026-12-19)
+- GitHub: ⭐ 188 stars · 🍴 18 forks · 👀 4 watchers · 15 open issues · state `ok` · latest release `v2.1.0` (2026-12-19)
 
 ### Stars over time
 
@@ -35,11 +35,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 173 | 14 | 4 |  |  |  |  |
-| 2026-12-17 | 157 | 11 | 3 |  |  |  |  |
-| 2026-12-16 | 147 | 9 | 3 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 188 | 18 | 4 |  |  |  |  |  |
+| 2026-12-21 | 173 | 14 | 4 |  |  |  |  |  |
+| 2026-12-17 | 157 | 11 | 3 |  |  |  |  |  |
+| 2026-12-16 | 147 | 9 | 3 |  |  |  |  |  |
 
 </details>
 
@@ -62,6 +63,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-19** · release · v2.1.0: gameplay, driving and stability update for VODKA 0.7.3. ([source](https://github.com/vyksav/4PlayersCoop/releases))
 - **2026-12-17** · release · v2.0.1 hotfix for VODKA v0.7.3 (overlay FPS drop, dynamic camera, P2-P4 driving). ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v2.0.1))
 - **2026-12-16** · release · v2.0.0 for VODKA v0.7.3. ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v2.0.0))
 - **2026-12-12** · release · v1.1.0 for the LarpCity port (about 1,860 downloads of the Windows zip by 2026-12-16). ([source](https://github.com/vyksav/4PlayersCoop/releases/tag/v1.1.0))

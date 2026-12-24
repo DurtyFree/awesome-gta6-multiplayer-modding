@@ -1,0 +1,32 @@
+id: gta6-nativedb-snooozs
+name: "gta6-nativedb (Snooozs)"
+category: research
+summary: "Native function database for build 1.0.2.1 with generated web UI, ViceHook C++ header, Lua stubs and JSON export."
+source: open
+license: MIT
+languages: ["Python", "TypeScript", "CSS"]
+links:
+  repo: https://github.com/Snooozs/gta6-nativedb
+maturity: alpha
+maturity_note: "Two days of commits (2026-12-19 and 2026-12-20) with generated outputs; how many natives are named was not checked."
+capabilities:
+  native_names: partial
+  native_signatures: partial
+  browser_ui: done
+  machine_readable: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-20
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/Snooozs/gta6-nativedb
+  - date: 2026-12-19
+    type: created
+    note: "Repository created."
+    url: https://github.com/Snooozs/gta6-nativedb
+last_reviewed: 2026-12-24

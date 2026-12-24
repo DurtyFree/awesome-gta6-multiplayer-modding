@@ -26,6 +26,10 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (GitHub search)
 events:
+- date: 2026-12-24
+  type: release
+  note: "v0.55.0."
+  url: https://github.com/holdmysocks/SixNG/releases
 - date: 2026-12-17
   type: release
   note: 'v0.50.3: fixes multi-minute export stalls and adds outfit export progress stages.'
@@ -34,4 +38,4 @@ events:
   type: release
   note: 'v0.50.2: fixes skin-overlay normal-map tile seams and tangent rotation.'
   url: https://github.com/holdmysocks/SixNG/releases/tag/v0.50.2
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

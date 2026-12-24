@@ -10,7 +10,7 @@ Reads RPF9 archives from the user's own copy and writes ready-to-stream FiveM re
 
 | | |
 |---|---|
-| Status | 🟢 **Active** — Sign of activity within the last 30 days. |
+| Status | 🟡 **Slowing** — Last sign of activity 31-90 days ago. |
 | Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
 | Maturity notes | Large feature list and outputs are checked against a CodeWalker loader, but the README marks most GTA V / FiveM outputs (vehicles, weapons, peds, MLOs, LODs) as not yet tested in game. No releases (build from source). No push since 2026-11-23. |
 | Source | 🔓 Open source (GPL-3.0) |
@@ -20,13 +20,13 @@ Reads RPF9 archives from the user's own copy and writes ready-to-stream FiveM re
 | Created | 2026-11-22 <sub>(https://github.com/DesignWithTommy/6to5m)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-11-23 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 25 stars · 🍴 6 forks · 👀 1 watchers · 1 open issues · state `ok`
+- GitHub: ⭐ 26 stars · 🍴 6 forks · 👀 1 watchers · 1 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,10 +34,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 25 | 6 | 1 |  |  |  |  |
-| 2026-12-18 | 24 | 6 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 26 | 6 | 1 |  |  |  |  |  |
+| 2026-12-21 | 25 | 6 | 1 |  |  |  |  |  |
+| 2026-12-18 | 24 | 6 | 1 |  |  |  |  |  |
 
 </details>
 

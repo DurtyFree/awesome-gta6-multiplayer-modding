@@ -28,9 +28,9 @@ OpenIV-style toolkit for GTA VI developed by Vice Labs, a division of the Se7enS
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- Discord: 2385 members, 155 online (server “Vice Labs”, server created 2026-11-21)
+- Discord: 2391 members, 160 online (server “Vice Labs”, server created 2026-11-21)
 - Website: `up` (HTTP 200)
 
 ### Discord members over time
@@ -39,11 +39,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 |  |  |  | 2385 | 155 |  |  |
-| 2026-12-17 |  |  |  | 2388 | 192 |  |  |
-| 2026-12-16 |  |  |  | 2390 | 209 |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 |  |  |  | 2391 | 160 |  |  |  |
+| 2026-12-21 |  |  |  | 2385 | 155 |  |  |  |
+| 2026-12-17 |  |  |  | 2388 | 192 |  |  |  |
+| 2026-12-16 |  |  |  | 2390 | 209 |  |  |  |
 
 </details>
 

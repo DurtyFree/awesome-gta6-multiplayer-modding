@@ -1,0 +1,31 @@
+id: leonida-unfolded
+name: "Leonida Unfolded"
+category: tooling
+summary: "Browser viewer that shows the GTA VI map in 3D from the user's own game files, read locally."
+source: open
+license: GPL-3.0
+languages: ["TypeScript", "CSS", "HTML"]
+links:
+  repo: https://github.com/firtoz/leonida-unfolded
+maturity: alpha
+maturity_note: "35 stars; walk and fly modes and a sample island that needs no game files."
+capabilities:
+  archive_read: done
+  asset_view: done
+  archive_write: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-27
+  created_source: repository creation date
+events:
+  - date: 2026-12-21
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/firtoz/leonida-unfolded
+  - date: 2026-11-27
+    type: created
+    note: "Repository created."
+    url: https://github.com/firtoz/leonida-unfolded
+last_reviewed: 2026-12-24

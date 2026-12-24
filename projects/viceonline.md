@@ -22,11 +22,11 @@ Coverage cites the PSXTools.de forum as its source; the developers are not named
 | Created | 2026-12-07 <sub>(https://www.notebookcheck.net/1470297.html)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (press))</sub> |
 | Last sign of activity | 2026-12-07 <sub>(news)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 
 ## Capabilities

@@ -32,4 +32,4 @@ red_flags:
   - Requires a jailbroken PS5 and console payloads.
   - Server install script is piped into 'sudo bash'.
   - Version 2.1.0 published two days after the repository was created.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

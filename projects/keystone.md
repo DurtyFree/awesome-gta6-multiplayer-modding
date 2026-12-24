@@ -19,16 +19,16 @@ It has a TUI and a JSON CLI for scripts. It contains no game addresses or native
 | Repo | <https://github.com/dazacode/keystone> |
 | Website | <https://dazacode.github.io/keystone/> |
 | mod.json format | <https://github.com/dazacode/keystone/blob/main/docs/spec/mod-json.md> |
-| Created | 2026-12-12 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-12 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search / web search))</sub> |
 | Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 6 stars · 🍴 0 forks · 👀 0 watchers · 1 open issues · state `ok` · latest release `v0.3.0` (2026-12-21)
+- GitHub: ⭐ 7 stars · 🍴 0 forks · 👀 0 watchers · 2 open issues · state `ok` · latest release `v0.3.0` (2026-12-21)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -37,11 +37,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 6 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 7 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 6 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 3 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 3 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -63,6 +64,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-21** · release · v0.3.0. ([source](https://github.com/dazacode/keystone/releases))
 - **2026-12-14** · release · v0.2.0 released. ([source](https://github.com/dazacode/keystone/releases/tag/v0.2.0))
 - **2026-12-13** · release · v0.1.0, first release. ([source](https://github.com/dazacode/keystone/releases/tag/v0.1.0))
 

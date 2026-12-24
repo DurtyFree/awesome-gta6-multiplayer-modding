@@ -1,0 +1,33 @@
+id: sentinelvi
+name: "SentinelVI"
+category: tooling
+summary: "Inspector for archive slots, map placements, texture databases, audio banks and animation clips of an installed copy."
+source: open
+license: MIT
+languages: ["Rust", "JavaScript", "CSS"]
+links:
+  repo: https://github.com/SentinelInteractive/SentinelVI
+maturity: prototype
+maturity_note: "The README states its limits: no decryption, no mesh rendering and no animation playback; last commit 2026-11-27."
+capabilities:
+  archive_read: partial
+  asset_view: partial
+  asset_export: partial
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-22
+  created_source: repository creation date
+events:
+  - date: 2026-11-27
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/SentinelInteractive/SentinelVI
+  - date: 2026-11-22
+    type: created
+    note: "Repository created."
+    url: https://github.com/SentinelInteractive/SentinelVI
+last_reviewed: 2026-12-24

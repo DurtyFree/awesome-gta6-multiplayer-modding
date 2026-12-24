@@ -19,7 +19,7 @@ Ground rules for the whole sweep:
 ```sh
 pip install -r requirements.txt
 python scripts/tracker.py validate
-python scripts/tracker.py refresh        # GitHub (gh auth / GITHUB_TOKEN), Discord + Fluxer invites, websites
+python scripts/tracker.py refresh        # repositories (gh auth / GITHUB_TOKEN), Discord + Fluxer invites, websites
 python scripts/tracker.py report
 ```
 
@@ -30,8 +30,8 @@ Done when `refresh` ran for every project and you have the `report` output. If G
 Walk **every** line of the `report` output, not only the `!!` lines. With many projects, batch this step by category (one subagent per category when available). For each project:
 
 1. **Activity.** Check each link: repo (commits, releases, issues, discussions, forks that took over), website (news/blog/changelog dates), Discord / Fluxer invite validity, linked socials (X, YouTube, Reddit) for dated announcements. Add each new dated sign of life to `events` (newest first, one event per distinct update, with `url`). The computed status uses the newest event, so a closed-source project stays honest only if its events are kept current. Events are **positive** signs only: every event type except `removed` counts as activity. Record negative observations (site unreachable, invite dead, repo gone) only as `removed` events, e.g. note `website unreachable (1st check)`.
-2. **Gone?** Repo 404 / DMCA (`github state dmca` = HTTP 451; also check github.com/github/dmca for Take-Two notices), website dead on two consecutive sweeps (look for an earlier `removed` event "website unreachable (1st check)"), or invite invalid with no replacement → add a `removed` event; set `status: removed` with `status_note` once nothing of the project remains reachable. Announced shutdown or "project cancelled" → `status: discontinued` with the source. A project that returns goes back to `status: auto`.
-3. **Moved?** New repo, new invite or rename → update `links`, keep the `id`, add an `aliases` entry and an event, then `python scripts/tracker.py refresh --only <id>`.
+2. **Gone?** Repo 404 / DMCA (`repo state dmca` = HTTP 451; also check github.com/github/dmca for Take-Two notices), website dead on two consecutive sweeps (look for an earlier `removed` event "website unreachable (1st check)"), or invite invalid with no replacement → add a `removed` event; set `status: removed` with `status_note` once nothing of the project remains reachable. Announced shutdown or "project cancelled" → `status: discontinued` with the source. A project that returns goes back to `status: auto`.
+3. **Moved?** New repo, new invite or rename (after a takedown, check the project's website and the Forgejo hosts in `data/discovery/sources.yml`) → update `links`, keep the `id`, add an `aliases` entry and an event, then `python scripts/tracker.py refresh --only <id>`.
 4. **Maturity and capabilities.** Re-judge against the scale in CONTRIBUTING.md. Raise maturity only on evidence; lower it when claims were withdrawn. Keep `maturity_note` to one or two concrete sentences ("two clients sync on foot; vehicles not shown").
 5. **Red flags.** Add factual ones: closed-source launcher or injector downloads, payment or "early access" sales, requests for game/account credentials, malware reports, claims impossible at the time (e.g. playable GTA VI PC multiplayer before any PC release), copied code without credit.
 6. Set `last_reviewed` to today.
@@ -50,11 +50,18 @@ Turn valid suggestions into YAML changes (verify the evidence yourself), note th
 
 ## 4. Discover new projects
 
-Search systematically and record what was searched. Candidates are GTA VI multiplayer platforms, co-op mods, script hooks / mod loaders, scripting frameworks / SDKs, native databases / research, and modding tools. See [discovery.md](discovery.md) for the query catalog, sources and exclusion patterns.
+Start with the search script. It covers GitHub, GitLab, Forgejo hosts, owner siblings, forks, README links and mod catalogues in about a minute and hides everything already tracked or rejected:
+
+```sh
+python scripts/discover.py                         # best candidates; options: --all, --since YYYY-MM-DD, --limit N, --stats
+python scripts/discover.py reject mod owner/repo   # remember a reviewed rejection
+```
+
+Read the README of each plausible candidate, then add or reject it, so the next sweep shows only new ones. Afterwards do the web and community searches the script cannot do. Candidates are GTA VI multiplayer platforms, co-op mods, script hooks / mod loaders, scripting frameworks / SDKs, native databases / research, and modding tools. See [discovery.md](discovery.md) for the query catalog, sources and exclusion patterns.
 
 For each new project: `python scripts/tracker.py new <id>`, fill every field you can source, then `python scripts/tracker.py refresh --only <id>` so it gets metrics right away; `first_seen` = today, `first_seen_via` = where you found it (e.g. `discovery sweep: gh search "gta6 coop"`). Projects that are already dead when found still get added (straight to the Graveyard) — the record is the point.
 
-Done when every query family in discovery.md ran and each hit is either added, already tracked, or rejected with a reason in your summary.
+Done when `discover.py` and the web and community searches in discovery.md ran, and each relevant hit is added, already tracked, or recorded with `discover.py reject`.
 
 ## 5. Render, verify, summarize
 
@@ -69,7 +76,7 @@ Read the rendered README tables for the changed categories and one changed detai
 
 - projects added (with category and maturity), status changes, maturity changes, projects moved to the Graveyard,
 - notable metric moves (stars / Discord ± over 30 days),
-- rejected candidates with reasons, queries that found something new (add productive new queries to discovery.md),
+- rejected candidates with reasons, queries that found something new (add productive repository queries to `data/discovery/sources.yml`, web searches to discovery.md),
 - issues that the sweep resolves.
 
 Commit only if the user asked for it; message `data: tracker sweep YYYY-MM-DD`.

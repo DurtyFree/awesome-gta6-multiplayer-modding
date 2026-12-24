@@ -40,4 +40,4 @@ events:
 red_flags:
   - Release asset is a prebuilt Windows executable.
   - Source is MIT, but the combined executable is GPL-3.0-only and the vendored BCPack table data is excluded from its upstream source license.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

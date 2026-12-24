@@ -43,4 +43,4 @@ red_flags:
   - Client and server-console executables self-update from the repository's releases.
   - Same name as several unrelated 'SixM' projects.
   - Requires an unofficial PC port of a leaked console build.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

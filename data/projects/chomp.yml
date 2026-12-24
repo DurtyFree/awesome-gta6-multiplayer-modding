@@ -28,4 +28,4 @@ events:
   type: release
   note: 'v1.6.0: Rendered preview mode, vehicle and clothing colours from game data, two character GLB export modes, compiled scripts listed as instructions.'
   url: https://github.com/dhannyell/chomp/releases/tag/v1.6.0
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

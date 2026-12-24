@@ -16,16 +16,16 @@ Community native database targeting the Xbox Series build (game_scarlett_master.
 | Source | 🔓 Open source (MIT) |
 | Languages | C++ |
 | Repo | <https://github.com/RAGEngineer/GTAVI-Native-Database> |
-| Created | 2026-11-29 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-29 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
 | Last sign of activity | 2026-12-06 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 6 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 7 stars · 🍴 3 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -33,11 +33,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 6 | 3 | 0 |  |  |  |  |
-| 2026-12-17 | 5 | 2 | 0 |  |  |  |  |
-| 2026-12-16 | 5 | 2 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 7 | 3 | 0 |  |  |  |  |  |
+| 2026-12-21 | 6 | 3 | 0 |  |  |  |  |  |
+| 2026-12-17 | 5 | 2 | 0 |  |  |  |  |  |
+| 2026-12-16 | 5 | 2 | 0 |  |  |  |  |  |
 
 </details>
 

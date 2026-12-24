@@ -1,0 +1,28 @@
+id: viceforge
+name: "ViceForge"
+category: framework
+summary: "Forge-style mod loader design with virtual file overlay, C++20 SDK and RAGE 9 asset tools, written without the game."
+source: open
+license: MIT
+languages: ["C++", "CMake", "C"]
+links:
+  repo: https://github.com/PrivacyOnion/ViceForge
+maturity: concept
+maturity_note: "Single-day project (2026-11-21); the README says the core was built before the game executable was available, so nothing is confirmed in the game."
+capabilities:
+  asi_loading: unknown
+  plugin_api: partial
+  docs: done
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-21
+  created_source: repository creation date
+events:
+  - date: 2026-11-21
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/PrivacyOnion/ViceForge
+last_reviewed: 2026-12-24

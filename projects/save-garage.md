@@ -17,16 +17,16 @@ Python app with a browser front end, in 16 languages. PS5 saves move through the
 | Languages | Python, JavaScript |
 | Repo | <https://github.com/NotHGM/save-garage> |
 | Website | <https://savegarage.dev> |
-| Created | 2026-11-24 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-24 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (linked from gta6-hash-database))</sub> |
-| Last sign of activity | 2026-12-20 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-22 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 875 stars · 🍴 123 forks · 👀 3 watchers · 286 open issues · state `ok` · latest release `v1.67.0` (2026-12-20)
+- GitHub: ⭐ 964 stars · 🍴 132 forks · 👀 4 watchers · 355 open issues · state `ok` · latest release `v1.68.0` (2026-12-22)
 - Website: `up` (HTTP 200)
 
 ### Stars over time
@@ -35,10 +35,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 875 | 123 | 3 |  |  |  |  |
-| 2026-12-18 | 746 | 107 | 1 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 964 | 132 | 4 |  |  |  |  |  |
+| 2026-12-21 | 875 | 123 | 3 |  |  |  |  |  |
+| 2026-12-18 | 746 | 107 | 1 |  |  |  |  |  |
 
 </details>
 
@@ -63,6 +64,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-22** · release · v1.68.0. ([source](https://github.com/NotHGM/save-garage/releases))
 - **2026-12-17** · release · v1.64.0: optional colour themes and named body-shape controls (community pull requests). ([source](https://github.com/NotHGM/save-garage/releases/tag/v1.64.0))
 - **2026-12-15** · release · v1.63.1. ([source](https://github.com/NotHGM/save-garage/releases/tag/v1.63.1))
 - **2026-11-24** · release · v1.0.0: first release. ([source](https://github.com/NotHGM/save-garage/releases/tag/v1.0.0))

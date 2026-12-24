@@ -20,13 +20,13 @@ Carves and stitches the zlib streams of nested RPF9 containers, parses PSIN (PSO
 | Created | 2026-11-21 <sub>(https://github.com/Ahmet-Dedeler/rage9-re)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-11-24 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 12 stars · 🍴 4 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 13 stars · 🍴 4 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -34,10 +34,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 12 | 4 | 0 |  |  |  |  |
-| 2026-12-18 | 12 | 4 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 13 | 4 | 0 |  |  |  |  |  |
+| 2026-12-21 | 12 | 4 | 0 |  |  |  |  |  |
+| 2026-12-18 | 12 | 4 | 0 |  |  |  |  |  |
 
 </details>
 

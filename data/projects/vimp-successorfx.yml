@@ -24,7 +24,7 @@ links:
     - label: TeamViceM/ViceM-Project (credited on sfx.re)
       url: https://github.com/TeamViceM/ViceM-Project
 maturity: prototype
-maturity_note: VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1016 offered on 2026-12-18), which still lists visible movement between two real players as needing testing.
+maturity_note: VI:MP 0.1.0 pre-alpha (client build 1012, FXServer build 5) per the 2026-12-15 journal (client build 1026 and FXServer build 10 on 2026-12-22), which still lists visible movement between two real players as needing testing.
 capabilities:
   player_sync: unknown
   dedicated_server: done
@@ -39,6 +39,10 @@ dates:
   created: 2026-11-26
   created_source: Discord server 'VI:MP • SuccessorFX' created (snowflake date); sfx.re registered 2026-12-10
 events:
+  - date: 2026-12-22
+    type: website
+    note: "sfx.re offers VI:MP 0.1.0 build 1026 as a pre-alpha download, with server artifacts and native reference."
+    url: https://sfx.re/
   - date: 2026-12-18
     type: website
     note: "Website download shows VI:MP 0.1.0 client build 1016."
@@ -53,4 +57,4 @@ red_flags:
   - Similar name to the unrelated VI:MP (VI-MP organisation).
   - Requires an unofficial PC port of a leaked console build.
 notes: successorfx/sfx has no detected license; its README points to the upstream CitizenFX license.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

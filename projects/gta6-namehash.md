@@ -16,16 +16,16 @@ Resolves 32-bit joaat hashes of field, struct and enum names, computing both the
 | Source | 🔓 Open source (MIT) |
 | Languages | Python |
 | Repo | <https://github.com/tarekmania/gta6-namehash> |
-| Created | 2026-11-23 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-11-23 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (GitHub search))</sub> |
-| Last sign of activity | 2026-12-17 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 1 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
+- GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok`
 
 ### Stars over time
 
@@ -33,11 +33,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 1 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 1 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 1 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

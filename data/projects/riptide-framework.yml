@@ -1,0 +1,34 @@
+id: riptide-framework
+name: "Riptide Framework"
+category: framework
+summary: "Modding kit around the Riptide mod menu: animation editor with agent (MCP) support, native function notes and research files."
+source: open
+license: MIT
+languages: ["C++", "JavaScript", "Python"]
+links:
+  repo: https://github.com/Dev-gu/Riptide-Framework
+maturity: prototype
+maturity_note: "Published on 2026-12-23 without a tagged release (the repository contains a Windows program); it documents 6,829 natives and 580 Riptide calls, but needs the Riptide menu."
+capabilities:
+  native_db: done
+  docs: done
+  plugin_api: partial
+  public_release: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-23
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/Dev-gu/Riptide-Framework
+  - date: 2026-12-23
+    type: created
+    note: "Repository created."
+    url: https://github.com/Dev-gu/Riptide-Framework
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

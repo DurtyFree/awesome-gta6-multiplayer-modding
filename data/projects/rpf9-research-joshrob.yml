@@ -35,4 +35,4 @@ events:
 red_flags:
   - Ships the 64-byte headers of the 22 retail archives (1,408 bytes) as test fixtures.
   - README positions the data as support for PC recompilation and compatibility-layer projects (not linked here).
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

@@ -1,0 +1,27 @@
+id: gta6-mod-research
+name: "GTA VI research notes (DarthPotato)"
+category: research
+summary: "Notes on game behaviour found while making mods, each marked as tested in the game, seen in files or a guess."
+source: open
+links:
+  repo: https://github.com/DarthPotato/gta6-mod-research
+maturity: early-alpha
+maturity_note: "Notes on four topics, published 2026-12-19."
+capabilities:
+  documentation: partial
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-19
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/DarthPotato/gta6-mod-research
+  - date: 2026-12-19
+    type: created
+    note: "Repository created."
+    url: https://github.com/DarthPotato/gta6-mod-research
+last_reviewed: 2026-12-24

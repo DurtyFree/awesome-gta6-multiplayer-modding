@@ -21,20 +21,23 @@ links:
   - label: Vanta Natives (tracked separately)
     url: https://github.com/VantaGTA6/natives
 maturity: early-alpha
-maturity_note: Source only, no releases; repository created 2026-12-16 with 5 commits. README shows application screenshots of
-  the Explorer and World Editor; map edits cover individual HD entities only.
+maturity_note: "First Windows builds on 2026-12-24 (v0.1.0 and v0.1.1). README shows screenshots of the Explorer and World Editor; map edits cover individual HD entities only."
 capabilities:
   archive_read: done
   archive_write: 'no'
   asset_view: done
   asset_export: done
   asset_import: 'no'
-  public_release: 'no'
+  public_release: done
 status: auto
 dates:
   first_seen: 2026-12-18
   first_seen_via: discovery sweep 2026-12-18 (owner siblings of vanta-natives)
 events:
+- date: 2026-12-24
+  type: release
+  note: "v0.1.0, first public release with Windows builds, followed by v0.1.1 the same day."
+  url: https://github.com/VantaGTA6/Vanta/releases
 - date: 2026-12-17
   type: commit
   note: README adds Explorer and World Editor application screenshots.
@@ -44,5 +47,5 @@ events:
   note: Repository published under GPL-3.0.
   url: https://github.com/VantaGTA6/Vanta
 red_flags:
-- No binary releases; must be built from source (.NET 10 SDK).
-last_reviewed: 2026-12-18
+- Released binaries are new (first published 2026-12-24); no independent reports found.
+last_reviewed: 2026-12-24

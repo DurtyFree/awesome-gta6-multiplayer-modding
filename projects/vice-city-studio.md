@@ -16,16 +16,16 @@ WinUI 3 app with a Rust model backend, a C++ mod loader that also runs Lua scrip
 | Source | 🔓 Open source (GPL-3.0) |
 | Languages | C#, Rust, C++, Python |
 | Repo | <https://github.com/DVS-code/Vice-City-Studio> |
-| Created | 2026-12-13 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-13 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (gh search "gta6 modding"))</sub> |
-| Last sign of activity | 2026-12-21 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(last commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 6 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.1` (2026-12-20)
+- GitHub: ⭐ 12 stars · 🍴 2 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `v0.6.9` (2026-12-24)
 
 ### Stars over time
 
@@ -33,10 +33,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 6 | 0 | 0 |  |  |  |  |
-| 2026-12-18 | 3 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 12 | 2 | 0 |  |  |  |  |  |
+| 2026-12-21 | 6 | 0 | 0 |  |  |  |  |  |
+| 2026-12-18 | 3 | 0 | 0 |  |  |  |  |  |
 
 </details>
 
@@ -62,6 +63,7 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 
 ## Timeline
 
+- **2026-12-24** · release · v0.6.9. ([source](https://github.com/DVS-code/Vice-City-Studio/releases))
 - **2026-12-15** · release · v0.5.1: menu and folder migration hotfix. ([source](https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.5.1))
 - **2026-12-13** · release · v0.1.0: first release. ([source](https://github.com/DVS-code/Vice-City-Studio/releases/tag/v0.1.0))
 

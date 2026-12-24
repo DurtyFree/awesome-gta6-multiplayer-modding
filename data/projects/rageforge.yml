@@ -1,0 +1,33 @@
+id: rageforge
+name: "RageForge"
+category: tooling
+summary: "Windows GUI and command-line toolkit for RPF9 and TTPF files with a 3D world viewer and glTF export."
+source: open
+license: LGPL-3.0
+languages: ["C#"]
+links:
+  repo: https://github.com/zsy-miao/RageForge
+maturity: early-alpha
+maturity_note: "Two days of commits (2026-11-21 and 2026-11-22), no packaged release."
+capabilities:
+  archive_read: done
+  asset_view: done
+  asset_export: done
+  archive_write: "no"
+  public_release: "no"
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-11-21
+  created_source: repository creation date
+events:
+  - date: 2026-11-22
+    type: commit
+    note: "Latest commit at the time of listing."
+    url: https://github.com/zsy-miao/RageForge
+  - date: 2026-11-21
+    type: created
+    note: "Repository created."
+    url: https://github.com/zsy-miao/RageForge
+last_reviewed: 2026-12-24

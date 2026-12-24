@@ -1,0 +1,121 @@
+# Search catalogue for scripts/discover.py. Add productive queries, delete dead ones.
+# `python scripts/discover.py` prints the number of hits per query with --stats.
+
+# Repositories created before this date are ignored (the first builds leaked around 2026-11-20;
+# a few projects started with speculative names earlier in the year).
+created_since: 2026-01-01
+
+github_queries:
+  # core terms
+  - gta6
+  - gtavi
+  - gta-vi
+  - '"gta vi"'
+  - '"gta 6"'
+  - '"grand theft auto vi"'
+  - gta6 mod
+  - gta6 modding
+  # multiplayer and co-op
+  - gta6 multiplayer
+  - gta vi multiplayer
+  - gta6 coop
+  - '"gta vi co-op"'
+  - gta6 server
+  - gta6 online
+  - gta6 p2p
+  - gta6 lan
+  - gta6 split screen
+  - gta6 roleplay
+  - 'alt:VI'
+  - vicem
+  - sixm
+  - fastermp
+  - revivedmp
+  - vi-mp
+  - vimp
+  - vicemp
+  - leonida
+  - larp coop
+  - vodka coop
+  - vodka multiplayer
+  - vise multiplayer
+  # hooks, loaders, frameworks
+  - scripthook vi
+  - scripthookvi
+  - gta6 hook
+  - gta6 asi
+  - gta6 loader
+  - gta6 mod manager
+  - gta6 launcher
+  - gta6 framework
+  - gta6 sdk
+  - gta6 lua
+  - gta6 menu
+  - gta6 imgui
+  - gta6 script
+  - vise plugin
+  - vicehook
+  - kerosene gta
+  - pengvin
+  - viper mod gta
+  - gta6 ps5 mod
+  - gta6 admin panel
+  # research and tools
+  - gta6 native
+  - gta vi natives
+  - gta6 hash
+  - gta6 offsets
+  - gta6 reverse
+  - gta6 research
+  - gta6 ida
+  - gta6 ghidra
+  - gta6 rpf
+  - rpf9
+  - rage9
+  - '"rage 9"'
+  - gta6 blender
+  - gta6 texture
+  - gta6 audio
+  - gta6 shader
+  - gta6 map editor
+  - gta6 tools
+  - gta6 converter
+  # other languages
+  - гта 6
+  - gta6 мультиплеер
+  - gta6 联机
+  - gta6 模组
+  - 侠盗猎车手6
+  - gta6 multijoueur
+  - gta6 multijugador
+  - gta6 mehrspieler
+  # topics
+  - topic:gta6
+  - topic:gtavi
+  - topic:gta-vi
+  - topic:gta-6
+  - topic:gta6-mod
+  - topic:gta6-mods
+  - topic:gta6-modding
+  - topic:gta6-multiplayer
+  - topic:scripthook
+  - topic:leonida
+
+# Forgejo / Gitea hosts that GTA VI projects moved to after GitHub takedowns (public search API)
+forgejo_hosts:
+  - git.gtahub.st
+  - git.revive.mp
+  - git.kerosene.gg
+  - codeberg.org
+# organisations holding read-only copies named <owner>--<repo>; the originals are looked up on GitHub
+forgejo_copies: [git.gtahub.st/github]
+
+forgejo_queries: [gta, gta6, gtavi, vice, multiplayer, coop, mp, sixm, script, hook, rpf, native, mod, sdk, loader, tool]
+gitlab_queries: [gta6, gtavi, gta-vi, gta vi, vicetwice, sixm, rpf9]
+
+# Pages that link many projects; every repository link on them is a candidate
+lists:
+  - https://raw.githubusercontent.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering/HEAD/README.md
+  - https://raw.githubusercontent.com/CrumbleCode/aVIary-registry/published/index.json
+  - https://viper-mods.com/
+  - https://gta6-mods.io/

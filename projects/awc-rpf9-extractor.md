@@ -20,13 +20,13 @@ Two programs in one repository. AWC Tool scans audio.rpf for audio containers wi
 | Created | 2026-11-22 <sub>(https://github.com/Albotterin/AWC_from_RPF9_Extractor)</sub> |
 | First seen by this list | 2026-12-18 <sub>(discovery sweep 2026-12-18 (Ahmet-Dedeler/awesome-gta6-reverse-engineering))</sub> |
 | Last sign of activity | 2026-11-30 <sub>(last commit)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
-- GitHub: ⭐ 25 stars · 🍴 3 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v2.16.0` (2026-11-29)
+- GitHub: ⭐ 28 stars · 🍴 3 forks · 👀 0 watchers · 7 open issues · state `ok` · latest release `v2.16.0` (2026-11-29)
 
 ### Stars over time
 
@@ -34,10 +34,11 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 25 | 3 | 0 |  |  |  |  |
-| 2026-12-18 | 25 | 2 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 28 | 3 | 0 |  |  |  |  |  |
+| 2026-12-21 | 25 | 3 | 0 |  |  |  |  |  |
+| 2026-12-18 | 25 | 2 | 0 |  |  |  |  |  |
 
 </details>
 

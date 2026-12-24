@@ -1,0 +1,35 @@
+id: aviary
+name: "aVIary"
+category: tooling
+summary: "Open-source mod manager for GTA VI PC ports with a curated, signed mod registry of about 350 entries."
+source: open
+license: MIT
+languages: ["Rust", "TypeScript", "CSS"]
+links:
+  repo: https://github.com/CrumbleCode/aVIary
+  website: https://aviary.at
+  other:
+    - label: "Mod registry"
+      url: https://github.com/CrumbleCode/aVIary-registry
+maturity: alpha
+maturity_note: "v0.1.12 (2026-12-24); registry entries are checked before they are listed."
+capabilities:
+  public_release: done
+status: auto
+dates:
+  first_seen: 2026-12-24
+  first_seen_via: "discovery sweep 2026-12-24 (GitHub search)"
+  created: 2026-12-12
+  created_source: repository creation date
+events:
+  - date: 2026-12-24
+    type: release
+    note: "v0.1.12 released."
+    url: https://github.com/CrumbleCode/aVIary/releases
+  - date: 2026-12-12
+    type: created
+    note: "Repository created."
+    url: https://github.com/CrumbleCode/aVIary
+red_flags:
+  - "Requires an unofficial PC port of a leaked console build."
+last_reviewed: 2026-12-24

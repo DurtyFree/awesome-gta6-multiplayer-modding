@@ -19,14 +19,14 @@ Overlay, renderer and engine hooks started from menyoo-dx12 by joeplenty (credit
 | Also known as | EzsMenu |
 | Repo | <https://github.com/EsstorKSP/EzsOnlineGta> |
 | Based on menyoo-dx12 | <https://github.com/joeplenty/menyoo-dx12> |
-| Created | 2026-12-08 <sub>(GitHub repository creation)</sub> |
+| Created | 2026-12-08 <sub>(repository creation)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
 | Last sign of activity | 2026-12-11 <sub>(release 1.3.5)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - GitHub: ⭐ 2 stars · 🍴 0 forks · 👀 0 watchers · 0 open issues · state `ok` · latest release `1.3.5` (2026-12-11)
 
@@ -36,11 +36,12 @@ Checked 2026-12-21.
 
 <details><summary>Recorded history</summary>
 
-| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online |
-|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |
-| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |
+| Date | Stars | Forks | Watchers | Discord members | Discord online | Fluxer members | Fluxer online | Repo host |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-21 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-17 | 2 | 0 | 0 |  |  |  |  |  |
+| 2026-12-16 | 2 | 0 | 0 |  |  |  |  |  |
 
 </details>
 

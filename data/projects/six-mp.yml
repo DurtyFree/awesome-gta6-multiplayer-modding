@@ -1,11 +1,12 @@
 id: six-mp
 name: six.mp
 category: multiplayer
-summary: Announced closed-source GTA VI multiplayer and roleplay platform; its public GitHub repository holds only the roadmap, patch notes and devlog.
+summary: "Closed-source GTA VI multiplayer and roleplay platform in closed playtests; its public GitHub repository holds only the roadmap, patch notes and devlog."
 description: |
-  six.mp describes one shared city, dedicated servers and custom game modes, and claims servers of up to 3,000 players. Source code is not published.
-  The site and repository publish a daily devlog (chat, voice chat, carjacking, cover, weather) and a self-reported roadmap at 66%. Community channels are Fluxer and a Russian Telegram channel.
+  six.mp describes one shared city, dedicated servers and custom game modes, and aims at large servers: its load test on 2026-12-11 kept 3,000 bots connected for 30 minutes. Source code is not published.
+  The site and repository publish a daily devlog (chat, voice chat, carjacking, cover, weather) and a self-reported roadmap at 67% (158 of 254 tasks on 2026-12-24). Community channels are Fluxer and a Russian Telegram channel.
 source: closed
+aliases: [SixMP]
 links:
   repo: https://github.com/sixmp-dev/gta6-multiplayer
   website: https://six.mp
@@ -15,11 +16,12 @@ links:
       url: https://six.mp/devlog
     - label: Telegram (RU)
       url: https://t.me/sixmpofficial
-maturity: concept
-maturity_note: No public build or source; progress figures (66% overall, player sync 59%) and features come only from the project's own devlog.
+maturity: prototype
+maturity_note: "The team's own test video (2026-12-21) shows several named remote players on foot plus cars and aircraft in one world; the post says sync is \"still not perfect\". Playtests are closed; no public build, source or independent footage."
 capabilities:
-  player_sync: unknown
-  dedicated_server: unknown
+  player_sync: partial
+  vehicle_sync: partial
+  dedicated_server: partial
   voice_chat: unknown
   launcher: planned
   server_browser: planned
@@ -28,6 +30,18 @@ dates:
   first_seen: 2026-12-16
   first_seen_via: initial research sweep 2026-12-16 (web search / GitHub search)
 events:
+  - date: 2026-12-23
+    type: announcement
+    note: "Patch notes and devlog: Deathmatch, ping display; the team calls its freeroam playtests pre-alpha."
+    url: https://six.mp/devlog
+  - date: 2026-12-21
+    type: video
+    note: "Devlog with a test video of drifting, collisions, running players and riding in a truck bed (issue #2)."
+    url: https://six.mp/devlog/drift-sync
+  - date: 2026-12-11
+    type: announcement
+    note: "Load test with 3,000 bots for 30 minutes: average server tick 13.1 ms, longest 16.6 ms, 409 ms when all bots left at once (issue #2)."
+    url: https://six.mp/devlog/2026-12-11
   - date: 2026-12-17
     type: announcement
     note: "Devlog for December 16 (\"400 commits in one task\"); progress tracker at 66%."
@@ -45,6 +59,6 @@ events:
     note: "Devlog: voice chat, carjacking and a 1,000 m shot."
     url: https://github.com/sixmp-dev/gta6-multiplayer/blob/main/news/2026-12-13.md
 red_flags:
-  - Large unverified claims (3,000 players per server) with no public build.
+  - No public build; the 3,000-player figure is a load test with bots reported by the team, not with real players.
   - Repository is markdown only; activity there does not show code progress.
-last_reviewed: 2026-12-18
+last_reviewed: 2026-12-24

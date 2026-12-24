@@ -1,10 +1,10 @@
 # LeonidaMP
 
-> Closed-source fan multiplayer for GTA VI ports; leonidamp.org offers a v0.10.2 Windows preview, while leonidamp.com describes a closed beta with a waitlist.
+> Open-source multiplayer for GTA VI PC ports with launcher, dedicated "Praetor" server, Lua/JavaScript/C++ addons and a server registry, on its own Git site.
 
 [← Back to the list](../README.md#multiplayer-platforms) · Category: **Multiplayer platforms**
 
-Two websites use the LeonidaMP name and disagree. leonidamp.org offers launcher, adapter, devkit and "Praetor" dedicated server v0.10.2 for LARP or VODKA, with one official server and server accounts. leonidamp.com describes an open framework in development with a closed beta targeted for Q4 2026 and an early-access waitlist.
+Two websites use the LeonidaMP name and disagree. leonidamp.org offers launcher, game adapter, devkit and "Praetor" dedicated server for PC ports and publishes the source on its own Git site, with one official server. leonidamp.com describes an open framework in development with a closed beta targeted for Q4 2026 and an early-access waitlist.
 It is unclear whether both belong to the same team.
 
 ## At a glance
@@ -12,19 +12,20 @@ It is unclear whether both belong to the same team.
 | | |
 |---|---|
 | Status | 🟢 **Active** — Sign of activity within the last 30 days. |
-| Maturity | ▰▰▱▱▱▱ **Prototype** — Proof of concept or early code; core features not working end-to-end. |
-| Maturity notes | leonidamp.org lists player damage checked by the server, Lua and JavaScript resources, wardrobe sync, proximity voice and vehicle seats for v0.10.0 (v0.10.2 on 2026-12-18); none of it could be verified and no source or independent footage was found. |
-| Source | 🔒 Closed source |
+| Maturity | ▰▰▰▱▱▱ **Early alpha** — Core feature works in a limited way (e.g. two players see each other). |
+| Maturity notes | Public source with 226 commits and 36 releases (0.12.0 on 2026-12-24) and one official server; the README calls it a private technical preview, not a finished platform. Synced players, cars, pedestrians and voice are the project's own claims; no independent footage was found. |
+| Source | 🔓 Open source (AGPL-3.0) |
 | Website | <https://leonidamp.org/> |
+| Source code (own Git site) | <https://leonidamp.org/git/app/#/r/LeonidaMP/LeonidaMP> |
 | Second website (conflicting claims) | <https://leonidamp.com/> |
 | Created | 2026-11-26 <sub>(leonidamp.com domain registration (RDAP); leonidamp.org registered 2026-12-09)</sub> |
 | First seen by this list | 2026-12-16 <sub>(initial research sweep 2026-12-16 (web search))</sub> |
-| Last sign of activity | 2026-12-18 <sub>(website)</sub> |
-| Last reviewed | 2026-12-18 |
+| Last sign of activity | 2026-12-24 <sub>(commit)</sub> |
+| Last reviewed | 2026-12-24 |
 
 ## Latest metrics
 
-Checked 2026-12-21.
+Checked 2026-12-24.
 
 - Website: `up` (HTTP 200)
 
@@ -46,12 +47,14 @@ Claimed or observed state. ✅ done · 🟨 partial · 🗓️ planned · ❌ no
 ## ⚠️ Things to be careful about
 
 - Two domains use the name with conflicting claims; no link between them was found.
-- Closed-source exe downloads signed with a self-signed certificate.
+- Downloads are signed with a self-signed certificate.
 - Discord invite on leonidamp.com is invalid.
 - Requires an unofficial PC port of a leaked console build.
 
 ## Timeline
 
+- **2026-12-24** · commit · Source for launcher, server and game adapter 0.12.0 is public on the project's own Git site. ([source](https://leonidamp.org/git/app/#/r/LeonidaMP/LeonidaMP))
+- **2026-12-24** · website · leonidamp.org offers launcher 0.12.0, a server registry and Lua, JavaScript and C++ addons. ([source](https://leonidamp.org/))
 - **2026-12-18** · website · leonidamp.org shows release v0.10.2 (launcher, adapter, Praetor server and devkit) with one official server. ([source](https://leonidamp.org/))
 - **2026-12-16** · website · leonidamp.org shows release v0.10.0 and one official server. ([source](https://leonidamp.org/))
 
